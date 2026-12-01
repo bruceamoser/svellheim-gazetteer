@@ -9,10 +9,11 @@ Svellheim once prospered. Ships sailed south, assemblies drew delegates from acr
 - [Foreword](editorial/foreword.md)
 - [A History of Svellheim](gazetteer/03-history.md)
 - [The Age of Embers](gazetteer/01-the-age-of-embers.md)
-- [Atlas of Svellheim](gazetteer/04-atlas.md)
-- [Hrafnborg](gazetteer/02-hrafnborg.md)
 - [The Peoples of Svellheim](gazetteer/05-ancestries.md)
+- [Atlas of Svellheim](gazetteer/04-atlas.md)
+- [Cities and Towns](gazetteer/02-hrafnborg.md)
 - [The Gods of Svellheim](gazetteer/06-pantheon.md)
+- [Factions and Leaders](gazetteer/08-factions.md)
 - [A Companion to Svellheim](gazetteer/07-reckonings.md)
 
 ## Campaign World

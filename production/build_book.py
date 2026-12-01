@@ -1,6 +1,6 @@
 """Build the illustrated reading edition from the Markdown chapters."""
 from cover_border import gold_interlace, interior_braid
-from regional_art import REGIONS, prepare_maps
+from regional_art import prepare_maps
 from math import cos, radians, sin
 from reportlab.graphics.shapes import Circle, Drawing, Line, String, Wedge
 from io import BytesIO
@@ -28,8 +28,8 @@ os.chdir(ROOT)
 ART = Path("artwork")
 AUTHOR = "Bruce A. Moser"
 FILES = [Path("gazetteer")/name for name in (
-    "03-history.md", "01-the-age-of-embers.md", "04-atlas.md",
-    "02-hrafnborg.md", "05-ancestries.md", "06-pantheon.md", "07-reckonings.md",
+    "03-history.md", "01-the-age-of-embers.md", "05-ancestries.md",
+    "04-atlas.md", "02-hrafnborg.md", "06-pantheon.md", "08-factions.md", "07-reckonings.md",
 )]
 W, H = 612, 792
 M = 40
@@ -148,7 +148,7 @@ def publication_page(source, heading_style, book_style, credit_style):
     return flow
 
 
-def manuscript_image(path, legend):
+def manuscript_image(path, legend, *, grouped=True):
     with Raster.open(path) as source:
         im = source.copy()
     if path.parent.name == "peoples":
@@ -169,7 +169,8 @@ def manuscript_image(path, legend):
     im = ImageOps.fit(im.convert("RGB"),(int(COLUMN*4),height*4),centering=(.5,.52))
     buf = BytesIO()
     im.save(buf, format="JPEG", quality=95)
-    return [KeepTogether([Image(BytesIO(buf.getvalue()),COLUMN,height),Paragraph(escape(legend),caption)])]
+    plate = [Image(BytesIO(buf.getvalue()), COLUMN, height), Paragraph(escape(legend), caption)]
+    return [KeepTogether(plate)] if grouped else plate
 
 
 TAILPIECES = {
@@ -255,7 +256,7 @@ def year_wheel(rows):
 
 def layout_gazetteer(path, pages):
     files = FILES
-    doc = Book(str(path),pagesize=(W,H),title="Svellheim — World Gazetteer",author=AUTHOR)
+    doc = Book(str(path),pagesize=(W,H),title="Svellheim World Gazetteer",author=AUTHOR)
     doc.starts = {}
     def frame(left, width):
         return Frame(left, 45, width, H-85, leftPadding=0, rightPadding=0,
@@ -272,10 +273,11 @@ def layout_gazetteer(path, pages):
     descriptions = [
         "The first kingdoms, the great wars, and Harald’s peace",
         "Food, shelter, and belief in the third winter",
-        "From the Splintered Fjords to the White Waste",
-        "Inside the gates of Harald’s city",
         "The old homelands and the families who left them",
+        "From the Splintered Fjords to the White Waste",
+        "Ports, markets, and inland settlements",
         "The gods at the hearth, on the road, and at sea",
+        "The crown, rival powers, and guilds",
         "Calendar, chronology, languages, worship and the nine worlds",
     ]
     entries = [("Publication and credits","publication",""),("Foreword","foreword",""),("Illustrated map","map","")]
@@ -306,13 +308,107 @@ def layout_gazetteer(path, pages):
     flow.extend(Paragraph(escape(para),body) for para in foreword[1:])
     flow.extend([NextPageTemplate("map"),PageBreak(),Spacer(1,1)])
     flow.extend([NextPageTemplate("body"),PageBreak()])
+    def entry_heading(text, key, level, face):
+        heading = Paragraph(escape(text), face)
+        heading.destination = (key, text, level)
+        return heading
+
+    def entry_text(source, lines):
+        result = []
+        for line in lines:
+            if line.startswith("#"):
+                result.append(Paragraph(escape(line.lstrip("# ")), heads[4]))
+            elif line.strip():
+                result.append(Paragraph(inline(line, source), body))
+        return result
+
+    def pair(left, right):
+        return Table([[left, right]], colWidths=[COLUMN, COLUMN+GUTTER], style=TableStyle([
+            ("VALIGN", (0,0), (-1,-1), "TOP"),
+            ("LEFTPADDING", (0,0), (-1,-1), 0),
+            ("LEFTPADDING", (1,0), (1,0), GUTTER),
+            ("RIGHTPADDING", (0,0), (-1,-1), 0),
+            ("TOPPADDING", (0,0), (-1,-1), 0),
+            ("BOTTOMPADDING", (0,0), (-1,-1), 0),
+        ]))
+
+    city_maps = {
+        "The Splintered Fjords": "the-splintered-fjords",
+        "The Weeping Coast": "the-weeping-coast",
+        "The Singing Islands": "the-singing-islands",
+        "The coastal road": "the-weeping-coast",
+        "The mouth of the Ormá": "the-inland-waters",
+        "The Iron Bogs": "the-iron-bogs",
+        "The Ashen Woods": "the-ashen-woods",
+        "The Frozen Steppe": "the-frozen-steppe",
+        "Midgard’s Shield": "midgards-shield",
+        "Lake Urdvatn": "the-inland-waters",
+    }
+    entry_types = {
+        "04-atlas": ("###", "REGIONAL ATLAS"),
+        "02-hrafnborg": ("##", "CITIES AND TOWNS"),
+        "05-ancestries": ("##", "PEOPLES OF SVELLHEIM"),
+    }
     for idx,f in enumerate(files,1):
+        if f.stem in entry_types:
+            marks, section = entry_types[f.stem]
+            raw = f.read_text()
+            chunks = re.split(rf"(?m)^{marks} (.+)\n", raw)
+            if f.stem == "05-ancestries":
+                chunks = [chunks[0] + "## " + chunks[1] + "\n" + chunks[2], *chunks[3:]]
+            flow.extend([NextPageTemplate("front"), PageBreak()])
+            intro = chunks[0].strip().splitlines()
+            title = intro.pop(0)[2:]
+            flow.extend([Paragraph(f"CHAPTER {idx:02}",label), entry_heading(title, f.stem, 1, heads[1]),
+                         *entry_text(f, [line for line in intro if line not in ("## Coastal Belt",)])])
+            index_links = [
+                Paragraph(f'<link href="#{f.stem}-{slug(name)}">{escape(name)}</link>', body)
+                for name in chunks[1::2]
+            ]
+            midpoint = (len(index_links)+1)//2
+            flow.extend([Spacer(1,22), Paragraph("In this chapter", heads[2]),
+                         pair(index_links[:midpoint], index_links[midpoint:])])
+            for name, content in zip(chunks[1::2], chunks[2::2]):
+                flow.extend([PageBreak(), Paragraph(section,label),
+                             entry_heading(name, f.stem+"-"+slug(name), 2, heads[1]), Spacer(1,12)])
+                lines = [line for line in content.splitlines() if line.strip()]
+                images = [re.fullmatch(r"!\[([^]]+)\]\(([^)]+)\)", line) for line in lines if line.startswith("![")]
+                lines = [line for line in lines if not line.startswith("![") and line not in ("## Interior Belt","## Northern Belt")]
+                if f.stem == "04-atlas":
+                    visual = []
+                    for pic in images:
+                        visual.extend(manuscript_image(f.parent/pic[2],pic[1],grouped=False))
+                    cut = lines.index("#### Weather")
+                    flow.append(pair(visual + entry_text(f, lines[:cut]), entry_text(f, lines[cut:])))
+                elif f.stem == "05-ancestries":
+                    cut = max(i for i,line in enumerate(lines) if line.startswith("### "))
+                    visual = manuscript_image(f.parent/images[0][2], images[0][1])
+                    flow.append(pair(visual + entry_text(f, lines[:cut]),
+                                     [Paragraph(escape(lines[cut][4:]), heads[2]), *entry_text(f, lines[cut+1:])]))
+                else:
+                    cut = next(i for i,line in enumerate(lines[1:],1) if line.startswith("### "))
+                    left_lines, right_lines = lines[:cut], lines[cut:]
+                    if name == "Hrafnborg":
+                        place_map = ART/"hrafnborg-cover.png"
+                        map_caption = "The harbor below the Ever-Ember."
+                        market = lines.index("### The spring and the market")
+                        harbor = lines.index("### The harbor")
+                        left_lines = lines[:cut] + lines[market:harbor]
+                        right_lines = lines[cut:market] + lines[harbor:]
+                    else:
+                        region = lines[0][4:]
+                        place_map = Path("maps/regions")/(city_maps[region]+".jpg")
+                        map_caption = f"Regional map showing {region[0].lower()+region[1:] if region.startswith('The ') else region} and the surrounding country."
+                    with Raster.open(place_map) as source_image:
+                        height_limit = 200 if name == "Hrafnborg" else 310
+                        plate_width = min(W-2*M, height_limit*source_image.width/source_image.height)
+                    flow.extend([art(place_map, plate_width), Paragraph(escape(map_caption), caption),
+                                 Spacer(1,12), pair(entry_text(f, left_lines), entry_text(f, right_lines))])
+            flow.append(NextPageTemplate("body"))
+            continue
         if idx>1:
             flow.append(PageBreak())
         current_spot = None
-        area_seen = False
-        at_belt_start = False
-        profile = None
         lines = iter(f.read_text().splitlines())
         for line in lines:
             if not line.strip():continue
@@ -360,32 +456,7 @@ def layout_gazetteer(path, pages):
                     flow.append(CondPageBreak(310))
                 current_spot = SPOTS.get(title)
                 level=len(marks)
-                if f.stem == "04-atlas":
-                    if level == 2:
-                        if area_seen:
-                            flow.append(FrameBreak())
-                        at_belt_start = True
-                    if title in REGIONS:
-                        if area_seen and not at_belt_start:
-                            flow.append(FrameBreak())
-                        at_belt_start = False
-                        area_seen = True
-                if f.stem == "05-ancestries":
-                    if title in PROFILE_NAMES:
-                        profile = title
-                        if not area_seen:
-                            flow.extend([art(ART/"deepforged-hold.png",COLUMN),Paragraph("Homes beneath Midgard’s Shield.",caption),FrameBreak(),Paragraph("Peoples and homelands",heads[2])])
-                            for name, homeland in re.findall(r"^## (\w+)\n\n!.*?\n\n### (.+)$", f.read_text(),re.M):
-                                flow.append(Paragraph(f'<link href="#{f.stem}-{slug(name)}"><b>{name}</b></link><br/>{escape(homeland)}',body))
-                            area_seen = True
-                        flow.append(PageBreak())
-                    elif level == 3 and title.startswith("The "):
-                        # Sacred accounts occupy the facing column of the same page.
-                        if title.split()[1].rstrip(",") in PROFILE_NAMES:
-                            flow.append(FrameBreak())
                 key=f.stem if level==1 else f.stem+"-"+slug(title)
-                if title == "Faith and custom" and profile:
-                    key += "-" + slug(profile)
                 if level==1:
                     flow.append(Paragraph(f"CHAPTER {idx:02}",label))
                 h = Paragraph(escape(title),heads[level])
@@ -546,7 +617,7 @@ if __name__ == "__main__":
     prepare_maps()
     cli = shutil.which("pdfcraft-cli") or str(Path.home()/".local/bin/pdfcraft-cli")
     for stories, filename, title in [
-        (False,"Svellheim-World-Gazetteer.pdf","Svellheim — World Gazetteer"),
+        (False,"Svellheim-World-Gazetteer.pdf","Svellheim World Gazetteer"),
         (True,"Stories-of-Svellheim.pdf","Stories of Svellheim"),
     ]:
         output = Path("output/pdf")/filename

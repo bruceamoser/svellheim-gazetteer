@@ -19,3 +19,11 @@ Oral traditions and secret teachings also describe a green southern land whose p
 ## The gods and their people
 
 The gods seldom intervene in the affairs of kingdoms. A few people have encountered one directly, and many more claim such a meeting. Particular devotions often arise from these experiences. Oil given for a headland beacon honors Hallinskidi, the god who guarded the passage of the Lumenkin into this world. Shelter offered during a storm honors Thunar. Families can disagree over whether a god appeared and still keep the light or open the hall.
+
+## Guest-right and public justice
+
+People use the word **frith** for the peace that keeps a household or hall safe for the people under its roof. A traveler may be asked to surrender a weapon at the door. While the traveler is a guest, the host has a duty to protect that peace. In a roadside shrine it lasts until morning. In a town, the terms can depend on who offered shelter and what the guest agreed to do.
+
+A dispute can go before the **Thing**, the local public assembly. A lawspeaker recalls the rule or an earlier judgment. The people entitled to vote hear the witnesses and decide the case. Some towns accept **wergild**, compensation for a killing paid to the dead person’s kin, if the assembly agrees to it. A sentence of outlawry can take away the protection of the local law. That may leave a person unable to claim a place under anyone’s roof.
+
+Reports of walking dead have made burial work more dangerous. People call the dangerous walking dead **draugr**. In a village accustomed to welcoming Barrowbound, the return of a neighbor who knows their name and is seeking to keep a promise is a different matter. Other towns draw the line elsewhere, a disagreement that has survived the war it once helped begin.
