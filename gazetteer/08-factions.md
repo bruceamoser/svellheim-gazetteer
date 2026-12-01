@@ -1,63 +1,65 @@
 # Factions and Leaders of Svellheim
 
-In the burned forest, Queen Isolde’s supporters decide who may cut wood to make charcoal. At Kolhavn, the riverside market, Halla Smoke-Thumb buys the fuel for the merchant families she leads. Downstream, her barges need guards to see them safely into port. Those guards answer to High King Harald. A household in Hrafnborg depends on all three when it goes looking for fuel.
+The charcoal that heats Hrafnborg comes downriver from country High King Harald does not govern. In the Ashen Woods, Queen Isolde’s supporters control the cutting of timber. At the market in Kolhavn, the merchant families led by Halla Smoke-Thumb buy the charcoal and arrange for its shipment. Harald supplies the escorts that bring the barges into port. A quarrel over cutting rights in the interior can leave the king short of fuel in his own city.
 
 ## High King Harald and the Chainwardens
 
-Harald governs the port of Hrafnborg in his own right. The other kingdoms gave him command of their common defense after he pledged a share of his harbor income to reopen the mountain grain roads. They kept their lands and their courts. A song can call Harald the Unifier in an inland hall where a dispute over a farm will still go before the local assembly. His hardest decisions now concern where to send escorts. Clearing a road to one hungry town may take the last men able to keep a second road open.
+Harald rules Hrafnborg and commands the common defense of the kingdoms. He earned the second office by pledging a share of his harbor revenues to reopen the mountain grain roads. The rulers who elected him kept their lands and courts. Even where the skalds sing of Harald the Unifier, a local assembly still hears disputes over an unpaid debt or an inherited farm. In the third winter Harald has too few escorts to defend every route that once fell under his protection.
 
-Captain Styrbjorn the Exile serves the city by contract. His Chainwardens guard the landward gates and raise an iron chain across the harbor mouth to hold a ship outside. They also keep the rolls that determine how much firewood goes to each household. A widow who has taken in her sister’s children may meet the guards first as clerks. If they refuse to add the children to her allowance, she can appeal before her neighbors at the public assembly.
+Captain Styrbjorn the Exile and his Chainwardens serve Hrafnborg under contract. They guard the city gates and operate the iron chain that closes the harbor to enemy ships. The Chainwardens also keep the household rolls used to distribute firewood. A family that takes in a sister’s orphaned children must have their names entered to draw their share. If the captain’s clerks refuse the claim, the family can appeal to the city assembly.
 
 ## Queen Isolde and the Ashen Crown
 
-Queen Isolde is in exile. The forest lands still held by her supporters give her a considerable voice inland. The Ashen Crown seeks the restoration of the old royal houses. Its adherents regard the paid captains of the ports as poor successors to families obliged by birth to defend a district for as long as a branch of the family survives.
+Queen Isolde lives in exile, but her supporters still control substantial forest lands in the interior. They call themselves the Ashen Crown and seek to restore the old royal houses to power. In their view, a family that holds its lands and obligations from one generation to the next owes its subjects a defense no captain under contract can promise.
 
-The difficulty for Isolde is that people have made homes in the years since those families ruled. A widow clearing a patch of her late husband’s woodland for fuel has an interest in just which of the old rights the queen means to restore. For now, even merchants bound for Harald’s city buy timber on terms set by Isolde’s people where the Crown controls the woods.
+The old boundaries cut across land that has long since changed hands. A family that inherited woodland from a parent may find the same trees claimed by the heirs of a royal house. In districts already under Isolde’s control, charcoal burners and timber merchants must accept the cutting rights her supporters recognize. Even shipments bound for Harald’s harbor are subject to those terms.
 
 ## High Marshal Torvild and the Blackwater Vow
 
-The Black Citadel on the coast houses a military order under High Marshal Torvild. He believes that a garrison with provisions can hold the coast through the winter and has little patience with villages whose stores his officers judge inadequately defended. Soldiers of the Blackwater Vow seize those stores and carry them back to the fortress.
+High Marshal Torvild commands the Blackwater Vow from the Black Citadel on the coast. The order holds that a settlement unable to defend its stores has forfeited them. Its soldiers raid such villages and carry the grain back to the fortress, where Torvild maintains a well-fed garrison through the winter.
 
-Torvild can feed his recruits regularly, a considerable inducement to a young person from a hungry farm. That recruit’s relatives may have quite a different opinion of the order. The seed grain the soldiers take is often all a household has set aside for the spring it still expects to come.
+A recruit from a hungry farm can count on regular meals at the Citadel. For families left behind, a raid can cost both the winter’s food and the seed grain saved for the next planting.
 
 ## Halla Smoke-Thumb and the Ashwright Kins
 
-The Ashwright Kins are families who deal in peat, charcoal, coal, and lamp oil. Their leader, Halla Smoke-Thumb, keeps an agent at Kolhavn, where charcoal burners bring in loads from the ruined forest. Downstream, a smith who needs a day’s heat to weld a wagon axle pays the price set at that market before she can charge the wagoner for her work.
+The Ashwright Kins deal in peat, charcoal, coal, and lamp oil. Their leader, Halla Smoke-Thumb, keeps a buyer at Kolhavn, where charcoal burners bring their loads out of the Ashen Woods. For a village smith downstream, the price the Kins set for charcoal determines what it will cost to weld a broken wagon axle.
 
-Halla has an interest in every new source of fuel that opens without her people’s knowledge. A village that finds a bank of good peat can expect buyers. If it tries to send its own loads to town, it will also discover how many of its usual customers depend on the Kins for oil through the winter.
+The Kins seek exclusive control of the fuel trade. When a village opens a peat bank, Halla’s buyers offer to take its cuttings to market. A village that sends its own wagons instead must find customers willing to offend the very merchants who supply their winter lamp oil.
 
 ## The Lantern Road
 
-The Lantern Road takes its name from the journeys its members make. Drivers, guides, and couriers travel in company and exchange news at the places where they change teams or unload a wagon. They can tell a merchant whether the last bridge held a load of iron and which settlement has enough hay to put up horses. An anxious family may wait days for a driver who can tell them whether anyone got out of a valley before the pass closed.
+The Lantern Road is a guild of wagoners, guides, and couriers who travel in company between settlements. Drivers exchange road news at river landings and at the stables where they change horses. A merchant sending iron into the mountains can learn which bridge held the last loaded wagon and where there is still hay for a team. For families cut off by a closed pass, the next driver may carry the first news of the villages on the other side.
 
-The guild has particular value to small settlements that cannot keep their own scouts on the roads. Its travelers sleep at the wayside shrines under the same terms as any other guest. The people who maintain those shrines belong to a different calling.
+The guild’s reports reach small settlements that cannot afford scouts of their own. Its crews often sleep at the roadside shrines. There they observe the same peace as every other traveler, including merchants from a rival town.
 
 ## The Red-Rivet Compact
 
-The Red-Rivet Compact joins smiths, toolmakers, and iron dealers across the old borders. A smith in a port may pay dues to the same guild as the person smelting bog ore at Myrkwood. Members expect a customer to bring the broken pieces of a tool to the forge. Sound metal can be worked again. A customer who leaves iron to rust may find the guild unwilling to supply a replacement.
+The Red-Rivet Compact admits iron dealers and smelters as well as smiths and toolmakers. A smelter working the bog ore at Myrkwood may belong to the same guild as the smith who buys the iron in a distant port. The Compact insists that broken tools be brought back to the forge so the metal can be worked again. Members can refuse a replacement to a customer who has left sound iron to rust.
 
-These rules carry weight because even a fishing village needs hooks, knives, and boat nails. A cargo of salvaged iron brought ashore on the Weeping Coast can go back into service far inland through the Compact’s forges.
+Since the southern passage froze, the wrecks on the Weeping Coast have supplied forges well inland. Nails, fittings, and iron straps taken from the hulls pass through the Compact’s hands and return to use in farm tools, fishhooks, and new boats.
 
 ## Ember Keepers and Ember Tenders
 
-In the spring towns an Ember Keeper can clear a seat beside the natural fire even when the person occupying it is a guest of the king. The town has entrusted the Keeper with maintaining the cleft and keeping its warmth open to everyone. Out on the old roads the Ember Tenders visit small fires at wayside shrines. They keep the roofs sound and hold guests to the peace until morning. Villages supply food and train apprentices for this work. Some continue to support a shelter several days’ walk beyond their own gates.
+The Keeper at a flame spring answers for the safety of the cleft and for the public right to its warmth. A Keeper may require even a royal household to make room beside the fire. The Ember Tenders serve the old roads. Each follows a circuit of shrines, keeping the small Embers alight and the shelters fit for travelers. Villages supply a Tender and an apprentice with food so the route can be kept year-round. On some roads that obligation extends several days’ walk beyond the last inhabited farm.
 
 ## The Stone-Pact
 
-Several Deepforged clans have begun to seal the old roads beneath the mountains. Their alliance, the Stone-Pact, sees fewer open gates as fewer approaches to defend. Clan members on the far side of a gate may find their road home closed. For surface towns that have bought steel from the holds for generations, a closing can mean the loss of their last dependable supplier. Many Deepforged have long since made homes above ground and must come to terms with the decision alongside their neighbors.
+The Stone-Pact is an alliance of Deepforged clans that have begun sealing the underground roads into their mountain holds. Every gate they close leaves one fewer passage to defend. It can also cut off a neighboring hold and bar the way home to clan members living above ground. For surface settlements that have bought steel from the Deepforged for generations, a sealed gate may close the last route to a forge.
 
 ## The Veil-Council
 
-Elves and spirits of the land meet in the Veil-Council to protect the remaining hot springs and sacred groves. Near Askveld, where the old forest burned almost to the edge of the settlement, a surviving stand of trees represents several winters’ firewood to the nearest village. It can also shelter an orchard planted from the last cuttings of villages that burned. The council is prepared to defend such places against the very households whose children might one day live on their fruit.
+Elves and local spirits sit together on the Veil-Council to defend sacred groves and the remaining hot springs. Around Askveld, fire destroyed much of the old Greenweald. Some of the surviving stands shelter orchards planted from cuttings taken from the burned villages. The council defends these trees against woodcutters. Its members have come into direct conflict with neighbors who depend on the orchards for food but need the wood to heat their houses.
 
 ## Sigrun-of-the-Spade and the Quiet Wardens
 
-Sigrun leads an order of burial workers who investigate graves disturbed from within. The Quiet Wardens teach the proper laying out of the dead and burn bodies they believe are about to rise. A family whose dead have already been troubled in the grave may send a long way for one of Sigrun’s people. In Reedbank, where some townspeople remember standing before Hel and taking an oath to return, a Warden who proposes to burn a neighbor’s body must answer to the people who buried it.
+Sigrun-of-the-Spade leads a funerary order known as the Quiet Wardens. Its members teach burial rites and investigate graves that appear to have been opened from within. When a family fears that a corpse is about to rise and prey on the living as a draugr, it sends for a Warden. If the Warden judges that the corpse threatens the living, the order burns it.
+
+At Reedbank the Wardens meet resistance. The town recognizes its Barrowbound residents as people who returned from death under an oath to Hel. A Warden proposing to burn a body must persuade families who have seen their own relatives come home in peace.
 
 ## The Pale Maw
 
-Most people who lose a harvest turn to their neighbors for help getting through the year. Followers of the Pale Maw believe the end of Svellheim is already certain and that keeping people alive only prolongs their suffering. Some preach openly. Others smother a signal fire or block a vent that heats a row of houses. A town that has buried someone after such a loss has little patience with a preacher calling the cold merciful.
+Followers of the Pale Maw hold that Fimbulwinter will end in the death of all Svellheim. They preach that efforts to keep people alive merely prolong the suffering. Some limit themselves to preaching. Others hasten deaths by smothering beacon fires or blocking the vents that heat people’s houses.
 
 ## The Loom-Circle
 
-The Loom-Circle gathers midwives and seers who honor the Norns, the powers said to measure the course of a life. Their members come to a household at births, sometimes after everyone inside has been awake for two nights. A midwife who has brought a mother and child through such a night may be the first person the family consults about a troubling dream or a journey they fear to undertake. Her standing rests on the people who have reason to trust her judgment.
+The Loom-Circle brings together midwives and seers in the service of the Norns, the powers believed to determine the course of a life. Its midwives attend births throughout the winter. Families also bring them troubling dreams and ask their counsel before dangerous journeys. The seers claim to glimpse what lies ahead and to recognize occasions when a different choice might avert a death.

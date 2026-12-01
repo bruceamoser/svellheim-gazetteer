@@ -12,7 +12,11 @@ The reading proof has 65 pages. The design reference was the Pathfinder Chronicl
 | 54 to 62 | The text explains Tyr's pledge, Forseti's judgment, Halla's control over fuel, and the rival rulers' claims. Illustrations and headings identify the worship or trade discussed on the page. |
 | 63 to 65 | Kept the whole calendar, including the week, on one page. Set the chronology opposite the language guide and gave worship and cosmology their own columns on the final page. |
 
-The approved map is reproduced as painted. Regional windows sometimes end partway through a label for a neighboring area. The complete map is on page 5. The ISBN and cover artist are still marked TBD.
+The complete painted world map is on page 5. The overview, ten regional plates, and eighteen settlement insets use the unlettered painting. Each plate has its own place names at reading size. The names sit on opaque labels edged in white and charcoal. Blue labels identify water. The two lake landings indicate their documented shores. The Green Heart and Vanaheim’s Joy retain their status as traditions.
+
+A second editorial pass covered all eight chapters and the foreword. The history explains a Tender’s circuit and gives one account of how the roadside fires began. The Frozen City entry describes what can be seen through the glacier, why travelers disagree about its street plan, and what happened when people tried to cut through the clear ice. Its headings follow the evidence available for this particular city. The ten sacred origin accounts were preserved.
+
+The ISBN and cover artist are still marked TBD.
 
 ## Strandvik illustration
 

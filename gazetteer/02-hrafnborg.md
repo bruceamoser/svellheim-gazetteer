@@ -1,259 +1,259 @@
 # Cities and Towns
 
-A fishing town in the fjords can feed several villages inland, but it takes a road crew, a bridge guard, and an ironworker to get a barrel of herring to a table on the plateau. The towns described here still depend on one another across those distances. Beinvaka has a changing population of herders and traders. Of the Frozen City, only the buildings are known.
+When the barley harvest failed, Hrafnborg could still buy herring from Saltvik. When the harbor froze, supplies had to travel overland past Thornwall. A landing, a bridge, or an open mountain pass can determine how many people a town can feed. Among the settlements described here are a capital crowded with refugees, a market that meets under the bones of an ancient beast, and a northern city known only from what can be seen through the ice.
 
 ## Hrafnborg
 
-Most ships find Hrafnborg by its fire. The Ever-Ember burns in a cleft above the harbor, high enough to show through the fog when the landing itself is out of sight. The first houses stood on the slope between the two. Timber walls now enclose the seat of High King Harald and the largest city left in Svellheim.
+Hrafnborg, seat of High King Harald, is the largest surviving city in Svellheim. Its first houses stood on the slope between a sheltered landing and a natural fire in the rock. Sailors still steer by that fire, the Ever-Ember, when fog hides the quay. Heavy timber walls enclose the harbor district and the streets leading up to the spring.
 
 ### Crown, Thing, and Chainwardens
 
-Harald calls ships and soldiers here for the common defense. The Chainwardens guard the gates and keep a roll of the people inside them. Each household draws its share of firewood against the names on that roll. A family taking in an orphan may have to bring neighbors to the Hall of the Law-Speaker to vouch for the child. There the Thing, the city's public assembly, hears disputes face to face. Harald himself can be called to answer for a promise.
+Harald calls ships and soldiers to Hrafnborg for the common defense. The Chainwardens guard the gates and issue firewood according to the number of people registered in each house. A family that takes in an orphan may need its neighbors to vouch for the child before it can draw the extra ration. Disputed claims go before the Thing, the public assembly that sits in the Hall of the Law-Speaker. Its authority extends to promises made by the king.
 
 ### The spring and the market
 
-Everyone may sit on the warm ground around the Ever-Ember. The Ember Keepers see to it that people who arrived on last night's tide get room beside people whose families have lived here for centuries. Older residents remember when water from the spring ran clear of ice halfway down the hill. Each year the ice comes nearer.
+Fire from the Ever-Ember warms a shelf of bare rock above the harbor. The Ember Keepers who tend the spring admit anyone who needs to warm themselves, including new arrivals who have yet to draw a fuel ration. Older residents remember when the warmth kept water running halfway down the hill in winter. Ice now forms within sight of the spring.
 
-At the Long-Market below the spring, a merchant weighs out the pieces of silver a customer has clipped from an arm ring. There is an equally brisk trade in salt, fish, and used clothes. During a storm the temple of Thunar, the god people call on to protect their homes, opens its tall timber hall to anyone driven from the shore.
+Merchants at the Long-Market below the spring accept silver by weight. A customer can clip a piece from an arm ring to pay for lamp oil or bargain for a coat with salt fish. The great timber hall nearby is the temple of Thunar, god of protection. When a storm floods the lower streets, families take shelter there.
 
 ### The harbor
 
-At the mouth of the inlet the Chainwardens raise the **Chain-Boom**, an iron chain thick enough to stop a raiding ship. While it is up, the only way in lies overland through the salt-pines. The quays once received cargo from across the southern sea. These days a ship coming through the boom usually carries fish or lamp oil from another harbor on this coast.
+At the harbor mouth, the Chainwardens raise the **Chain-Boom** against raiding ships. While the iron chain is up, newcomers must approach overland through the salt-pines. Southern grain ships once passed beneath the walls every season. Most cargo in the harbor today comes from other towns on the coast, chiefly fish and lamp oil.
 
 ## Saltvik
 
 ### The Splintered Fjords
 
-Coming into the Saltá, a crew can smell Saltvik before anyone sees its roofs. The smokehouses line the beach so crews can unload herring straight from the boats. Above the high-water mark sits a longship so rotten that a grown man can put his thumb through her planking. She still holds a good part of the town at a sitting.
+Smokehouses line the beach at the mouth of the Saltá, where crews can unload herring directly from the boats. Their fires burn through the night in fishing season. Above the high-water mark lies an old longship with planking so rotten a thumb will go through it. The town still meets on her deck.
 
-### Trade and work
+### Salt and herring
 
-A catch of herring goes bad faster than a small crew can clean it. When the boats come in together, the smokehouses hire by the tide. Children bring baskets, fish cutters open the bellies, and the people working the fires have to keep the smoke going long after the beach has emptied. Along the Saltá, brine freezes on the banks. The salt recovered there goes into the same casks as the herring. A visitor following the wagons inland can buy Saltvik fish long after the last smell of smoke has gone from the road.
+When several boats land together, the smokehouses hire extra hands by the tide. Children carry fish in baskets from the boats. Cutters gut the catch for salting or smoking, and the coopers supply casks for the inland trade. Saltvik harvests its own salt from the crust of brine-ice along the Saltá. The riverbank is treacherous underfoot, and a salt claim is valuable enough to bring its holders into court.
 
-### Local life
+### The longship assembly
 
-The old longship serves as the Thing, the town's public assembly. People sit where the oarsmen used to sit. More than one argument over a catch has been settled by the woman who cleaned it and could tell the assembly exactly how many baskets came ashore.
+Saltvik's Thing, or public assembly, hears those claims aboard the beached longship. The old rowing benches seat witnesses as well as the parties to a dispute. When the catch itself is in question, the fish cutter who saw it come ashore has as much right to be heard as the owner of the boat.
 
 ## Ketilsfjord
 
 ### The Splintered Fjords
 
-Two rows of houses face each other across an inlet narrow enough to shout across. To walk between them by dry land takes the better part of a day. The chain bridge links the two cliff faces well above the water. Most houses have kin on the other side, and people who have lived here all their lives still put a hand to the chain when the wind gets up.
+Ketilsfjord occupies both sides of a steep inlet at the western end of the fjords. Families can hail one another across the water. To reach the opposite bank on foot, they cross a swaying deck of timber planks slung from iron chains. The nearest overland detour runs miles around the head of the inlet.
 
-### Trade and work
+### The bridge toll
 
-The Chainwardens, the company that guards Hrafnborg's gates, maintain an outpost at the bridge and collect a toll. A driver with a heavy load often unpacks it and hires carriers to make several crossings. That keeps plenty of strong backs employed and explains the sheds on both sides where goods wait under cover.
+The Chainwardens, who also guard the harbor at Hrafnborg, have rebuilt the bridge twice. Their outpost at the eastern anchorage collects the toll. Drivers often divide a wagonload between hired carriers. Sheds at each end hold goods awaiting a carrier or a lull in the wind.
 
-### Local life
+### When the span closes
 
-News travels across on the same shoulders as the freight. When the bridge closes in bad weather, families sometimes hear from a sister across the fjord by way of a fishing boat before they can go see her themselves.
+When a gale makes the deck unsafe, traffic backs up on both cliffs. The closure divides households as well as the market. Families with kin across the water send messages by fishing boat until the Chainwardens reopen the span.
 
 ## Grátholm
 
 ### The Weeping Coast
 
-Most of Grátholm fits inside the ruins of its own customs house. Merchants used to wait here to pay the tax on cargo from the southern ports. At low tide their old clerks' windows look out on hulls stranded so close together that salvagers can cross the bay a good distance on the decks. This is the Mast-Forest.
+Grátholm grew inside the ruined customs house where merchants once paid duty on the southern grain trade. Old ship timbers roof the surviving stone walls. Empty cargo crates serve as stalls on the customs floor. Outside lies the Mast-Forest, a bay so crowded with wrecks that at low tide a salvager can walk from deck to deck far out from shore.
 
-### Trade and work
+### Salvage from the Mast-Forest
 
-A crew brings home what it can carry before the water rises. A door with its hinges intact is worth hauling back whole. A plank too badly sprung for another boat will still roof a house. On the customs floor, buyers turn timbers over to see how far salt water has got under the grain.
+Crews row out on the falling tide to recover cargo, rope, and hardware. A salvaged door with sound hinges can be sold whole. Split planking finds buyers among householders who need roofing, and smiths buy the iron from hulls too rotten to work. By high water the crews are back at the customs house to sell the day's haul.
 
-### Local life
+### The custom of sealed cargo
 
-A sealed crate brought in after dark waits unopened until morning. At first light, with the crew and the buyers gathered on the customs floor, everyone can see what came out of the wreck and hear the first price offered for it. A visitor buying salvage here should be prepared either to bid on a closed box or to spend the night.
+A crate brought ashore with its seal intact stays shut after dark. A buyer can bid on the closed box or wait for daylight, when the salvage crew breaks the seal on the customs floor in sight of the other bidders. Everyone present can then vouch for what came out of the wreck.
 
 ## Brimstead
 
 ### The Weeping Coast
 
-The chalk cliffs are visible offshore long before the town behind them. At dusk the lighthouse gives the rock a second mark. Ice closed the sea route south while families were still trying to sail it. Some put in here and have been living outside the walls ever since. From their camp they can see the same light that guided them to shore.
+Brimstead stands on chalk cliffs at the southern end of the Weeping Coast. In daylight the cliffs can be seen for miles offshore. After dusk, ships steer by the lighthouse above them. Sailcloth tents crowd the ground outside the town walls, where families driven out of the southern sea lanes by ice have taken shelter.
 
-### Trade and work
+### The lighthouse weavers
 
-The tower needs a steady supply of oil. It also takes a good deal of wool. Its keepers honor Frigg, the goddess of the household, by weaving into a long tapestry the names of those who drowned along this coast. Crews unloading on the beach sometimes send a passenger up to the tower ahead of the cargo to deliver a name in person.
+The lighthouse keepers are worshipers of Frigg, the goddess of the household. Oil for the beacon comes up the cliff from the landing. Wool goes up with it. Inside the tower, the keepers weave the names of those drowned at sea into an enormous tapestry that hangs against the wall.
 
-### Local life
+### The names of the drowned
 
-A family whose dead never came ashore can visit the place where the name was woven. The weavers listen closely when a relative tells them how to spell it. A pilot known by one name in every harbor may have had quite another in the house where he grew up.
+A family whose dead never came ashore can visit the lighthouse and ask a weaver to show them a name. News travels here with the coastal boats. A crew that loses a sailor in another harbor can send word with the next passenger bound for Brimstead.
 
 ## Eldøy
 
 ### The Singing Islands
 
-Eldøy is the largest of the Singing Islands. Its houses and gardens climb the volcanic slope from the harbor in terraces. A child walking up from the boats can tread on frozen soil, then dig a finger into warm earth a few steps farther on.
+Eldøy is the name of both the largest of the Singing Islands and the town at its harbor. From the landing, streets climb past stone houses and gardens built in terraces on the volcanic slope. Underground springs warm the beds where gardeners still raise fresh greens. In a single terrace, the ground can be frozen within a few feet of a growing bed.
 
-### Trade and work
+### The Vent-Gardens
 
-Growers use the warmest beds for greens and shelter the plants from the salt wind. Fresh leaves are valuable cargo on the mainland, but they bruise easily and freeze on an exposed deck. Island boats pack the baskets under cover and try to reach market on the first tide. There is too little warm ground to grow all the grain the island eats.
+The Vent-Gardens supply mainland markets that have gone three years without a harvest. Growers keep the baskets under cover on deck so the salt wind will not spoil the leaves before they reach market. Eldøy still needs grain. Its sheltered plots yield enough greens to sell, but there is little warm ground to spare for barley.
 
-### Local life
+### The island assembly
 
-The public assembly meets in a hollow where even a quiet speaker can be heard on the opposite rim. Disputing parties sometimes come from the mainland to meet there. Both can find lodging among island households, and neither needs to enter the other's hall to obtain a hearing.
+The Thing meets in a natural amphitheater of volcanic rock. Even a quiet speaker on the floor can be heard at the far rim. Mainland rulers have held negotiations here, where each party can lodge under an islander's roof and neither has to place itself in a rival's hands.
 
 ## Thornwall
 
 ### The coastal road
 
-The coast road between the fjords and the wreck ports passes through Thornwall's timber gates. The highest roof inside belongs to Thunar, the god of protection. The temple has room for a muster, and its iron-bound posts bear the marks left by generations of defenders hanging up their wet gear.
+Between the fjords and the wreck ports, the coastal road passes through the timber palisades of Thornwall. Behind them stands a stave-built temple to Thunar, the god of protection. Iron bands reinforce its posts. Hammers carved over the entrances identify the god's hall, where defenders gather when the coastal watch is called.
 
-### Trade and work
+### The coastal muster
 
-The port towns send people here when the coast needs defending. A call for crews also means work for the households that fit oars, mend boots, and feed people while they wait to leave. Relatives often bring a second pair of shoes or a dry shirt to the hall after a company has formed.
+Port towns send their crews here to muster. The square outside the temple serves as a drill ground, and the households inside the palisade supply spare oars, dry shoes, and provisions. Thornwall keeps iron in reserve and sends scouts along both stretches of coast.
 
-### Local life
+### The jarl and the temple
 
-Ása Thornwall, the town's ruler, traces her descent to the Shield-Maiden, a mortal defender honored as divine. Her obligations include bringing the wounded home. When a watch goes out, the people minding the temple count the blankets and clear floor space for the journey back.
+Ása Thornwall, the jarl who governs the town, claims descent from the Shield-Maiden, a mortal defender honored among the gods. Her militia drills each week. A traveler can earn shelter by standing watch. When the companies go out, the temple makes room for their wounded.
 
 ## Ormsund
 
 ### The mouth of the Ormá
 
-The doors of the old granaries were made wide enough for two porters carrying a sack between them. Most now swing on empty rooms. This was the port where barges brought inland barley down the Ormá and seagoing ships took the surplus south. The southern passage froze, and the farms upriver have lost three harvests.
+Ormsund stands at the mouth of the Ormá, where river barges once unloaded barley for the ships that carried it south. Stone granaries still line the waterfront. The sea passage is frozen, the inland farms have lost three harvests, and most of the warehouses stand empty.
 
-### Trade and work
+### River and road
 
-Ormsund still offers one of the best ways inland. Near the landing the Lantern Road, the association of drivers and guides, keeps shelter for crews changing from boats to wagons. What went out by the shipload once may come in now by the sack. Porters who knew the grain merchants by name have learned which inland villages will trade charcoal for fish.
+The Ormá remains the best route into the interior while the river is open. Near the landing, the Lantern Road, a guild of teamsters and guides, maintains a station for crews transferring freight between barges and wagons. Coastal fish goes inland from here in exchange for charcoal. When ice closes the river, the remaining trade goes by road.
 
-### Local life
+### The wartime grain pledge
 
-During the Second War the survivors of ten peoples gathered at Ormsund to decide whether they could still field an army against Vargeld. The barley in a port granary had to feed more than the soldiers going upriver. The rulers agreed to draw on their common stores to feed the families left at home. With that promise, they could keep their armies in the field through the next campaigning season.
+During the Second War, the rulers of ten peoples met at Ormsund to raise an army against Vargeld Hollowking. The people they needed on the battlefield were also the hands that fed their families. By pledging the grain in their storehouses to soldiers and dependents alike, the rulers kept the allied army in the field through the following season.
 
 ## Strandvik
 
 ### The Weeping Coast
 
-From offshore the houses of Strandvik appear to sit directly above the seabirds. Paths wind down the cliffs west of Grátholm to rope bridges stretched out to the nesting colonies. On a still day the cries from the nests carry all the way up to the houses.
+West of Grátholm, the houses of Strandvik overlook a seabird colony. Paths cut into the cliffs descend to rope and plank bridges that give access to the nesting ledges and sea stacks. In still weather the cries of the birds carry all the way up to the houses.
 
-### Trade and work
+### The nesting ledges
 
-Egg collectors work with both hands free and their loads well secured. The birds also supply manure, once a valuable fertilizer for the coastal fields and still worth taking to growers with warm garden plots. Rope needs constant attention here. A line dried stiff with salt can look perfectly sound until someone bends it.
+Families cross the bridges with baskets strapped on so they can gather eggs with both hands. They also collect bird manure for fertilizer. Growers with warm plots still buy it, although the old coastal farms have failed. Salt stiffens the ropes, and bridge crews inspect them before the collectors start out.
 
-### Local life
+### The sea god’s shrine
 
-At the cliff edge stands a shrine to Njoror, god of the sea. From a boat standing out to sea, the shrine remains visible long after the faces of the people at the landing have disappeared. A sailor asking for an open harbor on the homeward voyage casts a piece of gold from the cliff into deep water. Egg collectors leave the albatross alone. It is Njoror’s bird.
+A stone shrine to Njoror, god of the sea, stands at the cliff edge above the landing. Before a voyage, sailors cast gold into the water below and ask to find their harbor open on the way home. In the colonies, collectors pass by the eggs of the albatross. The bird is sacred to Njoror.
 
 ## Myrkwood
 
 ### The Iron Bogs
 
-The streets of Myrkwood are plank walks raised on piles above mud that stains a boot red. Fishermen spread their nets to dry beside stacks of bog iron. At the far end of a walk the hammering from a smithy can set a whole row of hanging floats trembling.
+Myrkwood stands on timber piles sunk deep into the peat. Plank walks link the forges, barracks, and storehouses above the iron-red mud. The town settles a little every year. Driving new supports beneath buildings already occupied is a regular expense of working the bog.
 
-### Trade and work
+### The bog-iron forges
 
-Workers dig the ore in shallow beds and bring it to the furnaces a basket at a time. Smelting takes fuel as well as iron. A load of charcoal coming in from the woods may determine whether a forge can take another order for nails or whether the workers spend the next day fishing.
+Workers dig bog iron from shallow beds and carry it in baskets to the charcoal furnaces. The forges make nails, weapons, and tools for much of the southern interior and ship their surplus to the coast. When charcoal shipments fail, an entire forge crew can be idle with a yard full of ore.
 
-### Local life
+### The watch against the dead
 
-Digging in peat sometimes turns up a body preserved with its clothes still on. The dead who rise out of the peat to attack the work camps are called draugr. A Barrowbound neighbor comes home to keep a promise to Hel and can speak their name and ask after their family. When the diggers spot a draugr standing knee-deep in the river, they leave their baskets and head for the planks. The watch counts them in to see whether anyone is still out in the bog.
+Peat preserves bodies with their clothes still on. Some of the dead rise from the diggings to attack the workers. The people call them draugr and keep a standing watch, with pyres along the edge of town. Myrkwood knows the difference between these dead and a Barrowbound neighbor who has come home from Hel, queen of the dead, to fulfill an oath.
 
 ## Kolhavn
 
 ### The Ashen Woods
 
-Kolhavn occupies a fortified camp beside Asksjø, a reservoir slowly filling with silt. Near its outlet the settlement strains ash from the drinking water. A cup set down too near the market yard is apt to need straining a second time. Charcoal dust travels on every sleeve.
+Kolhavn occupies a fortified camp beside Asksjø, a reservoir half filled with silt and ash. Residents strain their drinking water through cloth at the outlet. The town market and warehouses face the Kolbekk, where barges take on charcoal for the forges downstream.
 
-### Trade and work
+### The charcoal market
 
-The burners bring in wood they have charred with little air until it will burn hot enough for a smith's forge. The Ashwright Kins, families who trade in fuel, keep a buyer at Kolhavn. Prices agreed here reach far downstream through the cost of every nail or hinge a smith makes.
+Charcoal burners heat wood slowly with little air. The dry fuel left in the stack burns hot enough to smelt iron. The Ashwright Kins, the families that control much of the fuel trade, keep a buyer at Kolhavn throughout the year. Their buyer sets the price and decides which customers get the next load.
 
-### Local life
+### The river landing
 
-Before a buyer entrusts a winter’s fuel to a wagoner, she can go down to the landing and see how he handles the sacks. One dropped between boat and pier takes on water. Good charcoal shaken to crumbs on the road home will do little for a smith who has already paid for the load.
+The finest charcoal can be spoiled in transit. Wet sacks are heavy, and rough handling reduces the pieces to dust that is hard to use in a forge. Buyers visit the landing to inspect a consignment before it leaves for the Ormá. From the palisade to the barge decks, charcoal dust coats nearly every surface in town.
 
 ## Askveld
 
 ### The Ashen Woods
 
-Askveld began as a logging camp on the edge of the old Greenweald. People built houses where they once slept in temporary sheds. From one side of town a woodcutter can still see live branches. On the other side, black timber sticks up out of the snow as far as the next ridge.
+Askveld began as a logging camp at the edge of the Greenweald. The saw pits and timber racks now stand among permanent houses. The eastern edge of the burned country passes close to town. Woodcutters can see both living forest and acres of black trunks from their yards.
 
-### Trade and work
+### The timber camps
 
-Burners want wood dry enough to make charcoal. Growers who fled the fires look through the same stands for living trees that will furnish cuttings. Members of the Veil-Council, an alliance that protects the surviving groves and springs, have come here to defend those trees. Crews who venture farther into the burned country sometimes fail to come back.
+Charcoal crews work the dead stands while growers search the surviving trees for cuttings. The Veil-Council, an alliance sworn to protect surviving groves and springs, keeps agents here. Crews going deep into the burn sometimes disappear. Searchers have found their axes and other tools still in camp.
 
-### Local life
+### The foreman’s judgment
 
-Askveld kept the way of settling disputes it had as a work camp. The foreman hears quarrels and gives judgment. A newcomer accustomed to a town assembly will look in vain for neighbors who can overturn that decision by a vote.
+The foreman retained the right to settle disputes when the camp became a town. Askveld has no public assembly and no appeal against the foreman's judgment. Anyone who refuses it can be expelled beyond the last houses into the burned forest.
 
 ## Rindgate
 
 ### The Frozen Steppe
 
-The road down from the eastern passes meets the short river from Hornvatn at Rindgate. Follow the water through town and it takes you out to sea. Follow it back to the lake and you pass the ruins of farms that once supplied the gate with grain.
+Rindgate controls the road from the eastern mountain passes to the sea. A timber gate backed by earthworks blocks the approach. The short river from Hornvatn passes through town on its way to the coast. The ruins of the farms that once fed Rindgate still stand along the lakeshore.
 
-### Trade and work
+### Payment at the gate
 
-The gate guards charge iron or food for passage through the mountains. People fleeing the interior can reach the gate with money enough and nothing the guards will take. Someone with a good silver arm ring must first find a person willing to part with provisions. The iron head of an ax may command a fair price, but its owner will need it at the next camp.
+To use the mountain road through Rindgate, a traveler must pay the guards in iron or provisions. They will take a sack of dried fish from a family on foot and turn back a merchant offering silver. People fleeing the interior barter jewelry for provisions in town. Some pay with their tools and leave the gate with one ax fewer for the journey.
 
-### Local life
+### The jarl’s stores
 
-Families trying to reach the southern settlements sleep under local roofs while they wait for word at the gate. Vigmund Haldorsson, the jarl who governs Rindgate, once kept its stores. He still counts the food himself. When there is too little to feed the arrivals, he turns them away. A host can leave for work with six guests at breakfast and come back to an empty table.
+Local households lodge families waiting to pass. Vigmund Haldorsson, the jarl who governs Rindgate, kept its stores before he took office and still counts the provisions himself. When the remaining food will no longer sustain the newcomers, he sends them away, including those who already have beds in town.
 
 ## Stairwatch
 
 ### Midgard’s Shield
 
-On the western approach to the central mountains the open road runs up against a set of steps cut for giants. The stone shelters of Stairwatch stand below them. From the yard a traveler can see exactly why a load brought here on wheels will have to be packed again.
+Stairwatch stands on the western approach to Titan's Stair, the mountain pass cut by giants. The steps are too high for wheels. Drivers unload in a yard flanked by stone shelters, and guides lead the pack animals up the narrow tracks beside the stair.
 
-### Trade and work
+### Guides and shelter
 
-Guides make their living in the high country. A driver pays for knowledge of the ledges beside the steps and the approaches safe enough for a pack animal. When snow closes the pass, the town must find food and room for several days' traffic all at once. Drivers who planned to sleep on the far side end up helping the shelter keepers bring in fuel.
+The settlement stocks rope and iron climbing spikes. Its communal hall, the Hearthstone, offers broth, bread, and sleeping alcoves cut off from the wind. Drivers pay in fuel, iron, or labor. When snow closes the pass, the village may have several days' traffic to feed before the first pack train can leave.
 
-### Local life
+### The battle in the pass
 
-During the Second War, Vargeld’s soldiers drove the western army down through Stairwatch. Miners later freed captives from the galleries below the fighting. Local families can point out where the advance came through. The blocked underground workings have proved much harder to trace.
+In the Second War, Vargeld's troops drove the western army down through Stairwatch. During the final battle, miners used galleries beneath the pass to free prisoners the allies could never have reached from the steps. Rockfalls have since closed the workings, but guides can still trace the retreat aboveground.
 
 ## Cairn Ness
 
 ### Lake Urdvatn
 
-The houses stand on the western headland of Lake Urdvatn. From the upper windows a person can look down on a neighbor's roof and out across the water to the fishing sheds of Reedbank. Two lamps mark the deep landing. Before the War of the Dead the ferryman’s young son Leif filled them for boats from either shore. He died on the opposite shore, helping people reach the boats during the raid on Reedbank.
+Cairn Ness occupies the western headland of Lake Urdvatn, across from the fishing sheds at Reedbank. Two lamps mark its deepwater landing. Before the War of the Dead the ferryman's young son Leif filled them each evening. He died on the opposite shore helping people reach the boats during the raid on Reedbank.
 
-### Trade and work
+### The boatyards
 
-Good timber and deep water made this a boatbuilding town. Buyers from the far shore still bring a leaking hull across for repairs and return with news for both sets of relatives. A hard wind coming off the mountains can leave the boatbuilder with an unexpected guest until the channel is safe again.
+Good timber and deep water made Cairn Ness the boatyard for both shores of the lake. Reedbank fishers bring their boats across for planking and repairs, landing even heavy hulls close to the sheds. A wind off the mountains can keep the owners overnight with the households doing the work.
 
-### Local life
+### The burial house
 
-The burial house has long prepared the dead of the lakeshore. A silver coin laid beneath the tongue pays their way to Hel, queen of the dead. When some of the dead began returning under promises made to her, many here believed something had gone terribly wrong between burial and arrival. Reedbank gave those returning a roof and a place to work. Cairn Ness tried to bring them back by force. By the time peace came, the people here had buried a generation of neighbors. At the assembly afterward, their own representative was the first to speak for the right of the Returned to live among them.
+The burial house prepares the dead of the lakeshore. A silver coin beneath the tongue pays the fare to Hel, queen of the dead. When some of those buried here returned, the families who had entrusted them to Hel believed they must send them back. Their attempt to seize the Returned sheltering at Reedbank began the War of the Dead. At the first assembly after the peace, the representative from Cairn Ness was the first to speak for their right to live among the people of the lake.
 
 ## Reedbank
 
 ### Lake Urdvatn
 
-From the eastern shore of Urdvatn the reeds run a long way into the water. Families who set nets in those shallows know which gaps will take a boat back through with a full catch. Across the lake stands Cairn Ness, where many of the boats working this shore were built.
+Reedbank occupies the eastern shore of Lake Urdvatn. Reeds grow well out into the shallows, and crews bring their loaded boats in through narrow gaps to the net sheds. Many of the hulls were built in Cairn Ness, whose yards are visible across the lake.
 
-### Trade and work
+### The lakeshore fisheries
 
-Smokehouses, net sheds, and the ferry landing occupy the strip of shore above the reeds. When bad weather tears a roof off a shed, crews have only so much time to get the fish under cover. Long before the first war, a family with space on one shore could expect to find a neighbor's herring hanging in it after a storm.
+Smokehouses line the strip of dry land between the reeds and the ferry landing. Lake families have kin on both shores. Long before the war, a fishing household whose smokehouse had lost its roof in a storm could take its catch across to relatives rather than lose it.
 
-### Local life
+### Shelter for the Returned
 
-It was a net hall that the fishers first opened to the Barrowbound, people who had come back from the dead. Reedbank eventually recognized their right to own property and earn wages. A debt left behind at burial does not automatically become theirs again. The folk on this shore have had longer than anyone to learn what it means to resume a life.
+Reedbank sheltered the first known community of Barrowbound, people who had died and returned to keep an oath to Hel. The fishers gave them the hall where the crews dried their nets. After the war, Reedbank recognized the Returned as residents who could earn wages and own property. A creditor seeking payment of a debt from before a burial must obtain the borrower's consent anew.
 
 ## Beinvaka
 
 ### The Frozen Steppe
 
-Beinvaka is the one stop on the western Bone-Fields where a traveler can depend on finding company, though the households present change from one visit to the next. At the new moon, people charged with keeping the signals light fires on heaps of stones. From the open plateau the fires show the way into camp.
+Beinvaka occupies a windbreak formed by the fossil hip bones of an immense beast on the western Bone-Fields. Tents and shelters of hide and bone fill the space between them. The market draws traders throughout the month, although the herding families in camp change from one visit to the next.
 
-### Trade and work
+### The ivory market
 
-Carvers cut a pale material they call ghost-ivory from the enormous bones that give these fields their name. A craft worker wants to see the whole piece before buying. A crack too deep for a large carving may leave plenty of sound material for small fittings. Guides who know where the old bones lie also know which stretches of snow will bear a load on the return trip.
+Carvers work ghost-ivory, the pale material cut from the oldest bones, into small fittings and ornaments. Traders buy the finished carvings and sound pieces large enough for a handle or tool. They also buy provisions and hire guides who know where the wind has scoured a safe track through the drifts.
 
-### Local life
+### The new moon fires
 
-There is no town gate to announce an arrival. Families entering camp look first for people they know. Staying through the gathering gives a newcomer time to find a guide or a household traveling in the same direction before the fires go out.
+At the new moon, the keepers of the signal fires gather on the stone cairns. They name those who have been lost on the steppe and cast shavings from the carvers' work into the flames. A herder coming in by night can see the fires miles before the low tents of the camp come into view.
 
 ## The Frozen City
 
 ### The White Waste
 
-The first features people recognize through the glacier are the roofs. Farther along the face of the ice, towers come into view. The people who saw those roofs and towers enclosed in the glacier called it the Frozen City. Its inhabitants’ own name for it has been lost.
+Deep in the western face of the White Waste, a city is visible through several hundred feet of clear blue ice. No one knows its old name or the names of its builders. Travelers call it the Frozen City.
 
-### Trade and work
+### The view through the glacier
 
-A party can see these buildings from outside the glacier. There is no known landing, working gate, or open street by which a traveler can enter the city. Everything brought to the foot of the ice must be carried there, including fuel. The last settlements on the approach have more occasion to outfit travelers than to buy anything they bring back.
+Domes and slender spires rise above broad, stepped buildings. Between them run streets laid out in regular patterns. Individual towers are plain enough to draw from the foot of the glacier. Yet travelers who have sketched the streets disagree about which building stands beside which.
 
-### Local life
+### Attempts to reach the ruins
 
-People on the northern coast can name coves and houses lost to the advancing ice within living memory. The Frozen City is a different loss. No surviving family has established a claim to a house there or identified the people whose streets are visible behind the ice.
+Picks that readily cut the surrounding glacier have shattered against the clear ice in front of the ruins. Even a fire built against its surface produces no meltwater. On other parts of the coast, families can name houses overrun by the glacier within living memory. No surviving family has identified a home here.

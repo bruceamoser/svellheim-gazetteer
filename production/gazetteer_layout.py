@@ -4,28 +4,9 @@ from io import BytesIO
 from PIL import Image as Raster, ImageOps
 from reportlab.platypus import Image, Paragraph, Table, TableStyle
 
-# Centers on the 920-unit reference map. Lake villages share a lake detail
-# because the painted map does not distinguish their individual landings.
-CENTERS = {
-    "Hrafnborg": (120, 480), "Saltvik": (226, 521), "Ketilsfjord": (55, 396),
-    "Grátholm": (344, 546), "Brimstead": (633, 548), "Eldøy": (66, 588),
-    "Thornwall": (284, 470), "Ormsund": (517, 538), "Strandvik": (270, 538),
-    "Myrkwood": (192, 285), "Kolhavn": (405, 445), "Askveld": (550, 465),
-    "Rindgate": (763, 400), "Stairwatch": (388, 360), "Cairn Ness": (668, 445),
-    "Reedbank": (668, 445), "Beinvaka": (551, 374), "Frozen City": (449, 100),
-}
-
-def plate(path, width, height, *, center=None):
+def plate(path, width, height):
     with Raster.open(path) as original:
         image = original.convert("RGB")
-        if center:
-            x, y = center
-            span = 186
-            high = span * height / width
-            left = min(max(0, x-span/2), 920-span)
-            top = min(max(0, y-high/2), 665-high)
-            box = (left/920, top/665, (left+span)/920, (top+high)/665)
-            image = image.crop(tuple(round(v*s) for v,s in zip(box, image.size*2)))
         im = ImageOps.fit(image,(round(width*3), round(height*3)),centering=(.5,.48))
         buf = BytesIO()
         im.save(buf, format="JPEG", quality=90)

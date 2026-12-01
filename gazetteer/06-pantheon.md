@@ -1,141 +1,141 @@
 # The Gods of Svellheim
 
-A stranger looking for Frigg’s temple in the port of Brimstead will be sent to the lighthouse. The women who tend the light also keep a woven record of people drowned at sea. Families come from other ports to give them a name. It is common in Svellheim for a place of worship to have work of its own, work that will need doing whether anyone comes to pray that day or not.
+Brimstead’s lighthouse is also a temple to Frigg. The women who keep its light weave the names of drowned sailors into a tapestry, and families come from other ports to have their dead remembered there. In Hrafnborg, families driven out of their houses by a storm take shelter together in the timber hall dedicated to Thunar.
 
-A few people claim to have spoken with a god. Such an encounter is usually a private matter. A whole district may keep a custom founded on one person’s account, although two neighbors who observe it may have quite different opinions of what their ancestor saw.
+Accounts of the gods appearing in Svellheim are almost always accounts of a meeting with one person. The first Hearthborn child is said to have held Frigg’s firepot. Along the fjords whole towns observe a custom founded on that meeting, although they disagree about the name of the child.
 
 ## The Aesir
 
-Grimnir leads the family of gods called the Aesir. In the oldest songs, Grimnir and his brothers Vili and Vé made Midgard, the world of mortals, from the body of Ymir, the first giant. Even a god must live with the consequences of what he has done. In Svellheim that part of a person’s fate is called **Wyrd**. A promise sworn in Tyr’s hearing binds the person who made it, however expensive keeping it proves to be.
+Chieftains hold assemblies in halls dedicated to the Aesir, the gods of law, war, and the defense of settlements. Their chief is Grimnir. The creation songs tell how he and his brothers Vili and Vé slew the giant Ymir and made Midgard, the mortal world, from his body. **Wyrd** is the name given to the fate that binds even these three gods. A promise freely given can settle a person’s fate as surely as a stroke of ill fortune. Tyr lost a hand to such a promise.
 
 ### Grimnir, the All-Father
 
-The Masked One gave an eye for wisdom and hung from the World Tree to learn the runes. Rune carvers honor him with a drop of blood pressed into the grain of a carved board. To claim another person’s hard-won knowledge as one’s own is an offense against him. A reader teaching an apprentice in Hrafnborg gives the name of the person from whom a reading came. So do the witnesses who bring an old inscription before the city assembly.
+Grimnir gave an eye for wisdom and hung from the World Tree to learn the runes, the carved signs from which scholars read both words and omens. In Hrafnborg a carver staining a new inscription presses a drop of blood into the wood for him. An apprentice learns who first deciphered each difficult sign. To take credit for learning that cost someone else dearly is an offense against the All-Father.
 
-Rulers also seek Grimnir’s counsel, especially before a war. At a royal hall his place may be a bench kept for a traveler. A ruler who gave an evening’s hospitality to a poorly dressed stranger might discover afterward how much the guest had known about the road ahead. Such accounts have earned Grimnir welcome at a good many tables. Ravens gathering on the roof are taken for his sign.
+Kings seek his counsel before a war. A bench at the royal table stands open to a traveler in honor of the god, who is said to come in disguise. Stories of chieftains who fed him unawares account for another of his names, the Masked One. Ravens gathering on the roof of a hall are his sign.
 
 ### Thunar, the Thunderer
 
-Thunar’s worshipers build storm shelters big enough to house everyone on a street. In Hrafnborg his temple is a high timber hall with iron straps around its posts. When a storm lifts the roofs off the houses below it, families carry bedding up the hill. A carpenter who can repair a rafter and a child big enough to fill the water buckets both have work there. A nail hammered into the threshold is the ordinary householder’s offering.
+Thunar protects households against storms. His temple at Hrafnborg is a tall timber hall, its posts bound with iron, where a whole street can take shelter if the roofs go. The people who come up the hill bring their bedding and help repair the damaged houses. At home, a nail driven into a threshold is an offering for the god’s protection.
 
-Thornwall keeps its muster at a temple built much like this one. The open floor gives the coastal defenders room to form up and leaves the benches against the wall for people waiting on word of their families. Refusing a neighbor shelter in a storm is a grave offense to the god whose protection the defenders have gathered to ask.
+The temple at Thornwall serves as the muster hall for the coastal defenders. When a company goes out, their families wait on the benches along the walls and leave the floor clear to receive the wounded. Thunar’s followers owe shelter to any neighbor overtaken by a storm.
 
 ### Tyr, the Hand Given
 
-The wolf Fenrir suspected a trick when the gods asked to bind him beneath the World Tree. He demanded that one of them put a hand between his teeth as a pledge that they would let him go. Tyr gave him his right hand. When the gods left the binding in place, Fenrir closed his jaws. The people who honor Tyr remember whose hand paid for that broken promise. At a public assembly a parent may offer their own service to settle a claim. A grown child must speak for themselves.
+The wolf Fenrir suspected a trick when the gods asked to bind him beneath the World Tree. He demanded that one of them put a hand between his teeth as a pledge that they would let him go. Tyr gave him his right hand. When the gods left the binding in place, Fenrir closed his jaws. An oath sworn in Tyr’s name can bind only the person who speaks it. A parent may offer to work off a debt but cannot pledge a grown child’s labor.
 
-The oath-halls above the upper Ormá are among Tyr’s oldest places of worship. Inside, traveling families can hear the terms on which a household keeps the river crossing. When a new keeper takes the ford, the duties are read aloud. The candidate wears a single scale from the former keeper’s armor and must answer before witnesses. Elsewhere a toolmaker, a judge, or two families ending a feud may ask Tyr to witness their word. A broken blade laid down by former enemies honors the same god.
+The oath-halls above the upper Ormá are among Tyr’s oldest places of worship. The families there keep the cattle fords. When a keeper steps down, the household reads the duties aloud before witnesses. The successor wears a scale from the old keeper’s armor and may still refuse the charge. Elsewhere in Svellheim families ending a feud break a blade together and call on Tyr to witness the peace.
 
 ### Hallinskidi, the Watchman
 
-On the eastern coast Hallinskidi’s sanctuaries stand on the headlands. A tower has a light for a clear night and a horn for fog. Oil brought as an offering goes straight into the supply used by the keepers. A crew from a foreign harbor has as much claim to the beacon as a fisher trying to find the landing below her own house.
+The Lumenkin keep watch for Hallinskidi from beacon towers on the eastern headlands. Oil given to the god supplies the lamps. In fog, when pilots can no longer see the light, the keepers sound a horn. Any ship approaching the coast is entitled to their help.
 
-Lumenkin families tell why. When their ancestors crossed into this world, two brothers were still on the far side as the passage began to close. Hallinskidi held it open until both were through. A keeper who takes his watch in the god’s name stays until someone comes to relieve him. Charging a frightened stranger to show the safe channel would disgrace the whole tower.
+The duty dates to the Lumenkin account of their crossing into the mortal world. Two brothers were still on the far shore when the passage began to close. Hallinskidi held it open until both reached safety. A keeper in his service stays at the beacon until relieved and may never charge a foreign crew to guide it through the channel.
 
 ### Frigg, the Hearth-Mother
 
-Fjord children learn about Frigg on the errand that takes a pot of coals from their own hearth to a neighbor’s. The two households eat together and agree on whom they can feed and house through winter. The child carries the fire because Frigg gave her own pot to the first child she drew from the clay of the fjords.
+At the start of winter, fjord children carry covered pots of coals to neighboring houses. The families eat together and agree on lodging and food for the coming season. A child carries the fire because Frigg entrusted her own pot to the first child she drew from the clay of the fjords.
 
-At Brimstead a family who has lost someone at sea can climb to the lighthouse with a lock of hair to be woven into cloth. The keepers will show them the names already worked into the memorial tapestry. A child too young to remember a drowned parent can come back years later and find the same name. At home, a little bread left beside the hearth is an offering to the goddess whose care extends to these absent members of a household.
+Frigg is also the keeper of the names of the dead. At Brimstead the family of a drowned sailor can bring a lock of hair to be woven into the lighthouse tapestry. The keepers preserve the work of earlier generations. A child who never knew her father can still find his name there. In household worship, mourners set bread beside the hearth for Frigg.
 
 ### Bragi, the Mead-Bonded
 
-A skald earns a place in a crowded hall by carrying news, remembering verses, and knowing enough of the families present to get the names right. In the great wars, a singer might be the only person to bring a mother the name of the shore where her son had been buried. Bragi protects the bearer of unwelcome news. To harm a messenger for the message he brings is to offend the god.
+Skalds are traveling poets who carry news between halls. Their verses preserve the names of the dead as well as the places where they fell. In wartime a skald might bring a family its only account of a soldier’s burial. Bragi protects messengers, and even a lord who receives word of a defeat owes the bearer safe conduct.
 
-On Eldøy, wind has worn hollows in the volcanic rock where one voice can carry to an entire gathering. Skalds honor Bragi there by offering verses of their own. Indoors they pour mead on the hearth. Someone making a boast over Bragi’s cup can expect the singer, and everyone within earshot, to remember the words next time they meet.
+On Eldøy the wind has hollowed out the volcanic rock until a single voice can carry across an entire gathering. Skalds meet there to offer Bragi new verses. In a hall they pour mead on the hearth. A boast made over Bragi’s cup is a public undertaking. Those who heard it can call on the skald to repeat the speaker’s exact words.
 
 ### Forseti, the Arbiter
 
-In the northern bathing settlements the washhouse is neutral ground. Two families can come armed as far as the door. Inside, the hosts are answerable for their safety. A hearing held there ends with the terms spoken in a language each party understands, and bread is set out for the families to share once they have agreed.
+In the northern bathing settlements, enemies seeking a truce meet at a washhouse dedicated to Forseti. Both parties leave their weapons outside. Their hosts guarantee their safety, provide interpreters, and set out bread to share once the terms have been accepted.
 
-Forseti, son of Balder, is the patron of these hearings. A woman named Una once asked Surt, the fire giant, to melt the hinges on a gate that had shut her sister out in the cold. The giant came down himself, and the paving stones began to glow under his feet. Forseti called Una before him and had her repeat her request in Surt’s hearing. Surt took the gate away. In the bathing settlements a person whose life depends on a hearing has the same right Una had to say exactly what she meant. Drawing a blade in sanctuary or breaking a truce one has negotiated offends him.
+Forseti, son of Balder, heard the first such dispute. After her sister froze outside a locked gate, a woman named Una called on Surt, the fire giant, to melt its hinges. The stones of the valley began to glow under his feet. Forseti had Una repeat her request in the giant’s hearing, then gave Surt leave to take the gate away if he spared the valley. Under Forseti’s protection, a person affected by a judgment can speak in their own language and hear the terms before they agree.
 
 ## The Vanir
 
-The Vanir have kin in green Vanaheim and in Asgard, where several went to live when their family made peace with the Aesir. To visit their sanctuaries in Svellheim, a traveler must often go beyond the town walls. There is a god’s stone at the edge of the barley, another shrine above the water deep enough to float a sea boat, and a sacred grove of old yews on the Singing Islands.
+The Vanir are the gods of the growing season, wild country, and the sea. Their home is Vanaheim. Several went to live among the Aesir in Asgard after the two families of gods made peace. Their sanctuaries in Svellheim are often outdoors. On the upper Ormá, Freyr has a standing stone beside the barley fields. On the Singing Islands, the old yew groves are sacred.
 
 ### Mardöll, the Lady of the Field
 
-Mardöll hears lovers’ vows and receives half the people killed in battle. Her followers have a duty at the burial meal that has sometimes caused trouble in a grieving household. The person the dead loved has a right to mourn them. Even a family that opposed the match must make a place at the table. In ports along the Weeping Coast, that may mean sending word to someone two landings away who has yet to hear of the loss.
+Mardöll hears lovers’ vows and receives half the people killed in battle. Along the Weeping Coast, her worshipers send word of a death to the dead person’s lover, even when the family opposed the match. At the burial meal the lover has a right to a seat among the mourners.
 
-Her offerings can be made at home. A lover may bury a piece of jewelry in the earth. A household that has already sold its silver can put out cream for the goddess’s cats. Gold that stays warm in the hand is one of the signs by which people claim to have known her presence.
+Jewelry buried in the earth is an offering to Mardöll. People without silver set out cream for the cats sacred to her. Gold that stays warm long after it has left the hearth is taken for a sign of her presence.
 
 ### Njoror, the Sea-King
 
-Above the rope bridges at Strandvik, a shrine faces water deep enough that anything cast into it is gone for good. A pilot about to sail can lean out from the cliff and give Njoror a piece of gold. Many who climb there are watching a boat leave. They ask the Sea-King for enough open water to see it home again.
+Njoror rules the winds and the thaw. His shrine at Strandvik stands above a cliff where egg collectors cross rope bridges to the nesting ledges. A sailor asking for a safe passage casts a piece of gold into the deep water below. Families come up to the shrine to watch the boats leave and pray for open water on their return.
 
-Sailors who keep his observances leave the albatross alone, however poor the catch, and dislike hearing anyone whistle aboard. In the years since the southern route froze, reports of gulls far inland have traveled quickly between ports. Some pilots take them as a sign of a coming break in the ice. A pilot still has to go down to the water and see.
+The albatross is sacred to Njoror, and whistling aboard ship offends him. Since ice closed the southern route, pilots have watched for gulls flying inland, one of the Sea-King’s omens. Some take these flights as a promise of a thaw. The southern harbors have seen no such thaw in three years.
 
 ### Freyr, Lord of the Stack
 
-The stack in Freyr’s title was once a sight familiar to every child along the Ormá. After the grain had been cut and bound, the reapers gathered the sheaves to keep them dry. The last sheaf belonged to Freyr. Anyone carrying a blade for fighting left it outside the field in memory of the god who gave up his sword for love.
+Freyr’s title comes from the stacks of grain that once stood all along the Ormá after harvest. Reapers left the last sheaf for him and poured honey over a standing stone at the edge of the field. The god gave up his sword for love. By custom anyone carrying a weapon leaves it at the field boundary during the harvest.
 
-A standing stone at the field edge serves as his altar. Households brought honey there after the harvest and poured it over the stone. The upper river villages still gather on the old date. With the ground frozen, a family may have only the seed barley it has managed to keep from the mill. The god’s stag can cross those fields in safety, even now.
+Upper river villages still gather on the old harvest date, although the ground has stayed too hard to sow. Stags are sacred to Freyr. Even in winters when the grain stores are empty, his followers spare the stags that graze on their land.
 
 ### Skadi, the Snow-Shoe Goddess
 
-Cragbound guides tell how Skadi led the children of a giant to grazing land in the high mountains. Ashmarked hunters remember the goddess finding their ancestor frozen into a sledge harness with a load of meat her children needed. The two peoples have long worshiped Skadi on either side of the same range.
+Skadi, a giant’s daughter, has followers on both slopes of Midgard’s Shield. Cragbound herders credit her with leading their ancestors to the high pastures. Ashmarked hunters tell how she found their ancestor frozen into a sledge harness at the edge of the Greenweald and freed her to bring her kill home to camp.
 
-Search parties leave a piece of frozen meat on a high rock where the snow will not bury it. They give wolves room at a kill, even when winter has made both hunters and wolves lean. On those same heights the Lady of Vengeance hears a harder kind of prayer. A kinsman can undertake to remember a death for which no one has answered. Other members of the household may spend years living with that undertaking.
+Search parties leave meat on a high rock for the goddess. Hunters spare the wolf and give it room at a kill. Skadi is also the Lady of Vengeance. A worshiper who swears to avenge a relative’s death undertakes to pursue the debt even after the rest of the family wants peace.
 
 ### Idunn, Keeper of Apples
 
-Before fuel raids burned the Greenweald, trees beside its village springs bore a small sour apple that the Tonttu traced to Idunn’s own hand. She keeps the fruit on which the gods depend for their youth. In the Tonttu account of their beginnings, the spirit of a spring told Idunn she could hear children among the roots. The spring would soon flood. Idunn lowered an apple to them. The first boy bit into it, and she drew him up still hanging on by his teeth.
+Idunn tends the apples that keep the gods young. In the Tonttu account of their beginnings, a spring spirit heard children beneath the roots of the Greenweald as the waters began to rise. Idunn lowered an apple between the roots and drew the first child to safety hanging on by his teeth. The last child came up with seeds in her hand.
 
-Around Askveld a few growing trees still bear the names of villages that burned. Families carried the cuttings out themselves. An Idunn garden can occupy the width of a house wall in a charcoal town. Neighbors bring apple seeds at midsummer and teach their children which new growth will take a graft. Live wood from such a tree must be spared even when the household is short of fuel.
+When raids for fuel set the Greenweald alight, families saved cuttings from their fruit trees. Some now grow against the walls of houses in Askveld and bear the names of the lost villages they came from. At midsummer neighbors bring seeds for Idunn and teach their children to graft the old stock onto young trees. Her followers forbid cutting living wood for fuel.
 
 ### Ullr, the Glory-Hunter
 
-Ullr keeps the gods’ seat during Grimnir’s absences. Hunters honor him for skill with a bow. In the woods above the coast an archer may hang a ring from a yew bough at the practice ground. Other hunters recognize the offering and leave it there.
+Ullr holds the gods’ seat during Grimnir’s absences. Among hunters he is the master of the bow. In the surviving woods above the coast archers hang rings on the boughs of the yews where they practice. A ring left there belongs to the god.
 
-People called to a duel also ask Ullr to witness their agreement. In a settlement on the edge of the Ashen Woods, the same ground used for shooting can give both parties a clear view of the field before they choose weapons. A fighter who accepts the terms and then cheats has wronged the god as well as the opponent. That is grounds for a grievance long after the witnesses have carried the wounded home.
+On the outskirts of the Ashen Woods, the archery ground also serves as a dueling field. The contestants agree to the ground and weapons before witnesses and call on Ullr to uphold the terms. His followers are forbidden to refuse a fair challenge or to cheat once they have accepted one.
 
 ## The Ascended
 
-The Ascended were mortals. Most are remembered by the work that won them a following, and people still doing that work keep their worship alive. A pilot who has asked Njoror for wind may turn to the Mariner for the judgment to sail by it.
+The Ascended were mortal. Each earned a following in life, and generations of people in the same calling have honored them since. Their worship sits easily beside that of the older gods. Ormsund’s pilots ask Njoror for favorable winds and the Mariner for the skill to bring a crew home.
 
 ### The Shield-Maiden and the Bear-Sark
 
-Thornwall’s ruling family claims descent from the Shield-Maiden. The people with the clearest cause to pray to her are those who have carried a wounded companion off a field while someone else held the way open. Her memorials have a place in the same timber hall where the coastal defenders muster.
+The Shield-Maiden is the patron of soldiers who defend people unable to fight. Thornwall’s ruling family claims her as an ancestor. Her memorials stand in the coastal muster hall, where a company assembles before marching and leaves its wounded when it comes home.
 
-Soldiers who must meet a charge call on the Bear-Sark. They ask for the fury to stand their ground. Companions who know what they are asking also undertake to bring them home when the fighting is over. A veteran who takes a place beside a frightened recruit serves both patrons in the course of the same day.
+The Bear-Sark is the patron of battle fury. Soldiers invoke him when they must hold their ground against a charge. Others in the company undertake to recover the wounded and bring them home. Among the coastal defenders, keeping that promise honors the Shield-Maiden.
 
 ### The Law-Speaker and the Staff-Carrier
 
-The Law-Speaker belonged to the people who kept judgments in memory before a town could consult a written record. At the assembly in Hrafnborg an elder still has to recite the law and tell those hearing the case how an earlier one was settled. To leave out a condition that a dead witness took pains to secure would betray the patron of that work.
+Before a town kept written records, the Law-Speaker learned its judgments by heart. Elders at the Hrafnborg assembly still recite the law and describe how earlier courts settled similar cases. They must recite the terms in full, including any condition agreed to in an earlier hearing whose witnesses have since died.
 
-The Staff-Carrier, called the Volva, has followers among wandering seers and those driven from their own homes. Her place at a roadside shelter is the dry spot laid out for the next arrival. The household that admits a stranger may learn little more about its guest than that someone was willing to spare them a night in the snow.
+The Staff-Carrier, also called the Volva, is the patron of wandering seers and exiles. People driven from their homes ask her for shelter. Her worshipers reserve a dry sleeping place for the next arrival at a roadside shelter, including strangers who decline to give their names.
 
 ### Volund the Smith
 
-Smiths honor Volund at their own forges. In Myrkwood, where the houses stand over wet ground, a well-made iron lock must bear years of damp and still open when the key turns. A master teaching an apprentice to fit its moving parts has a piece of the patron’s work to show. People bring fine mechanisms to the forge for others to study before an owner takes them home.
+A forge serves as Volund’s shrine. The smiths of Myrkwood make locks for houses raised on stilts over the bog. Apprentices learn to fit the parts of a lock closely enough to keep a house secure, with room for the key to turn after a wet winter. When a master finishes an unusually fine mechanism, other smiths may examine the work before the owner takes it home.
 
-Volund’s stories also tell of traps made with exquisite care and of the people for whom he made them. A smith who accepts a commission can sometimes guess what the customer means to do with it. Apprentices hear the less comfortable stories, too.
+Volund is as well known for the traps he made in vengeance as for the tools he forged. Both kinds of work appear in the stories masters tell their apprentices. A craftsman seeking redress for an injury can pray to the same patron who taught him his trade.
 
 ### The Mariner and the Horse-Lord
 
-Ormsund’s pilots still know the stars by which a boat could hold a southerly course after the lights on the coast had gone below the horizon. They teach them from the landings where grain used to change hands. Remembering how to bring a crew safely into port is the Mariner’s observance, even in years when the ships cannot leave.
+The Mariner’s followers at Ormsund still teach their apprentices to steer by the stars. Ships once left these grain landings for a southern coast beyond sight of any beacon. Even with the sea route closed, pilots teach the southerly course from the home shore.
 
-At the other end of the same landing a wagoner peels the wet harness from a horse that has been pulling all day. The Horse-Lord’s shelter has room for animals and someone to stay with them after the drivers have gone inside. A host who accepts a traveler with a failing mount has accepted two guests into his care.
+The Horse-Lord protects the wagon teams that once met those ships and their drivers. A shelter dedicated to him has room for mounts and for someone to tend them. By the custom of his followers, admitting a traveler whose horse is failing obliges the host to put the animal under cover as well.
 
 ## The powers people fear
 
-A burial worker who prays to Hel, a Cragbound family mourning the first giant, and someone reckless enough to summon Surt have very different intentions. The dead have a burial house in most towns. The rites observed for the first giant and the lord of fire are harder for a visitor to find.
+Most towns have a burial house where workers wash and dress the dead for their journey to Hel’s hall. Worship of the first giant Ymir is most common among his mountain kin. Surt, the giant who rules the realm of fire, has few worshipers even in the villages below the crater that bears his name.
 
 ### Hel, Queen of the Dead
 
-At Cairn Ness the burial house has water for washing, clean clothes, and a coin for the person who died without kin to provide one. The worker who puts silver beneath the tongue addresses Hel as the Hostess. A stranger should arrive at her hall with the same means to pay as someone whose family could attend the burial.
+At Cairn Ness the burial house supplies clean clothes, water for washing the dead, and silver for anyone who dies without kin. The worker places a coin beneath the tongue as payment for the journey. At a burial, Hel is addressed as the Hostess who will receive the traveler.
 
-Older temple verses give Hel the dead found unworthy of a place elsewhere. Some of the dead have come back to tell of a meeting no burial worker witnessed. These Barrowbound speak of suffering if they stayed and a promise they could choose to make if they wanted to leave. At Reedbank a family can welcome someone home without knowing the terms. There is still no agreed account of what happens to those who have kept their last promise.
+Older temple verses consign to Hel those judged unworthy of a place elsewhere. The Barrowbound who have returned from her hall give a more personal account. Each remembers being offered a choice between suffering in Hel’s house and returning home to fulfill a promise. By the custom of Reedbank, the terms belong to Hel and the person who swore. What happens once the promise is fulfilled remains unknown.
 
 ### Surt, Lord of Muspelheim
 
-The largest crater in the volcanic north is called Surt’s Forge. The giant for whom it is named rules Muspelheim, the realm of fire. In songs of the world’s ending he brings enough fire to burn all that lives. Below the crater, Cinderbound families have a more particular memory of his coming.
+The largest crater in the volcanic north bears the name Surt’s Forge. The giant rules Muspelheim, the realm of fire. In songs of the world’s ending he comes forth to burn it, and his few worshipers welcome the destruction those songs foretell.
 
-In their account, a woman named Una asked him to melt the hinges on a gate that had kept her sister out in the cold. His first steps into the valley threatened the very people she meant to help. A bronze key kept among the family memorials recalls the house the two sisters shared. Hearths on the terraces may need rekindling several times in a night, yet the families there make no offering to Surt for fire. His few worshipers are people who would welcome the destruction the songs foretell. A black cloud rising from his crater gives the valley reason to watch the wind and see where the ash will fall.
+Cinderbound villagers below the crater recall the time their ancestor Una asked Surt to melt the hinges on a gate. His approach nearly destroyed the valley. The heat melted Una’s bronze key, the last thing she had taken from her sister’s body. Some families keep a bronze key among their memorials to recall the sisters’ loss. Although their gardens depend on volcanic heat, they give Surt no offerings for fire.
 
 ### Ymir, the First Giant
 
-The mountains called Midgard’s Shield are Ymir’s bones in the creation songs. Cragbound families who count the first giant among their kin have good reason to hold a funeral in a high gully. Each mourner calls a name into the rock and listens while the mountain gives it back. The family believes its oldest kinsman still carries their voices.
+In the highland creation songs the peaks of Midgard’s Shield are the bones of Ymir. Cragbound families hold funerals in gullies where each mourner can call the name of the dead into the rock and hear it returned. They believe their oldest kinsman carries the names of his descendants.
 
-There are also adherents of Ymir who undertake never to light a fire. In the third year of Fimbulwinter a follower who keeps that oath depends on someone else to kindle the cooking fire or must live within reach of a natural flame spring. Even among the giant’s kin, few take the vow.
+A few of Ymir’s adherents undertake never to light a fire. They may warm themselves beside a fire another person has kindled. Some keep the vow through Fimbulwinter by settling near a flame spring, where fire rises naturally out of the rock.

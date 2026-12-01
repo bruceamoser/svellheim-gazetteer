@@ -1,8 +1,8 @@
 """Build the illustrated reading edition from the Markdown chapters."""
 from cover_border import gold_interlace, interior_braid
 from companion_layout import companion_pages
-from regional_art import prepare_maps
-from gazetteer_layout import CENTERS, SETTLEMENT_ART, FOLIOS, FOLIO_TITLES, FOLIO_SPOTS, FolioHeading, balanced, columns as entry_columns, plate
+from regional_art import atlas_overview, prepare_maps, region_plate, settlement_plate
+from gazetteer_layout import SETTLEMENT_ART, FOLIOS, FOLIO_TITLES, FOLIO_SPOTS, FolioHeading, balanced, columns as entry_columns, plate
 from math import cos, radians, sin
 from reportlab.graphics.shapes import Circle, Drawing, Line, String, Wedge
 from io import BytesIO
@@ -347,7 +347,9 @@ def layout_gazetteer(path, pages):
             flow.extend([Spacer(1,10), entry_columns(index_links[:midpoint], index_links[midpoint:], (COLUMN,COLUMN),GUTTER)])
             opener_art = {"04-atlas":"ormsund-silver-era", "02-hrafnborg":"brimstead-weavers", "05-ancestries":"deepforged-hold"}
             if f.stem=="04-atlas":
-                flow.extend([Spacer(1,12),art("maps/svellheim-painted-atlas.png",395)])
+                overview = atlas_overview()
+                overview.hAlign = "CENTER"
+                flow.extend([Spacer(1,12),overview])
             else:
                 flow.extend([Spacer(1,12),plate(ART/(opener_art[f.stem]+".png"),full,252 if f.stem=="05-ancestries" else 245)])
             for name, content in zip(names, chunks[2::2]):
@@ -356,22 +358,20 @@ def layout_gazetteer(path, pages):
                 lines = [line for line in lines if not line.startswith("![") and line not in ("## Interior Belt","## Northern Belt")]
                 flow.extend([PageBreak(), Paragraph(section,label), entry_heading(name, f.stem+"-"+slug(name), 2, heads[1])])
                 if f.stem == "04-atlas":
-                    region_map, scene = images
-                    map_file = f.parent/region_map[2]
+                    _, scene = images
+                    chart = region_plate(name)
                     divider = next(i for i,line in enumerate(lines) if line.startswith("#### Trade"))
                     prose = entry_columns(entry_text(f,lines[:divider]),entry_text(f,lines[divider:]),(COLUMN,COLUMN),GUTTER)
-                    with Raster.open(map_file) as im:
-                        aspect = im.width/im.height
-                    if aspect >= 1.9:
-                        map_width = min(full, 217*aspect)
-                        flow.extend([art(map_file,map_width), Spacer(1,12),prose,Spacer(1,12)])
-                        available = min(160,572 - map_width/aspect - prose.wrap(full,2000)[1])
-                        flow.extend([plate(f.parent/scene[2],full,max(70,available)),Paragraph(escape(scene[1]),caption)])
+                    scene_path = f.parent/scene[2]
+                    legend = Paragraph(escape(scene[1]),caption)
+                    if chart.width==full:
+                        flow.extend([chart,Spacer(1,12),prose,Spacer(1,12)])
+                        room = min(160,572-chart.height-prose.wrap(full,2000)[1])
+                        flow.extend([plate(scene_path,full,max(48,room)),legend])
                     else:
-                        map_width = min(COLUMN,245*aspect)
-                        flow.extend([entry_columns([art(map_file,map_width)],
-                                                   [plate(f.parent/scene[2],COLUMN,206),Paragraph(escape(scene[1]),caption)],
-                                                   (COLUMN,COLUMN),GUTTER), Spacer(1,16),prose])
+                        scene_width = full-chart.width-GUTTER
+                        flow.extend([entry_columns([chart],[plate(scene_path,scene_width,chart.height),legend],
+                                                   (chart.width,scene_width),GUTTER),Spacer(1,16),prose])
                 elif f.stem == "05-ancestries":
                     cut = max(i for i,line in enumerate(lines) if line.startswith("### "))
                     short_profile = len(" ".join(lines).split()) < 485
@@ -389,10 +389,9 @@ def layout_gazetteer(path, pages):
                                  balanced([Paragraph(inline(line,f),myth_style) for line in lines[cut+1:]],COLUMN,GUTTER)])
                 else:
                     region = "The Splintered Fjords" if name=="Hrafnborg" else lines.pop(0)[4:]
-                    location = CENTERS[name.removeprefix("The ")]
                     split = next((i for i,line in enumerate(lines) if line.startswith("### ")), len(lines))
-                    district = "Lake Urdvatn · western shore" if name=="Cairn Ness" else ("Lake Urdvatn · eastern shore" if name=="Reedbank" else name)
-                    inset = plate("maps/svellheim-painted-atlas.png", COLUMN, 171, center=location)
+                    district = "Western shore of Urdvatn (approx.)" if name=="Cairn Ness" else ("Eastern shore of Urdvatn (approx.)" if name=="Reedbank" else name)
+                    inset = settlement_plate(name,COLUMN,171)
                     flow.extend([entry_columns([Paragraph(escape(region),entry_sub),*entry_text(f,lines[:split])],
                                                [inset,Paragraph(f'<link href="#map">{escape(district)} · World map, p. 5</link>',caption)],
                                                (COLUMN,COLUMN),GUTTER), Spacer(1,13)])
