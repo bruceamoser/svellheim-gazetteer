@@ -1,6 +1,8 @@
 """Build the illustrated reading edition from the Markdown chapters."""
 from cover_border import gold_interlace, interior_braid
+from companion_layout import companion_pages
 from regional_art import prepare_maps
+from gazetteer_layout import CENTERS, SETTLEMENT_ART, FOLIOS, FOLIO_TITLES, FOLIO_SPOTS, FolioHeading, balanced, columns as entry_columns, plate
 from math import cos, radians, sin
 from reportlab.graphics.shapes import Circle, Drawing, Line, String, Wedge
 from io import BytesIO
@@ -20,8 +22,8 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.platypus import (BaseDocTemplate, CondPageBreak, Flowable, Frame, FrameBreak, Image, NextPageTemplate,
-                                PageBreak, PageTemplate, Paragraph, ParagraphAndImage, Spacer, KeepTogether, Table, TableStyle)
+from reportlab.platypus import (BaseDocTemplate, CondPageBreak, Frame, Image, NextPageTemplate,
+                                PageBreak, PageTemplate, Paragraph, Spacer, Table, TableStyle)
 
 ROOT = Path(__file__).resolve().parents[1]
 os.chdir(ROOT)
@@ -48,7 +50,6 @@ def style(name, font, size, leading, color, **kw):
                           textColor=HexColor(color), **kw)
 
 body = style("body", "Book", 10, 13.35, INK, spaceAfter=5, allowWidows=0, allowOrphans=0)
-atlas_body = ParagraphStyle("atlas text",parent=body,leading=13.5,spaceAfter=5)
 label = style("label", "Label", 9, 13, RUST, spaceAfter=9, keepWithNext=True)
 heads = [None] + [style("h"+str(i), "BookBold", size, lead, BLUE, keepWithNext=True,
                        spaceBefore=before, spaceAfter=after)
@@ -56,7 +57,6 @@ heads = [None] + [style("h"+str(i), "BookBold", size, lead, BLUE, keepWithNext=T
                                                   (3,14,17,8,4),(4,12,15,6,4)]]
 caption = style("caption", "BookItalic", 9, 12, BLUE, spaceBefore=5, spaceAfter=9)
 STORIES = sorted(Path("stories").glob("[0-9]*.md"))
-PROFILE_NAMES = [p.stem.capitalize() for p in sorted((ART/"peoples").glob("*.png"))]
 
 @lru_cache(maxsize=None)
 def jpeg(path):
@@ -68,14 +68,6 @@ def jpeg(path):
 def art(path, width):
     with Raster.open(path) as im:
         return Image(BytesIO(jpeg(path)), width=width, height=width*im.height/im.width)
-
-SPOTS = {
-    "How a city came to hold the keys": ("grain-carter", 86, 105, "left"),
-    "Settlements of the high ranges": ("cragbound-guide", 80, 114, "right"),
-    "Frigg's portion": ("ember-pot", 98, 80, "left"),
-    "The names borne at the ford": ("ormsbani-scale", 96, 78, "right"),
-    "Frigg, the Hearth-Mother": ("weaving-shuttle", 115, 66, "right"),
-}
 
 def spot(name, max_width, max_height):
     with Raster.open(ART/"spots"/(name+".png")) as im:
@@ -148,58 +140,27 @@ def publication_page(source, heading_style, book_style, credit_style):
     return flow
 
 
-def manuscript_image(path, legend, *, grouped=True):
-    with Raster.open(path) as source:
-        im = source.copy()
-    if path.parent.name == "peoples":
-        bounds = im.getchannel("A").point(lambda a: 255 if a > 20 else 0).getbbox()
-        im = im.crop(bounds)
-        width = min(COLUMN, 258 * im.width / im.height)
-        height = width * im.height / im.width
-        im.thumbnail((round(width*4),round(height*4)),Raster.Resampling.LANCZOS)
+def portrait_image(path, max_width, max_height):
+    with Raster.open(path) as image:
+        bounds = image.getchannel("A").point(lambda a: 255 if a>20 else 0).getbbox()
+        cutout = image.crop(bounds)
+        scale = min(max_width/cutout.width,max_height/cutout.height)
+        width,height = cutout.width*scale,cutout.height*scale
+        cutout.thumbnail((round(width*4),round(height*4)),Raster.Resampling.LANCZOS)
         buf = BytesIO()
-        im.save(buf,format="PNG")
-        return [Image(BytesIO(buf.getvalue()),width,height,mask="auto"),Spacer(1,8)]
-    if path.parent.name == "regions":
-        # Show the complete map window. Lettering at its edges is never clipped by a frame.
-        height_limit = 115 if path.stem == "the-splintered-fjords" else 167
-        width = min(COLUMN, height_limit * im.width / im.height)
-        return [art(path,width),Spacer(1,7)]
-    height = 88 if path.stem == "hrafnborg-cover" else 118
-    im = ImageOps.fit(im.convert("RGB"),(int(COLUMN*4),height*4),centering=(.5,.52))
-    buf = BytesIO()
-    im.save(buf, format="JPEG", quality=95)
-    plate = [Image(BytesIO(buf.getvalue()), COLUMN, height), Paragraph(escape(legend), caption)]
-    return [KeepTogether(plate)] if grouped else plate
+        cutout.save(buf,format="PNG")
+    buf.seek(0)
+    return Image(buf,width,height,mask="auto")
 
 
-TAILPIECES = {
-    "03-history": "harbor-tally",
-    "01-the-age-of-embers": "ember-pot", "02-hrafnborg": "store-key",
-    "06-pantheon": "weaving-shuttle", "07-reckonings": "harbor-tally",
-}
-
-
-class Tailpiece(Flowable):
-    """Set a small illustration in the space left below a section's final paragraph."""
-    _ZEROSIZE = True
-
-    def __init__(self, name):
-        super().__init__()
-        self.name = name
-
-    def wrap(self, available_width, available_height):
-        self.image = None
-        if available_height < 62:
-            return 0, 0
-        self.image = spot(self.name, available_width * .8, min(150, available_height - 14))
-        self.width, self.height = available_width, self.image.drawHeight + 12
-        return self.width, self.height
-
-    def draw(self):
-        if self.image:
-            self.image.drawOn(self.canv, (self.width-self.image.drawWidth)/2, 0)
-
+def paper(c, doc):
+    c.saveState()
+    c.setFillColor(HexColor("#fffcf6"))
+    c.rect(0,0,W,H,stroke=0,fill=1)
+    outer = 0 if doc.page%2==0 else W-6
+    c.setFillColor(HexColor("#ebe3d5"))
+    c.rect(outer,0,6,H,stroke=0,fill=1)
+    c.restoreState()
 
 def footer(c, doc):
     c.setStrokeColor(HexColor("#cdbfae"))
@@ -263,7 +224,7 @@ def layout_gazetteer(path, pages):
                      topPadding=0, bottomPadding=0)
     columns = [frame(M, COLUMN), frame(M+COLUMN+GUTTER, COLUMN)]
     for key, fn, size in [("cover",cover,(W,H)),("front",footer,(W,H)),("body",footer,(W,H)),("map",atlas,(H,W))]:
-        callback = {"onPageEnd": fn} if key in ("body","front") else {"onPage": fn}
+        callback = {"onPage": paper, "onPageEnd": fn} if key in ("body","front") else {"onPage": fn}
         doc.addPageTemplates(PageTemplate(key,columns if key == "body" else [frame(M,W-2*M)],pagesize=size, **callback))
     flow = [Spacer(1,1),NextPageTemplate("front"),PageBreak(),Spacer(1,18),
             Paragraph("SVELLHEIM",label),Paragraph("World Gazetteer",heads[1]),
@@ -304,10 +265,10 @@ def layout_gazetteer(path, pages):
     foreword = Path("editorial/foreword.md").read_text().strip().split("\n\n")
     opening = Paragraph("Foreword",heads[1])
     opening.destination = ("foreword","Foreword",1)
-    flow.extend([opening, art(ART/"roadside-shrine.png",(W-2*M)*.93),Spacer(1,10)])
-    flow.extend(Paragraph(escape(para),body) for para in foreword[1:])
+    flow.extend([opening, plate(ART/"roadside-shrine.png", W-2*M, 211), Spacer(1,18),
+                 balanced([Paragraph(escape(para),body) for para in foreword[1:]], COLUMN, GUTTER)])
     flow.extend([NextPageTemplate("map"),PageBreak(),Spacer(1,1)])
-    flow.extend([NextPageTemplate("body"),PageBreak()])
+    flow.extend([NextPageTemplate("front"),PageBreak()])
     def entry_heading(text, key, level, face):
         heading = Paragraph(escape(text), face)
         heading.destination = (key, text, level)
@@ -317,39 +278,55 @@ def layout_gazetteer(path, pages):
         result = []
         for line in lines:
             if line.startswith("#"):
-                result.append(Paragraph(escape(line.lstrip("# ")), heads[4]))
+                result.append(Paragraph(escape(line.lstrip("# ")), entry_sub))
             elif line.strip():
-                result.append(Paragraph(inline(line, source), body))
+                result.append(Paragraph(inline(line, source), entry_body))
         return result
 
-    def pair(left, right):
-        return Table([[left, right]], colWidths=[COLUMN, COLUMN+GUTTER], style=TableStyle([
-            ("VALIGN", (0,0), (-1,-1), "TOP"),
-            ("LEFTPADDING", (0,0), (-1,-1), 0),
-            ("LEFTPADDING", (1,0), (1,0), GUTTER),
-            ("RIGHTPADDING", (0,0), (-1,-1), 0),
-            ("TOPPADDING", (0,0), (-1,-1), 0),
-            ("BOTTOMPADDING", (0,0), (-1,-1), 0),
-        ]))
-
-    city_maps = {
-        "The Splintered Fjords": "the-splintered-fjords",
-        "The Weeping Coast": "the-weeping-coast",
-        "The Singing Islands": "the-singing-islands",
-        "The coastal road": "the-weeping-coast",
-        "The mouth of the Ormá": "the-inland-waters",
-        "The Iron Bogs": "the-iron-bogs",
-        "The Ashen Woods": "the-ashen-woods",
-        "The Frozen Steppe": "the-frozen-steppe",
-        "Midgard’s Shield": "midgards-shield",
-        "Lake Urdvatn": "the-inland-waters",
-    }
+    full = W-2*M
+    entry_body = style("entry prose","Book",10.6,14.6,INK,spaceAfter=6,allowWidows=0,allowOrphans=0)
+    entry_sub = style("entry subhead","Label",12.5,15,RUST,spaceBefore=6,spaceAfter=3,keepWithNext=True)
     entry_types = {
         "04-atlas": ("###", "REGIONAL ATLAS"),
         "02-hrafnborg": ("##", "CITIES AND TOWNS"),
         "05-ancestries": ("##", "PEOPLES OF SVELLHEIM"),
     }
     for idx,f in enumerate(files,1):
+        if f.stem in FOLIOS:
+            sections = re.findall(r"(?m)^(#+) (.+)\n([\s\S]*?)(?=^#|\Z)", f.read_text())
+            plan = FOLIOS[f.stem]
+            flow.append(NextPageTemplate("front"))
+            for part, (start, image_name) in enumerate(plan):
+                stop = plan[part+1][0] if part+1<len(plan) else len(sections)
+                if idx>1 or part:
+                    flow.append(PageBreak())
+                category = f"CHAPTER {idx:02}" if part==0 else sections[0][1].upper()
+                flow.append(Paragraph(category,label))
+                folio_title = FOLIO_TITLES.get((f.stem,start))
+                if folio_title:
+                    flow.append(Paragraph(escape(folio_title),heads[1]))
+                articles = []
+                for pos in range(start, stop):
+                    marks, title, paragraphs = sections[pos]
+                    key = f.stem if pos==0 else f.stem+"-"+slug(title)
+                    head = FolioHeading(escape(title), heads[1] if pos==start and not folio_title else entry_sub)
+                    head.folio_destination = (key,title,len(marks))
+                    (flow if pos==start and not folio_title else articles).append(head)
+                    articles.extend(Paragraph(inline(line,f),body) for line in paragraphs.splitlines() if line.strip())
+                prose = balanced(articles,COLUMN,GUTTER)
+                if image_name:
+                    # Reserve the prose first, then compose the picture to the remaining depth.
+                    available = min(218, 625 - prose.wrap(full, 2000)[1])
+                    if available >= 80:
+                        flow.extend([plate(ART/(image_name+".png"),full,available), Spacer(1,14)])
+                flow.append(prose)
+                ornament = FOLIO_SPOTS.get((f.stem,start))
+                if ornament:
+                    room = min(145,600 - prose.wrap(full,2000)[1])
+                    if room > 50:
+                        flow.extend([Spacer(1,12),spot(ornament,190,room)])
+            flow.append(NextPageTemplate("body"))
+            continue
         if f.stem in entry_types:
             marks, section = entry_types[f.stem]
             raw = f.read_text()
@@ -361,136 +338,81 @@ def layout_gazetteer(path, pages):
             title = intro.pop(0)[2:]
             flow.extend([Paragraph(f"CHAPTER {idx:02}",label), entry_heading(title, f.stem, 1, heads[1]),
                          *entry_text(f, [line for line in intro if line not in ("## Coastal Belt",)])])
+            names = chunks[1::2]
             index_links = [
-                Paragraph(f'<link href="#{f.stem}-{slug(name)}">{escape(name)}</link>', body)
-                for name in chunks[1::2]
+                Paragraph(f'<link href="#{f.stem}-{slug(name)}">{escape(name)} · {pages.get(f.stem+"-"+slug(name), "")}</link>', entry_body)
+                for name in names
             ]
-            midpoint = (len(index_links)+1)//2
-            flow.extend([Spacer(1,22), Paragraph("In this chapter", heads[2]),
-                         pair(index_links[:midpoint], index_links[midpoint:])])
-            for name, content in zip(chunks[1::2], chunks[2::2]):
-                flow.extend([PageBreak(), Paragraph(section,label),
-                             entry_heading(name, f.stem+"-"+slug(name), 2, heads[1]), Spacer(1,12)])
+            midpoint = (len(names)+1)//2
+            flow.extend([Spacer(1,10), entry_columns(index_links[:midpoint], index_links[midpoint:], (COLUMN,COLUMN),GUTTER)])
+            opener_art = {"04-atlas":"ormsund-silver-era", "02-hrafnborg":"brimstead-weavers", "05-ancestries":"deepforged-hold"}
+            if f.stem=="04-atlas":
+                flow.extend([Spacer(1,12),art("maps/svellheim-painted-atlas.png",395)])
+            else:
+                flow.extend([Spacer(1,12),plate(ART/(opener_art[f.stem]+".png"),full,252 if f.stem=="05-ancestries" else 245)])
+            for name, content in zip(names, chunks[2::2]):
                 lines = [line for line in content.splitlines() if line.strip()]
                 images = [re.fullmatch(r"!\[([^]]+)\]\(([^)]+)\)", line) for line in lines if line.startswith("![")]
                 lines = [line for line in lines if not line.startswith("![") and line not in ("## Interior Belt","## Northern Belt")]
+                flow.extend([PageBreak(), Paragraph(section,label), entry_heading(name, f.stem+"-"+slug(name), 2, heads[1])])
                 if f.stem == "04-atlas":
-                    visual = []
-                    for pic in images:
-                        visual.extend(manuscript_image(f.parent/pic[2],pic[1],grouped=False))
-                    cut = lines.index("#### Weather")
-                    flow.append(pair(visual + entry_text(f, lines[:cut]), entry_text(f, lines[cut:])))
+                    region_map, scene = images
+                    map_file = f.parent/region_map[2]
+                    divider = next(i for i,line in enumerate(lines) if line.startswith("#### Trade"))
+                    prose = entry_columns(entry_text(f,lines[:divider]),entry_text(f,lines[divider:]),(COLUMN,COLUMN),GUTTER)
+                    with Raster.open(map_file) as im:
+                        aspect = im.width/im.height
+                    if aspect >= 1.9:
+                        map_width = min(full, 217*aspect)
+                        flow.extend([art(map_file,map_width), Spacer(1,12),prose,Spacer(1,12)])
+                        available = min(160,572 - map_width/aspect - prose.wrap(full,2000)[1])
+                        flow.extend([plate(f.parent/scene[2],full,max(70,available)),Paragraph(escape(scene[1]),caption)])
+                    else:
+                        map_width = min(COLUMN,245*aspect)
+                        flow.extend([entry_columns([art(map_file,map_width)],
+                                                   [plate(f.parent/scene[2],COLUMN,206),Paragraph(escape(scene[1]),caption)],
+                                                   (COLUMN,COLUMN),GUTTER), Spacer(1,16),prose])
                 elif f.stem == "05-ancestries":
                     cut = max(i for i,line in enumerate(lines) if line.startswith("### "))
-                    visual = manuscript_image(f.parent/images[0][2], images[0][1])
-                    flow.append(pair(visual + entry_text(f, lines[:cut]),
-                                     [Paragraph(escape(lines[cut][4:]), heads[2]), *entry_text(f, lines[cut+1:])]))
+                    short_profile = len(" ".join(lines).split()) < 485
+                    height = 255 if short_profile else 177
+                    art_width = 172 if short_profile else 138
+                    portrait = portrait_image(f.parent/images[0][2],art_width,height)
+                    top = entry_text(f,lines[:cut])
+                    myth_style = entry_body if short_profile else body
+                    if name == "Cinderbound":
+                        top = [Paragraph(escape(line[4:]), entry_sub) if line.startswith("### ")
+                               else Paragraph(inline(line,f),body) for line in lines[:cut]]
+                        myth_style = ParagraphStyle("long sacred account", parent=body, fontSize=9.8, leading=12.5)
+                    flow.extend([entry_columns(top,[portrait],(full-art_width-20,art_width),20),
+                                 Spacer(1,9), Paragraph(escape(lines[cut][4:]),heads[2]),
+                                 balanced([Paragraph(inline(line,f),myth_style) for line in lines[cut+1:]],COLUMN,GUTTER)])
                 else:
-                    cut = next(i for i,line in enumerate(lines[1:],1) if line.startswith("### "))
-                    left_lines, right_lines = lines[:cut], lines[cut:]
-                    if name == "Hrafnborg":
-                        place_map = ART/"hrafnborg-cover.png"
-                        map_caption = "The harbor below the Ever-Ember."
-                        market = lines.index("### The spring and the market")
-                        harbor = lines.index("### The harbor")
-                        left_lines = lines[:cut] + lines[market:harbor]
-                        right_lines = lines[cut:market] + lines[harbor:]
+                    region = "The Splintered Fjords" if name=="Hrafnborg" else lines.pop(0)[4:]
+                    location = CENTERS[name.removeprefix("The ")]
+                    split = next((i for i,line in enumerate(lines) if line.startswith("### ")), len(lines))
+                    district = "Lake Urdvatn · western shore" if name=="Cairn Ness" else ("Lake Urdvatn · eastern shore" if name=="Reedbank" else name)
+                    inset = plate("maps/svellheim-painted-atlas.png", COLUMN, 171, center=location)
+                    flow.extend([entry_columns([Paragraph(escape(region),entry_sub),*entry_text(f,lines[:split])],
+                                               [inset,Paragraph(f'<link href="#map">{escape(district)} · World map, p. 5</link>',caption)],
+                                               (COLUMN,COLUMN),GUTTER), Spacer(1,13)])
+                    rest = lines[split:]
+                    divide = next(i for i,line in enumerate(rest[1:],1) if line.startswith("### "))
+                    if name=="Hrafnborg":
+                        prose = balanced(entry_text(f,rest),COLUMN,GUTTER)
                     else:
-                        region = lines[0][4:]
-                        place_map = Path("maps/regions")/(city_maps[region]+".jpg")
-                        map_caption = f"Regional map showing {region[0].lower()+region[1:] if region.startswith('The ') else region} and the surrounding country."
-                    with Raster.open(place_map) as source_image:
-                        height_limit = 200 if name == "Hrafnborg" else 310
-                        plate_width = min(W-2*M, height_limit*source_image.width/source_image.height)
-                    flow.extend([art(place_map, plate_width), Paragraph(escape(map_caption), caption),
-                                 Spacer(1,12), pair(entry_text(f, left_lines), entry_text(f, right_lines))])
+                        prose = entry_columns(entry_text(f,rest[:divide]),entry_text(f,rest[divide:]),(COLUMN,COLUMN),GUTTER)
+                    flow.extend([prose,Spacer(1,14)])
+                    asset, legend = SETTLEMENT_ART[name]
+                    depth = max(55,min(223,401 - prose.wrap(full,2000)[1]))
+                    figure = (spot(asset.split("/")[1],238,min(155,depth)) if asset.startswith("spots/")
+                              else plate(ART/(asset+".png"),full,depth))
+                    centered = ParagraphStyle("illustration legend",parent=caption,alignment=1)
+                    flow.extend([figure,Paragraph(escape(legend),centered)])
             flow.append(NextPageTemplate("body"))
             continue
-        if idx>1:
-            flow.append(PageBreak())
-        current_spot = None
-        lines = iter(f.read_text().splitlines())
-        for line in lines:
-            if not line.strip():continue
-            picture = re.fullmatch(r"!\[([^]]+)\]\(([^)]+)\)",line)
-            if picture:
-                flow.extend(manuscript_image(f.parent/picture[2],picture[1]))
-                continue
-            if line.startswith("|"):
-                rows = []
-                while line.startswith("|"):
-                    cells = [cell.strip() for cell in line.strip("|").split("|")]
-                    if cells[0] != "---":
-                        rows.append([Paragraph(escape(cell), caption) for cell in cells])
-                    line = next(lines, "")
-                if len(rows[0]) == 4:
-                    flow.append(year_wheel(rows))
-                else:
-                    # The spine and its dated stations continue across page breaks.
-                    for row in rows[1:]:
-                        station = Drawing(11, 13)
-                        station.add(Line(5, -5, 5, 18, strokeColor=HexColor(RUST)))
-                        station.add(Circle(5, 6, 3, fillColor=HexColor(RUST), strokeWidth=0))
-                        row.insert(0, station)
-                    rows[0].insert(0, "")
-                widths = [43, COLUMN/2-43, 43, COLUMN/2-43] if len(rows[0]) == 4 else [12, 65, COLUMN-77]
-                flow.append(Table(rows, colWidths=widths, repeatRows=1, style=TableStyle([
-                    ("LEFTPADDING", (0,0), (-1,-1), 3),
-                    ("RIGHTPADDING", (0,0), (-1,-1), 3),
-                    ("TOPPADDING", (0,0), (-1,-1), 2),
-                    ("BOTTOMPADDING", (0,0), (-1,-1), 2),
-                    ("BACKGROUND", (0,0), (-1,0), HexColor("#cad9db")),
-                    ("ROWBACKGROUNDS", (0,1), (-1,-1), [HexColor("#f7f3e9"), HexColor("#eaf0ef")]),
-                    ("LINEBEFORE", (0,1), (0,-1), 3, HexColor(RUST)),
-                    ("VALIGN", (0,0), (-1,-1), "MIDDLE"),
-                ])))
-                flow.append(Spacer(1,10))
-                continue
-            if line.startswith("#"):
-                marks,title = line.split(" ",1)
-                if title in ("The spring and the market", "The southern routes"):
-                    flow.append(FrameBreak())
-                if title == "The ages in living memory and song":
-                    flow.append(CondPageBreak(540))
-                elif title == "The worlds of the ash":
-                    flow.append(CondPageBreak(310))
-                current_spot = SPOTS.get(title)
-                level=len(marks)
-                key=f.stem if level==1 else f.stem+"-"+slug(title)
-                if level==1:
-                    flow.append(Paragraph(f"CHAPTER {idx:02}",label))
-                h = Paragraph(escape(title),heads[level])
-                h.destination=(key,title,level)
-                flow.append(h)
-                plates = {
-                    "The Silver Era": ("ormsund-silver-era","Grain boats at Ormsund during the Silver Era."),
-                    "The battle of Titan's Stair": ("titans-stair","The allied hosts climb the two approaches to Titan’s Stair."),
-                    "Caves and mines beneath the mountains": ("deepforged-hold","A child follows the family passage beneath the Shield."),
-                    "The Gods of Svellheim": ("brimstead-weavers","The lighthouse weavers at Brimstead remember the drowned."),
-                    "The spring and the market": ("hrafnborg-cover","Harbor streets below the Ever-Ember at Hrafnborg."),
-                    "The southern routes": ("ormsund-silver-era","Ormsund shipped inland grain to the south during the Silver Era.")
-                }
-                if title in plates:
-                    name, legend = plates[title]
-                    plate_width = COLUMN
-                    flow.pop()
-                    if name == "hrafnborg-cover":
-                        flow.append(KeepTogether([h, *manuscript_image(ART/(name+".png"),legend)]))
-                    else:
-                        flow.append(KeepTogether([h,art(ART/(name+".png"),plate_width),Paragraph(legend,caption)]))
-            else:
-                text_style = atlas_body if f.stem=="04-atlas" else body
-                paragraph = Paragraph(inline(line,f),text_style)
-                if f.stem == "02-hrafnborg" and line.startswith("The **Chain-Boom**"):
-                    current_spot = ("ferrymans-oar", 100, 64, "right")
-                if current_spot:
-                    name, width, height, side = current_spot
-                    paragraph = ParagraphAndImage(paragraph, spot(name, min(width,78), height),
-                                                  xpad=7, ypad=5, side=side)
-                    current_spot = None
-                flow.append(paragraph)
-        if f.stem in TAILPIECES:
-            flow.append(Tailpiece(TAILPIECES[f.stem]))
+        if f.stem=="07-reckonings":
+            flow.extend(companion_pages(f,idx,globals()))
     doc.build(flow)
     return doc.starts
 

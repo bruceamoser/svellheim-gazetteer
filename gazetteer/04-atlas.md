@@ -1,6 +1,6 @@
 # Atlas of Svellheim
 
-The [map of Svellheim](../maps/svellheim-painted-atlas.png) follows the coast, the mountains of the interior and the northern ice. Before Fimbulwinter, river traffic joined the inland farms to the southern ports.
+Three stretches of country shaped travel in Svellheim long before the deep winter. Crews could row from port to port along the coast. Inland, a few mountain passes and river crossings carried whole harvests out of the valleys. At the edge of the northern ice, a traveler had to know where to find warm ground or take along enough fuel to come home. On the [map of Svellheim](../maps/svellheim-painted-atlas.png) on page 5, follow the Ormá downstream from the mountains to see how the coast and the interior once fed one another.
 
 ## Coastal Belt
 
@@ -10,21 +10,19 @@ The [map of Svellheim](../maps/svellheim-painted-atlas.png) follows the coast, t
 
 #### Land and routes
 
-Deep inlets cut the southwestern shore into sheltered fishing grounds. Many villages on opposite shores are closer by boat than by road. At **Ketilsfjord** a chain bridge spans the inlet and its guards collect a toll. **Hrafnborg**, largest of the surviving cities, grew around a natural flame above its harbor. The **Chain-Boom** can close that harbor to ships. Brine-soaked timber from the neighboring **Salt-Pines** burns blue.
-
-**Saltvik**, at the mouth of the Saltá, cures herring and holds its public assembly aboard a beached longship. Farther east, **Thornwall** musters the coastal defenses at a timber temple to Thunar, god of protection. The hills inland sheltered the earliest Veilfolk burrow-halls.
+Long arms of the sea reach into the southwestern hill country. On a clear day people on one shore can watch a boat being built on the other. Taking a cart around to the same landing may mean a long climb above the cliffs. A chain bridge crosses the narrow inlet at **Ketilsfjord**. Farther along the shore the **Chain-Boom**, a great iron chain stretched across a harbor mouth, guards the timber city of **Hrafnborg**.
 
 #### Weather
 
-Steep shores funnel sea winds into the inlets. Boats can cross between sheltered landings even when roads above the cliffs ice over.
+Fog hangs low on the water. Close to home a crew can judge the landing by familiar sounds from the shore, a smith's hammer or gulls massing around a catch. Strange inlets need a pilot. Ice builds on paths above the cliffs while boats can still get in and out below.
 
 #### Trade and work
 
-Crews sell cured fish at Saltvik. Hrafnborg’s workshops need incoming iron and timber to keep boats and harbor gear in repair.
+Herring cured at **Saltvik** feeds households far beyond the fjords. Crews need casks, salt, and fuel to keep that trade going. The gnarled **Salt-Pines** above the coast supply wood that burns blue.
 
 #### People and customs
 
-Human boatbuilding families have long lived here. The largest ports now draw smiths, guides, and laborers from across Svellheim.
+The earliest Hearthborn boatyards lay on these beaches. Inland, Veilfolk dug warm houses into the hills. Both peoples now live and work in the ports. Coastal households owe crews for the common defense and send them to muster at **Thornwall**.
 
 ![Hrafnborg, the great harbor of the inner fjords.](../artwork/hrafnborg-cover.png)
 
@@ -34,21 +32,19 @@ Human boatbuilding families have long lived here. The largest ports now draw smi
 
 #### Land and routes
 
-Once Svellheim’s gateway to the southern trading ports, the Weeping Coast now depends on salvage. The **Mast-Forest** is the bay off **Grátholm** where shipwrecks stand close enough to pass between them at low tide. Salvagers bring timber, cargo and iron fittings to the old customs house. The weavers of **Brimstead** maintain the lighthouse on the chalk cliffs and record the names of drowned sailors in its tapestry.
-
-West of Grátholm, rope bridges give the people of **Strandvik** access to the seabird colonies. Their cliff shrine honors Njoror, god of the sea. The lighthouse on **Siren’s Rock** still burns although no keeper has been seen for years. **Ormsund**, at the mouth of the Ormá, once shipped most of the inland grain. Boats still use the lower river when the ice allows.
+The old route to the southern ports ran past **Siren’s Rock**, where a lighthouse still burns although nobody has seen the keeper in years. Ice has closed the passage south. Boats still follow the mainland shore between **Strandvik**, the wreck port of **Grátholm**, and **Brimstead** on the chalk cliffs. At **Ormsund** they can turn inland up the Ormá.
 
 #### Weather
 
-Wind and sleet come off the open water. Cliff paths and tidal flats are usable for short periods, and a change in the weather can cut off a work crew.
+Sleet driven in off the water coats the cliff paths. Below the cliffs a falling tide exposes hulls that will be awash again in a few hours. Crews work different parts of the coast according to the tide, sometimes going out in darkness to have the whole low tide to themselves.
 
 #### Trade and work
 
-Salvagers sell timber and iron from the wrecks. Strandvik supplies eggs and seabird manure when crews can reach the nesting cliffs.
+The **Mast-Forest** is a bay full of stranded ships. Its iron fittings and sound timbers go ashore a piece at a time. Farther west, Strandvik's rope bridges give egg collectors access to nesting ledges. The two districts trade iron hooks and rope as well as food.
 
 #### People and customs
 
-Pilot families, rope workers, and salvagers share the coast. In Brimstead, lighthouse weavers keep a record of those lost offshore.
+Pilot families once reckoned the year by departures for the southern ports. At the Brimstead lighthouse, the women who keep the beacon honor people drowned at sea by weaving their names into a tapestry. Families come from other ports to add a name. Some families with no ship left live near the light, among people who remember sailing with them.
 
 ![Grounded ships in the Mast-Forest off Grátholm.](../artwork/atlas/wrecks.png)
 
@@ -58,21 +54,19 @@ Pilot families, rope workers, and salvagers share the coast. In Brimstead, light
 
 #### Land and routes
 
-Wind sounding through arches of volcanic rock gives the western islands their name. The **Echoing Caves** carry a voice for great distances. Skalds, the singers who preserve news and history, have used them to reach listeners beyond the ordinary range of a shout.
-
-On **Eldøy**, the largest island, the assembly meets in a natural hollow with similarly clear acoustics. Volcanic heat warms the soil of the **Vent-Gardens**, where farmers still grow vegetables on terraces above the sea. Southeast of Eldøy the old yews of the **Grove of Upsal** remain sacred. The islands preserve living woodland and fresh crops that have largely disappeared from the mainland.
+Wind blowing through arches of volcanic rock carries a long way across the western islands. In the **Echoing Caves**, the shape of the passages carries even a human voice from one opening to another. Skalds, the singers who carry news from one hall to the next, know where to stand to make themselves heard. The island of **Eldøy** has the largest settlement.
 
 #### Weather
 
-Salt winds beat against the cliffs while volcanic heat keeps soil workable in sheltered terraces.
+Wind cuts across the terraces even when the soil is warm underfoot. The boundary of a growing bed follows the heat underground. A night of hard frost can leave one end of a terrace green and take every leaf along the colder edge.
 
 #### Trade and work
 
-Eldøy can still send fresh greens to the mainland when boats can sail. Its growers buy grain and other supplies the island cannot produce in quantity.
+Greens from the **Vent-Gardens** go down to the boats in baskets. Cash and barter for those crops help island households buy grain. A short stretch of warm ground above a harbor can keep several families in vegetables without supplying enough bread for any of them.
 
 #### People and customs
 
-Families farm narrow terraces and fish from small boats. The island assembly gathers outdoors where a speaker can be heard across the hollow.
+The yews of the **Grove of Upsal** stand southeast of Eldøy. People devoted to the Vanir, the gods associated with growing things and the sea, gather there. Islanders still bring the first greens of the year to the grove. Across the water, the ground on mainland farms has stayed frozen through three planting seasons.
 
 ![The warm growing terraces on Eldøy.](../artwork/atlas/islands.png)
 
@@ -84,21 +78,19 @@ Families farm narrow terraces and fish from small boats. The island assembly gat
 
 #### Land and routes
 
-This central mountain range divides the watersheds and concentrates travel into a handful of passes. At **Titan’s Stair**, giant-cut steps connect the western approach with the high eastern plateau. Control of the pass and its underlying galleries determined the final battle of the Second War. **Stairwatch**, immediately west, maintains stone shelters for travelers.
-
-High above the headwaters of the Ormá stands **High-Hall**, a sealed observatory built by Deepforged scholars after their people began to settle above ground. The Cragbound established villages on the high grazing shelves. Their guides and the builders of the deep holds kept open the roads between coast and plateau.
+This central range divides river country from the high eastern plateau. At **Titan’s Stair**, giants cut steps into the pass. Pack crews use tracks along the approaches and stop at **Stairwatch**, west of the climb. High above the source of the Ormá stands **High-Hall**, a sealed observatory built by Deepforged scholars when their people first began to study the sky.
 
 #### Weather
 
-Snow can close a high path while the valley below is still passable. Stone shelters matter most on the long approaches to the passes.
+A traveler can leave the road in clear weather and reach blowing snow on the next shelf. Snow fills the hollows between rocks first, so that the path looks easiest precisely where the footing is least certain. High villages maintain ropes and stone shelters along the approaches.
 
 #### Trade and work
 
-Pack crews bring wool and hides down and carry timber and grain uphill. A closed pass can halt trade far from the mountains.
+Cragbound households on the high grazing shelves trade wool and hides downhill. Deepforged families worked the ore beneath these mountains. Timber and grain had to come back up the same narrow roads, which helps explain why the question of who would pay to maintain a pass once brought armies to its gates.
 
 #### People and customs
 
-Cragbound guides come from families with long experience of the high paths. Deepforged communities trace their homes to the workings underneath.
+A Cragbound child learning a trail turns around during the ascent to learn how it will look on the way down. A Deepforged child learns to listen for the knock that carries through solid stone from a household cut off by a rockfall. During the Second War the alliance needed people who knew both routes through the mountain.
 
 ![The allied armies at Titan’s Stair during the Second War.](../artwork/titans-stair.png)
 
@@ -108,21 +100,19 @@ Cragbound guides come from families with long experience of the high paths. Deep
 
 #### Land and routes
 
-The wetland around **Myrvatn** yields workable iron and preserves the bodies buried in its peat. **Myrkwood** stands on piles above the soft ground. Its smiths process the local ore while its fishers work patches of open water on the iron-red lake.
-
-Gas escaping through the **Methane Vents** interrupts the ice and sometimes catches fire. The standing pillars known as the **Walking Stones** are unreliable landmarks. Local accounts hold that they change position at the new moon.
+The **Walking Stones** rise out of the wetland above the iron-red waters of **Myrvatn**. Local guides say the pillars shift at the new moon. Even guides who doubt the story rely on the line of the lake to find their way home. At **Myrkwood**, timber piles take the weight of houses and furnaces above the soft ground.
 
 #### Weather
 
-The surface can freeze over while gas keeps patches of water open. Ice and peat alike can give way beneath a traveler’s weight.
+The ground can look firm under an unbroken skin of snow. In places marked **Methane Vents** on the map, gas escapes through the wet soil, keeping patches of ice open and sometimes catching fire. A fisher can bring in a catch at an opening too dangerous to approach on foot.
 
 #### Trade and work
 
-Ore goes from the bog to the smiths at Myrkwood. Fishing around the open water helps feed the people who work the iron.
+Iron gathers in the wet soil in pieces small enough to lift by hand. Burning fuel to smelt the ore costs more labor than digging it does. Fuel haulers find customers at the forges, and their emptied sleds take iron back to districts that have wood but lack ore.
 
 #### People and customs
 
-Miners, fishers, and smiths share plank walks over the wet ground. A family may depend on both the lake and the forge.
+The peat preserves bodies buried or lost in it. A worker can uncover a face that the ground has kept for generations. People in the work camps have learned to summon help before trying to lift a body, for some of the dead have risen from these diggings.
 
 ![Stilt houses and the iron works at Myrkwood.](../artwork/atlas/bogs.png)
 
@@ -132,21 +122,19 @@ Miners, fishers, and smiths share plank walks over the wet ground. A family may 
 
 #### Land and routes
 
-The forest along the Askfoss was once the Greenweald. Fuel raids in the War of Fire burned much of its canopy. Ash and fallen trees still clog the channels that once carried woodland produce to the coast. **Charcoal Keep** is a fort of blackened timber. At **Kolhavn**, beside the silted reservoir of **Asksjø**, families known as the Ashwright Kins set the price of charcoal for the downstream towns. The settlement filters its drinking water at the reservoir outlet.
-
-**Askveld** stands on a surviving woodland margin. Local accounts place the **Green Heart**, a grove guarded by spirits of the trees, near the eastern edge of the burned country. Its survival remains a matter of report.
+The Askfoss once ran under a canopy of living wood. During the second year of Fimbulwinter, rival forces raided the Greenweald for fuel and burned stands that might have sheltered their enemies. Along the river the surviving fort called **Charcoal Keep** is built of blackened logs. **Kolhavn** stands beside the silted reservoir of **Asksjø**, and **Askveld** lies at the edge of the woods that escaped the fire.
 
 #### Weather
 
-Fallen timber and ash obstruct streams. Surviving stands give a traveler cover from the wind, but long stretches of burned ground lie exposed.
+A black snag dropped across a channel can dam snowmelt long enough for a crust of ice to form, then roll free and send the water down all at once. Wind crosses long bare stretches where woodland paths used to run in shelter.
 
 #### Trade and work
 
-Charcoal from the burned woodlands travels downriver. Downstream smiths and households pay the prices set by the fuel merchants at Kolhavn.
+Burners sell charcoal at Kolhavn. The market draws crews to the remaining trees as well as the dead timber. Keeping ice off the drinking-water channel at the reservoir matters to the town as much as keeping the fuel road open.
 
 #### People and customs
 
-Tonttu growers carried cuttings out of the old forest. Burners and woodcutters now work near surviving villages and groves.
+Tonttu families escaped the fires with seeds and cuttings. Some still know the home village of a tree by its fruit. At Askveld, near the eastern edge of the burn, woodcutters tell of a grove called the **Green Heart**. Its trees are said to have come through the fire unharmed. In the local telling, tree spirits defend the last of the old forest and kill anyone who enters it.
 
 ![Charcoal country on the edge of the burned Greenweald.](../artwork/atlas/woods.png)
 
@@ -156,21 +144,19 @@ Tonttu growers carried cuttings out of the old forest. Burners and woodcutters n
 
 #### Land and routes
 
-The **Frozen Steppe** occupies the elevated plateau east of the Shield. Within it lie the **Bone-Fields**, where the ribs of immense ancient beasts rise above the snow alongside the remains of giants who fought in the First War. **Beinvaka** is a gathering ground for mobile households and the carvers of pale ghost-ivory. At the new moon the Firekeepers light signal fires on cairns to guide families to the gathering. The **Ivory Tower** was carved from a single great tusk.
-
-On the eastern approach to the passes, **Rindgate** collects its toll in food or iron. A short river runs from **Hornvatn** through the town to the sea. Ruined farmsteads mark the former lakeshore settlements.
+Above the eastern foot of the mountains lies a broad plateau. The **Bone-Fields** cover part of it. The ribs and skulls of immense ancient beasts stand among the bones of giants killed in the First War. The **Ivory Tower**, a fort carved from a single great tusk, can be seen from well out on the open ground. At **Rindgate**, the road leaves the plateau for the sea.
 
 #### Weather
 
-Wind can erase a trail across the high plateau in an afternoon. Large bones and cairns offer shelter and landmarks.
+The high wind scours one side of a ridge and heaps snow deep on the other. A sledge can cross bare ground going out and find its tracks gone by the time it returns. The great ribs and cairns remain visible when a trail disappears.
 
 #### Trade and work
 
-Carvers bring worked ivory to gatherings. Food and iron will take a traveler through the toll at Rindgate.
+Carvers gather pale ghost-ivory from the old bones. Traders who buy a finished piece at **Beinvaka** need food or worked iron for the toll at Rindgate as well. Abandoned farms around **Hornvatn** mark the places that once supplied grain at the foot of the plateau.
 
 #### People and customs
 
-Mobile households meet near Beinvaka. Their routes depend on weather, shelter, and the condition of the eastern passes.
+At the new moon, the people who tend the signals at Beinvaka build fires on top of stone cairns. The flames guide herding families to the gathering. The lights serve much the same purpose as a pilot's beacon on the coast. A family arriving after dark can camp among neighbors even when blowing snow has covered every track leading in.
 
 ![Bone carvers working beneath the ribs of the Bone-Fields.](../artwork/atlas/steppe.png)
 
@@ -180,23 +166,19 @@ Mobile households meet near Beinvaka. Their routes depend on weather, shelter, a
 
 #### Land and routes
 
-The **Ormá** rises below High-Hall and divides into the Ormá and the **Djupá**. The main Ormá flows southeast through the former grain country to Ormsund. The **Kolbekk** brings water and charcoal bundles down from Kolhavn. Ormsbani oath-halls once guarded the shallow crossings of the upper river.
-
-The Djupá flows west through the bog country before dividing again. Its main channel leads toward Hrafnborg. Its eastern branch, the **Saltá**, reaches Saltvik. The **Grátelva** has its own source in the mountains below the Ashen Woods and reaches the sea near Grátholm. The spring-fed **Askfoss** runs through the former Greenweald to the coast west of Brimstead.
-
-**Urdvatn** lies at the foot of the Shield. A ruined ring fortress marks its eastern shore. Nearby Reedbank gave the Barrowbound shelter, a decision that drew the kingdoms into the [War of the Dead](03-history.md#how-the-war-of-the-dead-began).
+The **Ormá** rises in the mountains near High-Hall. Its first division sends the main Ormá southeast to Ormsund and the **Djupá** west through bog country. The Djupá divides once more. Its main channel leads toward Hrafnborg, while the **Saltá** reaches the shore at Saltvik. The **Grátelva** has a separate source in the mountains below the Ashen Woods. The **Askfoss** runs through the former Greenweald to the sea west of Brimstead.
 
 #### Weather
 
-Snow and ice cut river traffic at different points each year. Ferries need open approaches as well as a clear channel.
+Ice closes the banks before it closes every channel. A boat may have water enough to float and nowhere safe to land a sack. On **Urdvatn**, the lake at the foot of the mountains, the deep ferry landing and the shallow reed shore often freeze on different days.
 
 #### Trade and work
 
-River boats formerly carried inland grain to Ormsund. When the lower channel is open, small loads still move between settlements.
+Grain from the interior once passed down the Ormá by the boatload. At Kolhavn, fuel merchants pack charcoal in sacks and send them by raft down the **Kolbekk**, a shallow stream that feeds the Ormá. Boat crews and wagon drivers now exchange smaller loads wherever an open landing meets a passable road.
 
 #### People and customs
 
-Ferry crews and fishing families live beside former farming communities. The Ormsbani traditionally maintained the upper crossings.
+The scaled Ormsbani maintained the upper river crossings, marking fresh shallows whenever floods shifted a ford. A ruined ring fort stands on the eastern shore of Urdvatn. Nearby, the families of Reedbank opened their doors to the returned dead during the quarrel that started the [War of the Dead](03-history.md#how-the-war-of-the-dead-began).
 
 ![Grain boats at the mouth of the Ormá during the Silver Era.](../artwork/ormsund-silver-era.png)
 
@@ -208,21 +190,19 @@ Ferry crews and fishing families live beside former farming communities. The Orm
 
 #### Land and routes
 
-The northern glacier ends in a sheer wall. The towers and roofs of the **Frozen City** are visible through the ice. Its people and fate remain unidentified. Farther east a crystal peak, the **Aurora Spire**, catches the northern lights. Lumenkin tradition identifies the light in the crystal as the star their ancestors followed into this world. Their early coastal settlements lay southeast of the Spire. Magic near the peak is unpredictable.
-
-Maps mark **Vanaheim’s Joy** with a cloud. Travelers describe a hidden valley where summer survives. Its name recalls the green realm of the Vanir gods, and its location remains uncertain.
+The northern glacier presents a sheer wall in places. Through its face a traveler can see towers and roofs, the **Frozen City** sealed inside. Farther east the **Aurora Spire**, a peak of clear crystal, catches the northern lights. Along this part of the coast an old chart may show a cove that now lies entirely under ice.
 
 #### Weather
 
-The northern ice ends in steep walls. Snow can hide the break between firm ground and glacier.
+Fresh snow hides the break between rock and glacier. Even on a clear day it can be hard to make out the distance between a person and a wall of ice. A party following its own tracks back needs enough daylight to recognize bare ground at the margin.
 
 #### Trade and work
 
-The northern settlements have few dependable exchanges. Travelers need food and fuel for the return leg before they set out.
+Expeditions bound for the ice buy dried fish, lamp oil, and spare rope before they leave the coast. Some parties are looking for **Vanaheim’s Joy**, a valley where the Vanir are said to have preserved summer. No returning traveler has given directions to it. On the map its name floats in a cloud.
 
 #### People and customs
 
-The oldest Lumenkin coves lay along the coast to the southeast. Ice displaced families who had kept the shore beacons for generations.
+The Lumenkin trace their earliest settlements to coves southeast of the Spire. Their tradition holds that the light in the crystal is the star their ancestors followed into this world. Families who lost their homes to the glacier have carried the old coastal practice of keeping a lamp for absent sailors far inland.
 
 ![The Frozen City seen through the northern glacier.](../artwork/atlas/ice.png)
 
@@ -232,20 +212,18 @@ The oldest Lumenkin coves lay along the coast to the southeast. Ice displaced fa
 
 #### Land and routes
 
-The volcanic ridges beyond the ice throw warm ash over the surrounding snow. **Surt’s Forge**, the largest crater, takes its name from the giant who rules the realm of fire. Northern tradition places the forges of fire giants below its rim.
-
-Hot water drains into the **Steam-Oasis**, a valley of bathing pools and cultivated terraces. The earliest Cinderbound villages lay to the south within reach of the outflow. Their communities protected the peace of the pools, extending the same right to bathe to enemies and allies. Warm workrooms, gardens and pottery kilns sustained trade with settlements farther south.
+Between Midgard’s Shield and the southern edge of the White Waste lies a belt of volcanoes called the Throat of the World. Meltwater runs off ridges black with ash. The largest crater, **Surt’s Forge**, takes its name from the giant who rules the realm of fire. People in the north tell of fire giants working under its rim. Below the craters, hot water collects in the valley marked **Steam-Oasis**.
 
 #### Weather
 
-Volcanic ash settles on the snow, and hot runoff keeps some valley ground workable. Routes near the craters change with the vents.
+A drift dusted black can hide snow deep enough to swallow a leg. Steam blowing across a path can conceal the lip of a scalding channel. The settled routes keep to the ground above the outflow, descending only where a bank gives good access to a pool.
 
 #### Trade and work
 
-Growers and potters trade produce and fired vessels for grain and timber from farther south.
+Warm channels feed sheltered garden beds and public washhouses. The old Cinderbound villages to the south traded vegetables, pottery, and the use of warm workrooms to households able to supply grain and timber. Snow on the approaches can still leave a potter with a full kiln and no way to send the work to market.
 
 #### People and customs
 
-Cinderbound communities grew around the warm channels. Households uphold a peace that protects even enemies who come to bathe.
+Bathing pools here are places of truce. The Cinderbound remember the last warm spring where one village closed its gate and found its own relatives dead outside. In the valley a family that receives its enemies among the bathers owes them the same protection as any other guest.
 
 ![Cultivated plots below the northern steam springs.](../artwork/atlas/springs.png)

@@ -2,7 +2,7 @@
 
 ## The turning year
 
-The year begins with Harpa, traditionally the first month of summer. Daylight still lengthens through spring. The thaw has failed for three successive years.
+Before Fimbulwinter, the first month of summer was a time for planting. It still comes around every year under its old name, Harpa. For three years now, farmers who measure the lengthening day have had to leave their seed in the sack.
 
 A year has 360 days. Each month has thirty, and each half of the year has six months. A date followed by **A.S.** gives the year After Settlement. The count begins with the founding of the earliest settlements. The keepers of the law agreed on that count long after the event. Máni, the moon, takes about twenty-nine and a half days to turn from new to new. A pilot who sailed by a full moon last month looks for it a little earlier this time.
 
@@ -23,15 +23,15 @@ A year has 360 days. Each month has thirty, and each half of the year has six mo
 
 ## The ages in living memory and song
 
-The first three years of Fimbulwinter are counted from the Long Night. Earlier ages are preserved in sequence through assemblies, records of the halls and oral tradition. Their lengths are often uncertain.
+A family can reckon the years of Fimbulwinter by counting the planting seasons lost since the Long Night. The older dates are harder to recover. Kings kept different calendars, records burned in both wars, and a song may remember the order in which three rulers succeeded each other without recording the length of any reign.
 
 | Reckoning | What passed from one age to the next |
 | --- | --- |
 | Before the Roots | Families carry their beginnings in sacred stories. |
 | Age of Roots | The World Tree, Yggdrasil, takes root. Most written histories begin here. |
-| Walled kingdoms | Reedbank shelters people who have returned from the grave. The other shore opposes it. Their allies join the War of the Dead. |
+| Walled kingdoms | Reedbank shelters people who have returned from the grave. The other shore opposes it. Old promises draw allies on both sides into the War of the Dead. |
 | Between the wars | Cities guarantee warmth to anyone at a flame spring. Vargeld exploits a dispute over who controls the roadside shrines and takes the mountain passes. |
-| Second War | The allied armies defeat Vargeld at the mountain pass called Titan’s Stair. Survivors rebuild the kingdoms together. |
+| Second War | All ten peoples send troops to Titan’s Stair. They defeat Vargeld there. Survivors from the ruined kingdoms rebuild their towns together. |
 | Age of High Kings | At Thingvellir the rulers agree to share roads and defense. They name Harald High King. Trade flourishes in the Silver Era. |
 | Long Night | On the longest night the moon vanishes. For three days people cannot kindle a fire. |
 | First winter | Livestock die and food runs short. Some villages turn away hungry families. |
@@ -40,21 +40,21 @@ The first three years of Fimbulwinter are counted from the Long Night. Earlier a
 
 ## The speech of home
 
-Svellspraak is the common language of trade, schooling and public records. Most children also learn a regional dialect. The word mål means speech, and a person’s mål usually identifies the place they grew up. Fjordmål, for example, is the speech of the Splintered Fjords, shared by harbor families of several ancestries.
+A pilot can hire a crew in almost any port using **Svellspraak**. It is the language children learn at school, merchants use to settle accounts, and clerks write into the public record. At home the same people may speak the dialect of their district. The word *mål* means speech. Two harbor families in the Splintered Fjords can share the same Fjordmål even if their grandparents came from different peoples.
 
-On the Weeping Coast, Gråtstrandsmål gives a pilot the words to describe a wreck to someone who must find it in fog. Across the water one hears Sangøymål, the lilting speech of the Singing Islands. Inland, the bog workers speak Myrmål. Their neighbors in the Ashen Woods give watch calls in Askeskogsmål. Up on the mountain passes, a guide speaking Skjoldfjellsmål can describe loose stone in words borrowed from the Deepforged miners below. On the eastern plateau, families who travel the Bone-Fields speak Beinmarksmål. Among the phrases a visitor learns first are the courtesies for asking a place at someone else’s fire.
+A pilot on the Weeping Coast uses Gråtstrandsmål to describe a wreck to someone who must find it in fog. Across the water the speech of the Singing Islands is called Sangøymål. Someone heading inland to buy bog iron will hear Myrmål among the workers who dig it. In the neighboring Ashen Woods the watch calls are still given in Askeskogsmål. Around a campfire on the Bone-Fields, a visitor can expect to hear Beinmarksmål.
 
-Farther north, a wrong word about the direction of the wind can cost a search party a day. Hvitviddemål, the speech of the White Waste, is exact on that subject. In the volcanic ridges called the Throat of the World, Strupemål gives people words for the steam and hot ground they may encounter on an otherwise frozen path. Travelers also tell of Sommerdalsmål, the speech of Vanaheim's Joy. Few who repeat the name claim to have heard it themselves.
+The mountains have a speech of their own. A guide giving directions in Skjoldfjellsmål uses words for loose stone learned from the miners deep beneath the range. In the White Waste search parties describe changes of wind in Hvitviddemål. Along the hot ridges of the Throat of the World, Strupemål distinguishes the kinds of steam that rise through the snow. Travelers also tell of Sommerdalsmål, the speech of Vanaheim’s Joy. Few claim to have heard it themselves.
 
-A home tongue may also survive in a craft or a ceremony. A Deepforged mason can put the terms of a contract into Dvergsmål. Tonttumál carries quietly between workers in woodland. The formal addresses of Ljósamál survive among Lumenkin lore-keepers. Cragbound families use Jötuntunga to call across a ravine, and smiths of several peoples have borrowed words from Askmál, the ancestral language of the Ashmarked. An Ormsbani heir reciting a lineage in Ormstunga can leave even a fluent speaker of Svellspraak waiting for an interpreter. A Barrowbound who comes home still knows the speech in which a sister once called them in to eat.
+Some families keep an older language for particular occasions. A Deepforged mason taking over the care of a bridge swears the obligation in Dvergsmål. The Tonttu of the old Greenweald speak Tonttumál, and Lumenkin families name their absent sailors in Ljósamál. The Cragbound call across the high passes in Jötuntunga. Smiths have borrowed terms from Askmál, the speech of Ashmarked hunting camps. A court that must hear an old Ormsbani oath read in full often sends for someone who knows Ormstunga. The Barrowbound keep the tongues they knew in life.
 
-## Where worshippers go
+## Where worshipers go
 
-The horn of Hallinskidi identifies the god honored by the eastern beacon keepers. A light maintained for strangers recalls the passage he kept open for the ancestors of the Lumenkin. Njoror’s principal coastal shrine stands above Strandvik. The albatross feeds undisturbed there as a bird sacred to the sea god.
+On the eastern headlands, the people who keep the night watch honor Hallinskidi, the god who held a crossing open for their ancestors. His sign is a horn. Pilots coming up to Strandvik look instead for the sea god Njoror’s shrine above the harbor. An albatross can feed there among the worshipers undisturbed.
 
-At Hrafnborg and Thornwall the iron-bound temple posts tell a traveler where to seek Thunar's protection. The nail in a threshold is his familiar sign. Frigg's worship at Brimstead has its center in a working lighthouse. A family may offer the goddess a lock of hair woven into cloth. At the lighthouse, weavers work the names of drowned sailors into a tapestry. They can show a visiting child the very place where her father’s name appears.
+In Hrafnborg and Thornwall, look for iron-bound posts at the entrance to a temple of Thunar. A carpenter may drive a nail into a new threshold under his protection. In Brimstead, a family asking Frigg to remember someone lost at sea can go to the working lighthouse. The weavers there can show a child exactly where her father’s name has been worked into the cloth.
 
-Some signs belong to an observance. Enemies making peace break a blade for Tyr, god of oaths. Skalds pour mead into the hearth for Bragi, who protects those who carry news. On the upper Ormá the final standing sheaf marks the harvest ground dedicated to Freyr.
+A traveler on the upper Ormá may pass the place where the valley farmers worship Freyr without seeing a building. At harvest they leave the last sheaf standing for him in the field. Other observances can take place wherever the parties meet. Enemies who have sworn peace break a blade for Tyr. A skald carrying news to a distant hall pours a little mead into the hearth for Bragi.
 
 ## The worlds of the ash
 
@@ -62,6 +62,6 @@ In the oldest account the earth beneath a child's feet was once flesh. The god G
 
 The skalds call the mortal world **Midgard**. Svellheim lies within it. The ash Yggdrasil joins Midgard to eight other realms. Above it stands **Asgard**, the citadel of the gods, reached in song by the bridge Bifrost. **Vanaheim** is the green home of the Vanir. **Alfheim** is the bright weald remembered in tales of the Lumenkin. A sailor hearing of a green trading land across the southern water has good reason to ask whether the teller means a foreign coast or the country of a god.
 
-The giants have their country in **Jotunheim**. The old songs place the forges of **Svartalfheim** beneath the earth. A Deepforged smith who has worked a lifetime underground can understand why a storyteller might imagine a whole world lit by forge fires. Farther from the light of living hearths lies **Helheim**, where Hel receives the dead. The Barrowbound who return remember the choice Hel offered them. They could remain in her house and suffer, or go home to keep a promise they themselves had named. Those who have kept the last of their oaths have left no agreed account of what follows.
+The giants have their country in **Jotunheim**. The old songs place the forges of **Svartalfheim** beneath the earth. In **Helheim**, Hel receives the dead. Only the Barrowbound, those who have come back from her house, can speak of their meeting with her. She offered each a choice between suffering in her house and returning home to keep a promise. None can say what becomes of another once that promise is kept.
 
-Niflheim and Muspelheim complete the nine. In a winter that has outlasted two summers it is easy to understand why a hearer might blame the realm of first ice. Others remember that the first flame came out of the same meeting. Even those who agree on the making of the world disagree on what has happened to it.
+Niflheim and Muspelheim, the realms of ice and fire where Ymir first drew breath, complete the nine. Since the Long Night, the songs about that first ice have found plenty of listeners. No traveler has brought back word from Niflheim that would explain why Svellheim’s ground has stayed frozen through three planting seasons.

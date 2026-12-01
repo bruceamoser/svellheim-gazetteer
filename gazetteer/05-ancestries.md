@@ -12,11 +12,11 @@ Scarcely a written word survives from the years before Yggdrasil took root. The 
 
 ### The inner fjords
 
-The sheltered inlets between Ketilsfjord and the mouth of the Saltá are the oldest human homelands in Svellheim. Fresh streams, shingle beaches and narrow shelves of barley land supported villages of turf-roofed houses. Boat sheds stood on the beach and grain stores uphill beyond the tide. Households shared landing rights and held assemblies in a common hall. Hrafnborg grew from one such settlement around a natural flame spring.
+Along the Splintered Fjords, the oldest human villages stood on shelves of land scarcely wide enough for a house and a patch of barley. A family could pull a boat up on the shingle, draw fresh water from the stream, and store its winter grain uphill where a high tide could never reach it. Between Ketilsfjord and the mouth of the Saltá, neighbors still share the few beaches where a loaded boat can land. Hrafnborg began at one of those landings, below a cleft where fire rises out of the rock.
 
 ### Faith and custom
 
-Each winter a child carries a covered pot of coals to a neighboring house in memory of Frigg, who entrusted her fire to the first child of the fjords. Over supper the households agree on food and lodging for the season. This duty extends beyond kin. A stranger coming off the ice may claim a place to thaw before the host decides how much more the household can spare.
+At the start of winter, a Hearthborn child carries a covered pot of coals to a neighbor. Frigg once trusted a child with her own fire while she dug the first humans from the fjord clay. Over supper the adults work out who can take in a relative and whose stores will stretch to another mouth. Even a stranger coming off the ice can sit by the fire long enough to thaw.
 
 ### The Hearthborn of the Fjord Clay
 
@@ -30,11 +30,11 @@ That is the telling at Saltvik. Farther up the fjords they know the beach where 
 
 ### The holds beneath the Shield
 
-The earliest Deepforged settlements occupied caves and mines deep beneath the central mountains. Related households joined their homes by galleries cut over generations. Long afterward, Deepforged families settled above ground among the other peoples. High-Hall, the sealed observatory above the headwaters of the Ormá, survives from the years when their scholars first made a sustained study of the sky.
+Beneath the mountains called Midgard’s Shield, the Deepforged raised families in caves and opened mines farther into the rock. A gallery begun by one household might reach a cousin’s home in the lifetime of a grandchild. Generations passed before families came to live among their neighbors above ground. Above the headwaters of the Ormá stands High-Hall, the observatory their scholars built when the sky was still a new field of study. Its doors are now sealed.
 
 ### Faith and custom
 
-A knock against a gallery wall carries news of a birth or a call for help. Even feuding clans owe an answer to a miner trapped by fallen stone. On a bridge the painted hand identifies the household responsible for repairs. Builder and successor each swear before Tyr in Dvergsmål, the language of the holds. Surface builders still place a new hand beside the old when responsibility passes to another generation.
+In the holds, news of a birth went from house to house in a familiar rhythm knocked on stone. A miner trapped by a fall struck the wall again and again, breaking off to listen. The nearest household knocked back and sent help, even if the two families were at feud. A painted hand on a bridge tells travelers which household will mend it. The builder’s successor swears the duty before Tyr, the god of oaths, in the old underground language of Dvergsmål. Then the new keeper paints a hand beside the old one.
 
 ### The Deepforged Beneath the Roots
 
@@ -48,11 +48,11 @@ Some Deepforged families tell the story differently. Their ancestors went underg
 
 ### The Greenweald margins
 
-The Ashmarked hunted the open interior and wintered at the wooded edge of the Greenweald. Their camps exchanged meat for the crops of woodland settlements. The fuel raids of the War of Fire destroyed much of that winter shelter. Some families still hunt from the forest margin. Others have made homes in market towns or along the shrine roads.
+The Ashmarked spent the hunting season in the open interior and came back for winter to the edge of the Greenweald. Woodland farmers bought meat there and paid in crops the hunters could carry to camp. During Fimbulwinter, raiders fighting over fuel set the Greenweald alight. Families who lost their winter camps found homes in market towns and along the roads. Some still hunt from the surviving woods.
 
 ### Faith and custom
 
-Ridges like ash bark mark the skin of the descendants of the hunter who bore Skadi’s coal. They honor the goddess by leaving meat on the heights and giving her wolves room at a kill. The first cut of a returning hunt goes to those who kept the fires. Songs in Askmál name the share owed to each member of a camp, including a stranger who guided a search party to the last tracks of the missing.
+Ridges like ash bark mark the skin of the Ashmarked. Their winter song tells how a hunter once carried a burning coal between her teeth and brought her companions home alive. Hunters leave meat on the heights for Skadi, the goddess who freed her. Back in camp the first cut goes to those who kept the fires. A visitor who helped track a lost hunter earns a share too.
 
 ### The Ashmarked and the Fire Within
 
@@ -66,11 +66,11 @@ Skadi opened the wood with the back of her axe. The hunter took the coal between
 
 ### The high ranges
 
-The Cragbound, descendants of the giants, settled high on the shelves of Midgard’s Shield where water and summer grazing could support a village. Thick stone houses sheltered behind windbreaks. Households shared hay stores and maintained steps, ropes and remote shelters along the paths. Wool, hides and pack service bought grain and timber from the valleys. At the entrances to the deep holds, guides traded with the Deepforged who worked below them.
+The Cragbound, kin to the giants, built their villages high on the grassy shelves of Midgard’s Shield. Behind a stone windbreak they could keep sheep through the winter if enough hay had been cut and brought under cover. They bought valley grain and timber with wool, hides, and the hire of their pack animals. A guide going down to trade with the Deepforged might pass the entrance to a mine beneath the very pasture where her sheep had grazed.
 
 ### Faith and custom
 
-Guides learn a route in both directions, following the lesson Skadi gave Runa’s children. A cry for help in Jötuntunga, their ancestral speech, obliges anyone within hearing to answer. Mourners speak the names of their dead into a gully and listen for the echo. In the oldest account the mountains are the bones of their forebear Ymir, and his body still carries the voices of his kin.
+A Cragbound guide learning a route looks back at every turn. Skadi, the mountain goddess, taught their ancestors to do this so they could find their way home. A call for help in Jötuntunga, the speech of the high ranges, binds anyone who hears it to answer. Mourners call the name of the dead down a gully. In their songs the mountain is the body of their forebear Ymir. The voice that comes back has passed through his bones.
 
 ### The Cragbound, Kin of the Jötnar
 
@@ -84,11 +84,11 @@ Skadi, the mountain goddess and herself a giant’s daughter, came along that sh
 
 ### The old Greenweald
 
-The Tonttu settled the forest clearings along the Askfoss. Raised timber walks connected houses built on short posts. Shared springs supplied drinking water and warmed beds for greens and medicinal plants. Villages traded medicines, smoked fish and worked wood for salt and iron. When the forest burned, refugees carried seed and cuttings to the surviving groves. Some trees in the charcoal towns still bear the names of lost villages.
+The Tonttu made their homes in clearings along the Askfoss, the river that ran through the old Greenweald. Timber walks kept feet dry between houses raised on posts. Warm springs fed beds of greens and medicinal plants. Downriver the Tonttu traded their medicines, smoked fish, and carved wood for iron and salt. When the forest burned, families took cuttings from their fruit trees. An apple tree in a charcoal town may be all that still bears the name of the village where it grew.
 
 ### Faith and custom
 
-A Tonttu village regarded its spring spirit as kin. Neighboring households shared responsibility for the banks and channel. New parents offered the spirit a scrap of weaving in memory of the moss shirts she made for the first children. At midsummer families brought apple pips to Idunn. Guests were given drinking water freely and shown which banks could bear the gathering of moss without fouling the stream below.
+To a Tonttu household the spirit of its spring was kin. Each family along the channel took care of a stretch of bank so the people downstream could draw clean water. At a birth, the parents left a scrap of weaving for the spirit who made shirts for the first children. At midsummer they brought apple seeds for Idunn, the goddess who drew the children from beneath the roots.
 
 ### The Tonttu of the Living Wood
 
@@ -102,11 +102,11 @@ Idunn knelt and held one of her apples down among the roots. Small teeth took a 
 
 ### The eastern headlands
 
-The earliest Lumenkin villages occupied sheltered coves between the White Waste and the eastern outlet of Hornvatn. Houses opened into courtyards above the storm tides. Fishing supported the settlements, with barley and greens grown on narrow terraces. Headland towers held beacon fires and records of tides, weather and the return of the boats. The advance of the northern ice buried several coves and cut their survivors off from old paths to the Aurora Spire.
+On the eastern coast the Lumenkin built above the highest reach of storm tides. Fishing boats sheltered in the coves below, and every patch of hillside broad enough for a terrace grew barley or greens. From a headland tower a watcher could record the tide and count boats coming home. The villages once stretched from the northern White Waste to the outlet of Lake Hornvatn. Ice has buried several coves and closed the old paths to the crystal peak called the Aurora Spire.
 
 ### Faith and custom
 
-The god Hallinskidi kept the crossing open when their ancestors came into this world. In return, the Lumenkin kept lights burning for all ships, including foreign crews, and forbade charging for their use. At the yearly vigil families name absent kin in Ljósamál and identify the stars by which they might be sailing. Families displaced from the coast keep a lamp in the doorway on that night.
+Lumenkin beacon keepers light the way for foreign ships as readily as their own. No crew owes a fee for the light. Their god Hallinskidi held open the crossing into this world until the last of their ancestors stood beside him. At the yearly vigil, families name absent kin in their old language, Ljósamál, and point out the stars by which they may be sailing. Even far inland, families from the lost coves put lamps in their doors that night.
 
 ### The Lumenkin at the Crossing of the Veil
 
@@ -120,11 +120,11 @@ The girl went through with her pail still in her hand. The others followed until
 
 ### The coastal burrow-halls
 
-Between the lower Saltá and the Grátelva, inland from Thornwall and Grátholm, the Veilfolk built their halls into well-drained hillsides. Turf over stout roof timbers kept rooms warm and left pasture for sheep above. Stone flues drew smoke outdoors. Several doors might open onto a common yard where households dried hay and received travelers from the fishing coast.
+Inland from the coastal towns of Thornwall and Grátholm, the Veilfolk dug their homes into slopes dry enough to sleep in after a week of rain. A burrow-hall had stout roof beams under a covering of turf. Sheep could graze above a family eating supper. Stone flues carried the smoke outside. Several front doors opened on the yard where neighbors dried hay and travelers coming up from the coast asked for a bed.
 
 ### Faith and custom
 
-Veilfolk families honor the hill-wife who sheltered their ancestors and Frigg who wove them bodies. Milk left at a birth recalls the shadows who first tried to eat in the hill-wife’s hall. A stranger can ask for frith, one night of peace, without giving a name. Even pursuers admitted to the house must keep the peace until morning. The custom survives in inns kept by Veilfolk far beyond the old hills.
+Veilfolk parents leave a little milk at a birth. Their songs remember a child made of shadow who had no body with which to drink, the hill-wife who gave him shelter, and Frigg who wove him flesh. In a Veilfolk inn a stranger may ask for frith, a night under the peace of the roof, without giving a name. A pursuer can sleep in the same house. Both must leave their quarrel at the door until morning.
 
 ### The Veilfolk Under the Hill
 
@@ -140,11 +140,11 @@ Frigg set her heel against the door to keep it open for their going. Some went o
 
 ### The fords of the upper Ormá
 
-The scales of the Ormsbani recall their descent from a river dragon. Their old oath-halls stood on raised ground above shallow crossings between the branching of the Djupá and the mouth of the Kolbekk. Herds and grain passed through these settlements. The halls supplied guides, ferries, fodder and shelter, and marked safe approaches whenever spring floods shifted the channels.
+The Ormsbani are a scaled people who trace their descent to a river dragon. Along the upper Ormá they built timber halls on high ground overlooking the shallow crossings. A spring flood could shift the gravel bed far enough to drown cattle where a herd had crossed safely the year before. Families in the halls sounded the new channel, marked the approaches, and brought the herds across. A drover could buy fodder there and find a bed for the night.
 
 ### Faith and custom
 
-The duty to maintain each ford went with a name. A possible successor wore a scale from the former keeper’s armor while the duties were read in Ormstunga. Acceptance had to be voluntary, as Yrsa’s promise to Tyr had been. Once accepted, the oath entitled any traveler, including a stranger who had suffered a loss, to a hearing before the house. Ormsbani who left the valley carried the same custom to other rivers.
+Each hall kept the name of the person who had first looked after its ford. The next to bear that name wore a scale from the former keeper’s armor while the house read the duties aloud in Ormstunga, the language of the first seven Ormsbani. A candidate could refuse. Anyone who accepted had to hear the complaint of a stranger who had lost goods or kin at the crossing. Tyr had heard their ancestor Yrsa make her own promise freely, and her descendants expected the same of one another.
 
 ### The Ormsbani and the Wyrm of the Ford
 
@@ -160,11 +160,11 @@ These seven are counted the first of the Ormsbani, the dragon knights. In later 
 
 ### Reedbank and the lake shore
 
-The Barrowbound belong by birth to all the peoples of Svellheim. Each died and made a personal promise to Hel in exchange for returning to the living. Some rejoined their kin. Others found their homes gone or had to travel to fulfill the promise. Reedbank, on the eastern shore of Urdvatn, became their first enduring refuge when local fishers opened a net hall to the Returned.
+A Barrowbound person may have been born to any people in Svellheim. Each has died, met Hel, and returned to keep a promise. Some found their families waiting. Others found somebody else living in the house where they had slept the night before their deaths. At Reedbank, on the eastern shore of Lake Urdvatn, fishers made room in the hall where they dried their nets. It became the first place the Returned knew would take them in.
 
 ### Faith and custom
 
-After the War of the Dead the settlement recognized each resident’s right to earn a living and to decide whether to resume a debt or a household obligation from before burial. Newcomers could ask for word to be sent to their kin without having to disclose their oath. Many retain the worship of their first lives and set aside a coin for Hel, whom they call the Hostess. No common account tells what follows the fulfillment of an oath.
+After the War of the Dead, a Barrowbound resident of Reedbank could work for wages and decide whether to take up an old debt or a place in a household. Anyone who wanted news sent home could ask in confidence. The promise each had made to Hel belonged to the two who heard it. Many still worship the gods they knew in life, and keep a coin for Hel, whom they call the Hostess. What happens to those who fulfill their promises remains uncertain.
 
 ### The Barrowbound Before Hel
 
@@ -174,7 +174,7 @@ Ask the Barrowbound where they come from and each can name a country and a peopl
 
 “‘If you stay in my house,’ she said, ‘you shall suffer here. The river will fill your chest and empty it and fill it again. If you go home, you must give me your word. What will you do there, and to whom will you answer for it?’
 
-“My sister could fit a plank to any boat on the river. At the upper shoal, where the water was too shallow to cross safely without knowing the channel, she always drew in her oars and waited for me to take her through. I said I would go home and teach her the river, every shoal of it, until she could take the boat out alone. Hel put the coin in my hand. When my sister came to lay me out, she had to prise my fingers open. I still owe her the fare.”
+“My sister could fit a plank to any boat on the river. At the upper shoal, where the water was too shallow to cross safely without knowing the channel, she always drew in her oars and waited for me to take her through. I said I would go home and teach her the river, every shoal of it, until she could take the boat out alone. Hel put the coin in my hand. When my sister came to lay me out, she had to pry my fingers open. I still owe her the fare.”
 
 A man who died in a roof fall remembers Hel barefoot, with red dust between her toes. He swore to take his dead brother's children home to their mother's people. His account ends with the names of the children and of the old man who opened the door. People also call the Barrowbound the Returned. Each knows only the bargain they made with Hel. Their children are born into the same peoples as their kin. No child inherits a parent’s promise or the experience of dying.
 
@@ -184,11 +184,11 @@ A man who died in a roof fall remembers Hel barefoot, with red dust between her 
 
 ### The warm terraces
 
-The Cinderbound built their earliest villages south of the Steam-Oasis, below the volcanic ridges of the Throat of the World. Runoff from the warm springs heated paved washhouses and sheltered growing beds. People set their homes above the channels and traded pottery, produce and use of the warm workrooms for grain and timber. Cleft feet or eyes that catch the firelight recall the ancestors who carried the dead across burning stone.
+South of the steaming volcanic ridges of the Throat of the World, Cinderbound families built houses uphill of the channels that carried hot spring water to their washhouses and gardens. The growers sold vegetables to visitors who had seen snow on the road that morning. Potters traded their wares for grain and timber. Some descendants of those early households have cleft feet or eyes that hold the light of a fire even after they turn away.
 
 ### Faith and custom
 
-Enemies may bathe at the springs under the protection of the host community. In honor of Forseti, those affected by an agreement hear its terms and speak for themselves. A stranger can ask to hear the terms in a familiar language. This obligation brought Cinderbound interpreters to courts far beyond the valley. A little bronze key kept among family memorials recalls Una’s sister and the cost of closing the gate.
+A guest may bathe at a Cinderbound spring in safety, even when host and guest belong to peoples at war. Families remember what happened when their ancestors closed a gate against their neighbors. They honor Forseti, the god who heard both sides that day. Everyone affected by a settlement may hear its terms in a familiar language and speak for themselves. This is why courts far from the warm terraces send for Cinderbound interpreters.
 
 ### The Cinderbound and the Judgment at the Spring
 
