@@ -18,6 +18,10 @@ Svellheim once prospered. Ships sailed south, assemblies drew delegates from acr
 
 ## Campaign World
 
+[Read The Gathering, Book One of Restore the Flame (PDF)](output/pdf/Svellheim-The-Gathering.pdf) · [Open the manuscript and player maps](campaign/the-gathering/README.md)
+
+Book One follows the king’s witnesses from the burial road to the last Ember Keeper and home to the first siege of Hrafnborg. Rebuild this volume with `python3 production/build_gathering.py`.
+
 [Restore the Flame: The King’s Call](campaign/01-the-kings-call.md) opens the system-agnostic campaign in the third year of Fimbulwinter. The [campaign outline and editorial notes](editorial/campaign-book.md) contain spoilers for all three acts.
 
 [Explore Hrafnborg: city map, shrine map, and street directory](output/pdf/Hrafnborg-City-Guide.pdf)
