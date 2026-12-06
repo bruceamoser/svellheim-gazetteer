@@ -1,6 +1,6 @@
 # Svellheim Campaign World
 
-Working plan for *Restore the Flame*, the adventure for the third year of Fimbulwinter. The [opening manuscript](../campaign/01-the-kings-call.md) opens on the road outside Hrafnborg. Each player chooses a personal reason for answering Harald’s summons before play. The travelers meet when the dead walk past living people and head for the city. Some travelers have seen the dead rise before. The encounter gives them a common concern and leaves their response to the players. Ragna, her overturned sledge, and the wagons at the gate are proposed details for this edition.
+Working plan for *Restore the Flame*, the adventure for the third year of Fimbulwinter. The [opening manuscript](../campaign/01-the-kings-call.md) opens on the road outside Hrafnborg. Each player chooses a personal reason for answering Harald’s summons before play. The travelers meet when the dead walk past living people and head for the city. Some travelers have seen the dead rise before. The encounter gives them a common concern and leaves their response to the players. The encounter map covers the crowded burial ground, its overflow plots, and the road beside them. Hrafnborg lies farther along the road. Ragna’s sledge, the wagon at the bend, and the Barrow-Warden’s duty to bring in the dead are proposed encounter details.
 
 ## The book at the table
 

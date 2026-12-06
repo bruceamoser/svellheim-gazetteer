@@ -8,23 +8,49 @@ A teamster from Ormsund might have stepped forward before her younger brother co
 
 ### The road past the burial ground
 
-> “Whoa, girl, there’s room for both of you.” The driver gathers up her reins to let a barefoot man cross the road. The mare catches his scent before he draws level with her. She shies across the icy ruts, dragging the left runner over the lip of the ditch. As the sledge tips, a cask of salt herring bursts against the stones below the burial wall and the weight of the overturned load pulls the mare to her knees.
+[Open the referee’s encounter spread](../output/pdf/Svellheim-Burial-Road.pdf) · [Show the players the overhead map](../maps/encounters/burial-road-players.png)
+
+> “Whoa, girl, there’s room for both of you.” The driver gathers up her reins to let a barefoot man cross the road. The mare catches his scent before he draws level with her. She shies across the icy ruts, dragging the left runner over the lip of the ditch. As the sledge tips, a cask of salt herring bursts against the frozen lip of the ditch and the weight of the overturned load pulls the mare to her knees.
 >
 > The driver scrambles up to the mare’s head. She’s talking softly into the mare’s ear when she gets a good look at the man who frightened her horse. Someone has tied a strip of linen under his chin to hold his mouth shut. There’s earth caught in the knot beneath his ear. The driver sees it too late to get out of his way. She ducks her head against the mare’s neck and waits for him to lay hands on her. His sleeve drags across the back of her coat as he squeezes past. By the time she dares look up, he’s a dozen paces down the road.
 >
-> Through a breach in the burial wall you can see others picking their way down the bank between the graves. An old woman comes out beside the broken cask with her white burial shift hitched up on a briar. The cloth tears as she turns onto the road behind him. Farther along, where the wall has fallen altogether, the dead are already walking two and three abreast toward Hrafnborg. Just beyond the bend a wagoner calls to the city watch to let his family through before his children have to spend another night on the road.
+> The old yard is full to the foot of its wall. Beyond it the last snow has picked out the shape of each new grave, row after row where there was once an open field. A woman in one stocking comes down the mourners’ path, trailing a length of wool behind her. Others come through the breach in the wall. They pass within arm’s reach of Ragna and follow the barefoot man toward Hrafnborg. Ahead of them a wagon has drawn up at the bend. Its driver is helping his daughter down.
 
-Begin here, while the driver still has her cheek against the mare’s neck. Ask each player where their traveler is and what they do. Someone from Myrkwood may have seen a dead peat cutter seize the hand of a friend who reached down to pull him out of the bog. If a player has an experience like that in mind, let them decide when to tell it. For now even a traveler who has never seen the dead walk can see where these are going. The families around the bend have their backs to them.
+Ask where each traveler stands and what they do. Someone from Myrkwood may remember a dead peat cutter seizing a friend who bent to help him. Give that traveler a chance to tell the others what the barefoot man could have done to Ragna.
 
-**Ragna and her mare.** Ragna makes her living carrying fish inland from Hrafnborg. She has driven this mare for nine years and knows the horse will stand if she can get the weight off the harness. To the first stranger who draws near she says, “Would you lift that shaft a little, love? I can get the buckle undone if you’ll hold it there.” With help she can get the mare on her feet in time to carry a child or an injured traveler to the gate. If everyone goes ahead, Ragna gets her knife out and cuts through the harness. She tells anyone concerned about the spilled fish to leave it for the crows.
+#### The ground
 
-**Along the burial wall.** There is time to walk beside the dead. A traveler who steps into the barefoot man’s path will feel the cold weight of his shoulder as he tries to get by. Turn him back toward the burial ground and he’ll walk along the wall until he finds another opening onto the city road. At the bend the high bank on either side narrows the way to the width of a wagon. A company that holds the dead there gives the families time to get indoors. Someone watching from the top of the bank can see how many more are coming out of the graves and call that news down to the others.
+**1. The old yard.** Round cairns fill the older family plots. In the strips between them, smaller stones stand barely a handspan apart. The barefoot man and others from the old graves come out through a breach. Someone on the wall can see both groups making for the same road.
 
-**The families at the gate.** The watch has one of the two heavy gates open. A wagon piled high with bedding has caught a wheel against the jamb, and the guard has gone down on her knees to show the driver which way to turn. From there she can hear an approaching traveler long before she can see around the wagon. Given warning, she has time to swing the other gate wide and wave the families through with everything they own. If the dead come around the bend while the wheel is still wedged, she helps the children down from the wagon and calls for everyone to come inside on foot. The people at the back are close enough to hear her. Some will need a hand getting an elderly relative down from a wagon bed or finding a child who has crawled underneath one.
+**2. The overflow graves.** When the yard filled, families began burying their dead beyond the wall. Few could afford dressed stone. Boards mark the heads and the snow has barely settled on the newest mounds. The woman in one stocking comes down the footpath here.
 
-Let what the players do determine where the procession stops. If they hold it on the road, the watch comes out to meet them. If they stand aside, the dead walk past the people still struggling with their belongings and gather against the timber as the gates swing shut. Through the viewing hatch the guard can see the strip of linen still fastened under the barefoot man’s chin. He stays there while she counts the families inside.
+**3. The fish sledge.** Ragna needs someone to lift the shaft while she frees the strap beneath it. With help she can ride the mare ahead to warn the city. Left alone, she cuts the harness and leads the mare out.
 
-When there’s a moment to catch their breath, bring the travelers back within earshot of one another. Ragna will want to thank whoever put a shoulder under the shaft. The person who stood on the bank may be the only one who saw the last of the dead leave the graves. Let the travelers exchange names and accounts in their own time. Later, when the captain of the watch comes to ask who saw the first man step onto the road, they can decide who speaks for them.
+**4. The bend.** Here the two groups fall in together. A traveler on the bank can see past the wagon and call a warning to its driver. Down in the ruts, the wagon and its load hide the little girl from anyone coming up behind it.
+
+**5. The road to Hrafnborg.** The gate lies beyond the map. On foot the dead will reach it in about half an hour. A messenger who leaves while they are still filing out of the field has time to bring help back from the city.
+
+#### The creatures
+
+**Eleven burial dead.** The barefoot man still wears the linen his family tied beneath his chin. One woman has lost a shoe, and the stocking she was buried in has worked halfway off her heel. These are draugr, the walking corpses that people in Svellheim have learned to fear. A failing fire in Hrafnborg draws them toward the city. They walk past the living, turn around obstacles, and press on after a fall. Three bring up the rear beside the Warden. Those three pull the living off a fallen corpse at its word. The other eight keep walking.
+
+**The Barrow-Warden.** Last through the breach comes a tall figure in a rusted coat of mail. A narrow bronze crown has slipped over one ear. For a moment it kneels beside a fallen corpse, easing the dead woman’s stocking clear of her toes so she can stand. It was buried with a sword, and can still speak. It means to deliver every one of the dead to Hrafnborg. It pays no attention to people who walk alongside them or carry children between them.
+
+#### When the Warden draws
+
+**First warning.** If someone pins a corpse or strikes one down and stands over it, the Warden comes within speaking distance. “Let her up,” it says, or “Give him room.” It waits while the living person can still step clear. A barrier across the road will hold them as long as it offers no way around.
+
+**At the wagon.** The driver at the bend carries an ash pole for lifting wheels from ruts. Unless warned, he sees the barefoot man reach his daughter just as her boots touch the road. He knocks the corpse down and pins it with the pole. The girl hears the Warden speak. Her father keeps shouting for her to run. A traveler near the wagon has time to answer before the Warden draws.
+
+**In the fight.** The Warden uses its free hand to lift the pole. If the driver bears down on it or a traveler strikes the Warden, it draws the blade and calls the three at its heels to help. They haul at the driver’s coat and wrench the pole away. The Warden confronts whoever keeps the dead from rising. A traveler can draw it off the driver by taking the pole, or win the family time by holding the bend. Someone who saw the Warden at the graves can point out exactly what it wants.
+
+**Breaking off.** Once the fallen dead are released and attacks cease, the Warden lowers its blade and walks with them. It lets anyone who withdraws go. If the Warden falls, its three attendants lose interest in the struggle and join the others. Travelers who warn the driver or talk him into laying down the pole can get his family clear without a blow.
+
+#### What reaches the king
+
+If the company sends word ahead, the watch clears the approach and shuts the city gates. The dead stand against the timber facing Hrafnborg while the guards speak to living travelers through the hatch. If the party holds the dead at the bend, a warned watch can come out to relieve them. Without warning, several dead get inside before the guards clear the street and confine them in a yard.
+
+Ragna wants the name of whoever helped her. The watch wants to know where the dead came from. Let the travelers compare accounts. Later Harald asks whether the dead turned aside for the living. Someone who saw the barefoot man spare Ragna and the Warden draw on a father will have good reason to tell him the whole story.
 
 ### What Harald has kept from the towns
 
