@@ -2,7 +2,7 @@
 
 ## Witnesses at the gate
 
-From the last rise in the burial road the travelers can see straight into somebody’s upstairs kitchen. A woman has taken the shutters off their hooks and set a sheet of pale dough on the sill to cool. Farther up the hill red cloth hangs over the rails where the market steps meet the public spring. The first thing a traveler hears from inside the walls is a mother calling a child in from the street. Then other mothers take up the call. Word travels from window to window considerably faster than a dead man can walk.
+From the last rise in the burial road the travelers can see straight into somebody’s upstairs kitchen. A woman has taken the shutters off their hooks and set a pan of hot oatcakes on the sill to cool. Farther up the hill red cloth hangs over the rails where the market steps meet the public spring. The first thing a traveler hears from inside the walls is a mother calling a child in from the street. Then other mothers take up the call. Word travels from window to window considerably faster than a dead man can walk.
 
 Use the Main Gate (09). If someone rode ahead, the cart leaf is already barred and the watch admits the living by the narrow door. If the dead got inside, their linen has snagged on the latch of the burial yard (30) where the watch has penned them. Anyone who stayed behind can arrive later with Ragna, the fish driver. She will wait for someone injured on her account.
 
@@ -43,3 +43,15 @@ From the lower stair (F), servants carry up water in pails that used to steam. A
 ### Supper at the household door
 
 Harald’s steward takes the party in by the side gallery (H). A man in a good wool coat is scraping the bottom of a pot for the last onion. He offers it to the wettest traveler before his steward calls him High King. Harald eats here on evenings when he wants to hear what people actually said at the gate. The public hall has benches enough for a hundred listeners. He closes the door behind the last guest in this room himself. Play the king’s private audience here.
+
+## Before the company leaves
+
+After the private audience Harald will lend the company a witness to the murders if the players want to pursue them. The witness is Ina. Her own sister kept the smallest house in the court. The night of the deaths she was sleeping there because her chimney was being mended. She woke when someone let the outer door bang. By the time she reached the kitchen, her sister was dead and she could hear someone trying the next door. She climbed out the pantry window in her stocking feet. The person she saw from the grove wore the blue shoulder cloth the watch issues to runners.
+
+### Where the blue cloth went
+
+The city pays to wash those cloths every Laugardagr, the last day of the week. At the washhouse (26) the laundress keeps a cutting from every new bolt so she can patch garments to match. She knows at a touch which cloth has served through a winter. Ina found a torn strip on the pantry latch. Its dye still comes off blue on the laundress’s thumb. From this bolt she mended only one household’s runners. The rest went missing from a cart outside the East Gate. A porter there reported the theft and was told he must pay for it out of his own wages.
+
+That porter, Joste, has a new baby and a second job unloading evening boats at the storehouses (18). His debtor has begun buying news of the missing Keepers. Joste remembers the seal on the freight receipt he thought would clear him. It shows a wolf with its jaws open. He is prepared to tell Harald all this if someone comes inside with him. One of the people who interviewed him the first time laughed at his account. He cannot face that room on his own again.
+
+The trail establishes that whoever visited the court acquired a guard’s clothes and had an accomplice able to buy information. Nobody in town saw the murderer’s face. If the party helps Joste, he carries messages between the quay and the watch during the siege. If it takes the strip of cloth or his account to Stairwatch, Rath can recognize his employer’s mark without first being accused of murder. Travelers who leave at once may learn the same connection there. Ina will give them a strip of linen to take on the road for binding a cut. She has no use for a houseful of folded washing anymore.

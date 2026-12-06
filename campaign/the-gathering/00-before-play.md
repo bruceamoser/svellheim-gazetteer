@@ -15,3 +15,19 @@ Harald can give the travelers an introduction and a purse. He needs them to do s
 ### Preparing the journey
 
 Allow an evening for the burial road and the city, another for following up friendships or questions. The road and Stairwatch each support an evening or more. Give the chosen crossing and the meeting with Kaelen time of their own. The return and siege can occupy several evenings, especially if the company divides. At each stop find out whom the travelers mean to see again. Keep their answers beside the city map. Those names will tell you where to begin when the city comes under siege.
+
+## Where the road leads
+
+Start in the first week of Sólmánuður. Allow a week for the outward road as far as Stairwatch, plus any days the company chooses to spend there. The wooded crossing adds nine days, the Bone-Fields seven. Coming back by Greyfen takes about twelve days. The long days give people time to work in the open. In an ordinary year grass would be lying in swaths for hay by the time these travelers come home.
+
+### News that travels with the company
+
+At home the characters could have seen a dark spring or a family leaving a cold city. In Hrafnborg anyone can see the frost beside the remaining flame. Only Harald has reports from across the land. The quiet man above a candlemaker’s shop can find the missing Keeper. He cannot tell the players what she did twelve years ago. That is her story to tell. The king’s hound hears the first audience. A follower on the road has to get there on foot and keep the travelers in sight. A secret told at a supper table becomes useful to an enemy only if someone carries it out of the room.
+
+### If the table takes another way
+
+Play the burial road, a first acquaintance in Hrafnborg, and the king’s audience even on a short journey. On the way out choose a household the party would like to see again. At Stairwatch offer both the debt and the mine. After the company picks a crossing, go directly to that route. The creek, the Keeper, the families at Greyfen, and the return to the western wall bring the roads back together. Players who want a longer stay can take both jobs in Stairwatch or revisit it on the way home. Advance news from the city during the extra days. A party delayed by an act of generosity reaches a harder-pressed city with friends it would otherwise never have made.
+
+No calendar date requires the king to be attacked or the party to rescue someone it has already brought to safety. Write down three things at the end of each evening. Who heard the company’s business? Who can now sleep somewhere safe? Who is still waiting for an answer? Use those names to open the next evening of play.
+
+The walkers on the burial road are draugr. A traveler who calls one Barrowbound may be corrected by someone who knew a Barrowbound grandmother. The Barrowbound come back from death with an oath of their own and a memory of the people they love. The strangers on this road cannot say why they are walking west.
