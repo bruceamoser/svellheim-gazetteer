@@ -12,7 +12,7 @@ Give each town on the journey a map locator, the circumstances the company finds
 
 The Gazetteer describes the offices that Svellheim grew up with. By the time Harald sends out his summons, all the major city flames except Hrafnborg’s have gone out. Behind the scenes someone has been systematically killing or otherwise eliminating their Keepers. The murders in Hrafnborg leave Kaelen the last known Ember Keeper. The party can hear news of a cold spring at home. In the king’s audience they learn about the murders. Evidence of who arranged them belongs to the adventure.
 
-The Ember Tenders travel between roadside shrines and care for the smaller fires there. A Tender who can give the company shelter or news cannot take the place of the missing Keepers. Check older encounters for living Keepers, particularly Solvi in Stairwatch. If Solvi appears there, give the teenager a reason to know the missing Keeper, such as having brought meals to the spring. This is a proposed change of role. Preserve the fact that Kaelen is the last known Keeper.
+Solvi is the Ember Tender at Stairwatch. She travels the approach to Titan’s Stair, where she keeps the small Embers burning in roadside shrines and makes sure their shelters can still take in travelers. People coming down from the pass can tell her which shelter has lost part of its roof. She can tell the company where they can spend the night. The Ember Keepers held a different office. They cared for the flame springs where fire rises from the earth and upheld everyone’s right to warm themselves there. Kaelen is the last known Keeper when Harald calls for aid.
 
 ## The three acts
 
