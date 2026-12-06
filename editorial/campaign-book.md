@@ -1,6 +1,6 @@
 # Svellheim Campaign World
 
-Working plan for *Restore the Flame*, the adventure for the third year of Fimbulwinter. The [opening manuscript](../campaign/01-the-kings-call.md) begins with the king’s summons. The Ormsund teamsters and the harbor pilot are proposed additions for this edition. A group can begin in any of the settlements that send someone.
+Working plan for *Restore the Flame*, the adventure for the third year of Fimbulwinter. The [opening manuscript](../campaign/01-the-kings-call.md) opens on the road outside Hrafnborg. Each player chooses a personal reason for answering Harald’s summons before play. The travelers meet when the dead walk past living people and head for the city. Some travelers have seen the dead rise before. The encounter gives them a common concern and leaves their response to the players. Ragna, her overturned sledge, and the wagons at the gate are proposed details for this edition.
 
 ## The book at the table
 

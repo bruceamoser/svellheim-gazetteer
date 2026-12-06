@@ -2,17 +2,31 @@
 
 ## The King’s Call
 
-In Ormsund the king’s messenger has to ask where the assembly meets. The broad room above the grain scales once held merchants from both sides of the southern sea. Now its roof leaks. The handful of households still working the waterfront can conduct the town’s business in the teamsters’ kitchen.
+High King Harald has called on each settlement that owes him aid to send someone to Hrafnborg. The old name for this duty is *Konungs-ferð*, the king’s journey. Before play, ask each player one question in private or at the table. **When your town had to send someone, why did you want it to be you?** If the town gave them little choice, ask what made them agree to go.
 
-The messenger reads Harald’s letter there. The high king has called on each settlement that owes him aid to send someone to Hrafnborg. The old name for this duty is *Konungs-ferð*, the king’s journey. The letter says where to report. When Harald needed escorts for the grain road, his letter said how many wagons were going and who would feed the teams. This letter gives no reason at all. One driver asks the messenger whether the fire above Hrafnborg’s harbor still burns. He saw it from the road the morning he left, he tells her. She asks how large it was. This time he has no answer.
+A teamster from Ormsund might have stepped forward before her younger brother could volunteer. A miner from Myrkwood might want to ask the king why the dead keep rising from the peat where her crew works. Someone who lost touch with a sister after her city’s flame went out might mean to find her among the households registered at Hrafnborg’s gates. Let players supply their own reasons. They can tell the others when it feels right. Begin play on the last stretch of road, where these strangers first come within calling distance of one another.
 
-Use Ormsund if a player wants to begin at the mouth of the Ormá, where the empty granaries still stand. The other members of the company can come from towns of their own choosing. Give each player a moment at home before anyone reaches the king. Who stood up to put their name forward? What work was in their hands that morning, and who took it over when they left?
+### The road past the burial ground
 
-### A place at the table
+> The sledge goes over in the road ahead of you. A barrel breaks loose and rolls into the ditch. The horse is down on one knee. Its driver has just got hold of the bridle when a barefoot man steps through a gap in the burial wall.
+>
+> Earth falls from the folds of his burial shirt. The driver sees him. There’s scarcely room between the horse and the sledge, and she puts up one arm to cover her face. His sleeve brushes hers as he walks past. He keeps going.
+>
+> Two more come through the gap. One steps over the reins. The other walks around the fallen barrel. Beyond them, along the whole length of the field, figures are making their way out to the road. Every one turns toward Hrafnborg. From around the bend ahead comes the ordinary rattle of wagons waiting to get through the city gate.
 
-Leave the decision in the kitchen to the players. One of the teamsters knows the way to Hrafnborg and has a good claim to go. Her younger brother would like her to explain who will deliver the next load of salt fish if she leaves. Their best customer is an inland village whose last barley crop froze in the ground. A character can take her place, offer to help the brother find another driver, or persuade the town to send them together. If someone promises the fish will reach the village, write down who shook hands on it. A driver coming into Hrafnborg later can bring word of the delivery and ask after the person who made the promise.
+Ask where each traveler is when the sledge tips and what they do first. Someone might be walking beside the driver. Someone farther up the road might turn at the crash and see the dead coming toward them. Let anyone who has seen the dead walk say where it happened. At Myrkwood, for instance, a corpse that stirred in the peat would seize the nearest worker. Here a woman stood close enough to touch. Every traveler saw what happened to her. Give the group time to speak to one another across the road.
 
-A character from Stairwatch will have heard the summons in different company. The town stands below a mountain pass cut into steps too tall for a wagon. Loads change hands in the yard. The guides know which families can spare a traveler and which are already carrying someone else’s freight. Let a player from Stairwatch name the person there they would trust with a letter home. The company will have reason to ask for that person when the road brings them back.
+The bend hides the burial ground from the gate. Families are waiting there with their belongings still roped to their wagons. The guards have one gate leaf open and are admitting a wagon at a time. From where the sledge lies, a living traveler can reach those people ahead of the dead. The driver, Ragna, knows this road. If someone comes to her aid, the first thing she wants to know is whether anyone has gone ahead to warn them. If the travelers are already doing that, she calls after them to have the guards open the other half of the gate.
+
+**At the sledge.** The horse fell with its harness pulled tight beneath one shaft. Ragna needs another pair of hands to lift the shaft while she frees the strap. Once the animal is on its feet, she can lead it down the road and carry someone who has trouble walking. She will leave the barrels. If the travelers go straight for the gate, she stays with the horse. When they next see her she has cut through a good harness to get it free.
+
+**Among the dead.** They walk at the pace of a person going about familiar business. Call out, and they keep going. Stand in front of one, and it feels along the obstacle until it can get around. A traveler can turn one back through the gap in the burial wall. As soon as it has room it turns toward the city again. Those who stay to watch can see where the procession ends and give the guards some idea of how many are coming. Those who try to bar the road will find it narrow enough at the bend to delay several together. People waiting at the gate can use every moment that buys them.
+
+**At the gate.** A traveler arriving ahead of the dead finds a guard kneeling to push a wedge under a wagon wheel. She can hear a warning from the road but has to stand on the wheel to see past the wagons. Once she sees the barefoot figures coming around the bend, she calls the rest of the watch. If she has warning in time, she opens the second leaf and brings the waiting households inside with their loads. If the dead are already among the wagons, she calls for people to leave their teams and come through on foot. The dead still pass them by. Someone who stays outside with the last driver, helps clear the gateway, or offers another plan can change what gets left in the road.
+
+Follow whatever the travelers attempt. If they stop the whole procession short of the gate, the watch comes out to them. If they let it pass to see where it leads, the dead press against the closed gate facing into the city, even as people move along the wall beside them. The guards can account for what happens at the gate. When the captain asks where the dead came from, Ragna points him to the travelers who were on the road with her.
+
+Afterward, give the company a quiet moment wherever they have come together. Ragna may want the name of the stranger who helped her horse. Two travelers who took different ends of the road may want to know what the other saw. This is a good time for a first introduction. By now each of them has something to tell the others besides why they answered the king.
 
 ### What Harald has kept from the towns
 
@@ -22,7 +36,7 @@ On the road, travelers can tell the company what happened in their own towns. So
 
 ### In the king’s confidence
 
-When the company sits down with Harald, he wants to hear which towns they passed through and what news they have brought. If anyone mentions a missing Keeper, he asks when they last saw that person alive. Give the player time to answer. Harald has been asking that question for some time himself.
+Harald has heard the watch’s account by the time the travelers sit down with him. “My captain tells me you saw them leave the burial ground. You saw them up close. Did a single one turn aside for the living?” Let the players tell him about the driver, the horse, and whatever they chose to do. If one of them has faced the walking dead before, Harald wants to hear what was different this time. He then asks which towns they passed through and what news they bring from home. If anyone mentions a missing Keeper, he asks when they last saw that person alive. Give the player time to answer. Harald has been asking that question for some time himself.
 
 “When the first fires went out, I sent to the other cities for their Keepers. I thought perhaps one of them had seen a spring fail before and could tell us what to do for ours. One of my envoys ate supper with a Keeper’s husband. He was still setting a place for her. She’d gone missing on her way home. In another town my scout was shown the stretch of river where the ice had given way under a Keeper. The family had buried him. They thanked me for sending someone.”
 
