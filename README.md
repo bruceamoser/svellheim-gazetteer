@@ -18,6 +18,8 @@ Svellheim once prospered. Ships sailed south, assemblies drew delegates from acr
 
 ## Campaign World
 
+[Restore the Flame: The King’s Call](campaign/01-the-kings-call.md) opens the system-agnostic campaign in the third year of Fimbulwinter. The [campaign outline and editorial notes](editorial/campaign-book.md) contain spoilers for all three acts.
+
 [View the Campaign World cover](output/pdf/Svellheim-Campaign-World-cover.jpg)
 
 ## Stories of Svellheim
