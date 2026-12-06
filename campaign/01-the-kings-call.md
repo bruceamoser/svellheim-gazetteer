@@ -54,6 +54,8 @@ Ragna wants the name of whoever helped her. The watch wants to know where the de
 
 ### What Harald has kept from the towns
 
+[Hrafnborg city map and street directory](02-hrafnborg.md)
+
 Hrafnborg was built around a cleft in the rock above the harbor where fire rises from the earth. Families warm themselves on the bare ground beside this flame spring, and pilots steering in fog have long counted on its glow to bring them safely between the pilings. They call it the Ever-Ember. A pilot taking the company down to the landing can point out the post where her father taught her to look up for the light. She has gone past that post on each of her last three trips before she could pick out the fire. Of all the great city flames, Hrafnborg’s is the only one still burning.
 
 The company may bring firsthand news of a cold spring or a family who have been looking for their Keeper since it went out. Only Harald has received reports from every city where one of the great flames has failed.

@@ -39,3 +39,12 @@ The six adventures in *Rise of the Runelords* change the work the party does as 
 For continuity, use the Gazetteer’s [atlas](../gazetteer/04-atlas.md), [settlements](../gazetteer/02-hrafnborg.md), [history](../gazetteer/03-history.md), and [factions](../gazetteer/08-factions.md). For the adventure, use the numbered chapters and character accounts in the Era of Embers manuscript. The three act journals and the Symbaroum port preserve the same broad journey, sometimes under different act titles. Use the Emberwell chapter for Kaelen’s discovery and the Green Heart chapter for her transformation. They are distinct events with a journey between them.
 
 The older summons dates an earlier war to three generations ago. The Gazetteer places the great wars before the rebuilding of the kingdoms and the Silver Era. Leave that date out. Check every road against the atlas, especially the western approach to Titan’s Stair and the underground detour to Rindgate. Keep the law granting anyone access to warmth at a flame spring distinct from Kaelen’s forbidden act of drawing on the sacred fire.
+
+
+## Hrafnborg city plates
+
+The city guide uses the Gazetteer’s Hrafnborg entry, its Splintered Fjords atlas, and its accounts of Thunar and the Chainwardens. The gates, west tower, tannery postern, and Ledger-House also occur in the existing campaign. The burial road approaches the main gate. The city’s spring grove is distinct from the island Grove of Upsal.
+
+For these plates, the public shrine opens over the cleft on the rock shelf below Harald’s hall. A side door gives access to the deeper chamber of the same spring. This placement reconciles the sailors’ sightline in the Gazetteer with the lower chamber in the earlier adventure. The city guide names Keeper houses as residents know them and leaves their present circumstances for Harald’s private audience.
+
+Street assignments, the positions of the inns and workshops, and local names such as the Bent Oar, Gull House, and the Carter’s Rest are additions for this campaign draft. The separate grove plate enlarges the terrace for reading. Neither plate gives survey distances.
