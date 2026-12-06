@@ -14,27 +14,27 @@ A teamster from Ormsund might have stepped forward before her younger brother co
 >
 > The driver scrambles up to the mare’s head. She’s talking softly into the mare’s ear when she gets a good look at the man who frightened her horse. Someone has tied a strip of linen under his chin to hold his mouth shut. There’s earth caught in the knot beneath his ear. The driver sees it too late to get out of his way. She ducks her head against the mare’s neck and waits for him to lay hands on her. His sleeve drags across the back of her coat as he squeezes past. By the time she dares look up, he’s a dozen paces down the road.
 >
-> The old yard is full to the foot of its wall. Beyond it the last snow has picked out the shape of each new grave, row after row where there was once an open field. A woman in one stocking comes down the mourners’ path, trailing a length of wool behind her. Others come through the breach in the wall. They pass within arm’s reach of Ragna and follow the barefoot man toward Hrafnborg. Ahead of them a wagon has drawn up at the bend. Its driver is helping his daughter down.
+> Through the open cemetery entrance you can see carts standing nose to tail on the flagstones. Boots show beneath the wool coverings on the nearest one. A woman pushes the blanket off her face and sits awhile with her feet hanging over the tailboard, as anyone might after a long ride. One stocking slips to her heel when she steps down. She leaves it in the snow. By the time she reaches the freight road, the barefoot man and others from the old graves have gone on ahead of her. At the bend a wagoner is lifting his daughter down, with his back to them.
 
-Ask where each traveler stands and what they do. Someone from Myrkwood may remember a dead peat cutter seizing a friend who bent to help him. Give that traveler a chance to tell the others what the barefoot man could have done to Ragna.
+Ask where each traveler stands and what they do. Someone who has seen the dead walk before may have good reason to wonder why the barefoot man spared Ragna.
 
 #### The ground
 
-**1. The old yard.** Round cairns fill the older family plots. In the strips between them, smaller stones stand barely a handspan apart. The barefoot man and others from the old graves come out through a breach. Someone on the wall can see both groups making for the same road.
+**1. The old yard.** A paved walk leads from the freight road to the family tombs. At the broken corner of the yard a second path winds through the graves. The barefoot man and the Warden come out of the yard through the breach.
 
-**2. The overflow graves.** When the yard filled, families began burying their dead beyond the wall. Few could afford dressed stone. Boards mark the heads and the snow has barely settled on the newest mounds. The woman in one stocking comes down the footpath here.
+**2. The waiting carts.** The burial house has washed and wrapped these people for their journey to Hel. The frost has stopped the digging. Families have left the carts along the walk and on the verge until the ground will take their dead. Three of the eleven dead rise from these carts. The rest lie still beneath their covers.
 
 **3. The fish sledge.** Ragna needs someone to lift the shaft while she frees the strap beneath it. With help she can ride the mare ahead to warn the city. Left alone, she cuts the harness and leads the mare out.
 
-**4. The bend.** Here the two groups fall in together. A traveler on the bank can see past the wagon and call a warning to its driver. Down in the ruts, the wagon and its load hide the little girl from anyone coming up behind it.
+**4. The bend.** Here the footpath from the broken wall meets the road. A traveler on the verge can call a warning to the wagon driver. Down in the ruts, the wagon and its load hide the little girl from anyone coming up behind it.
 
-**5. The road to Hrafnborg.** The gate lies beyond the map. On foot the dead will reach it in about half an hour. A messenger who leaves while they are still filing out of the field has time to bring help back from the city.
+**5. The road to Hrafnborg.** The gate lies beyond the map. On foot the dead will reach it in about half an hour. A messenger who leaves while they are still filing out of the yard has time to bring help back from the city.
 
 #### The creatures
 
-**Eleven burial dead.** The barefoot man still wears the linen his family tied beneath his chin. One woman has lost a shoe, and the stocking she was buried in has worked halfway off her heel. These are draugr, the walking corpses that people in Svellheim have learned to fear. A failing fire in Hrafnborg draws them toward the city. They walk past the living, turn around obstacles, and press on after a fall. Three bring up the rear beside the Warden. Those three pull the living off a fallen corpse at its word. The other eight keep walking.
+**Eleven burial dead.** The barefoot man still wears the linen his family tied beneath his chin. The woman who rose from the bier cart walks with one foot bare. These are draugr, the walking corpses that people in Svellheim have learned to fear. A failing fire in Hrafnborg draws them toward the city. They walk past the living, turn around obstacles, and press on after a fall. Three bring up the rear beside the Warden. Those three pull the living off a fallen corpse at its word. The other eight keep walking.
 
-**The Barrow-Warden.** Last through the breach comes a tall figure in a rusted coat of mail. A narrow bronze crown has slipped over one ear. For a moment it kneels beside a fallen corpse, easing the dead woman’s stocking clear of her toes so she can stand. It was buried with a sword, and can still speak. It means to deliver every one of the dead to Hrafnborg. It pays no attention to people who walk alongside them or carry children between them.
+**The Barrow-Warden.** Last through the breach comes a tall figure in a rusted coat of mail. A narrow bronze crown has slipped over one ear. For a moment it kneels beside a fallen corpse, lifting the hem of a winding sheet that has caught beneath the dead man’s heel. It was buried with a sword, and can still speak. It means to deliver every one of the dead to Hrafnborg. It pays no attention to people who walk alongside them or carry children between them.
 
 #### When the Warden draws
 

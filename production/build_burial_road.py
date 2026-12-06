@@ -76,7 +76,7 @@ def build(path):
     # Markers are separate, typeset elements. The player art stays clean.
     x, bottom, width, height = 58.5, 365, 495, 330
     c.drawImage(str(MAP), x, bottom, width, height)
-    sites = [(.36, .59), (.79, .27), (.106, .76), (.70, .715), (.962, .63)]
+    sites = [(.679, .698), (.383, .584), (.104, .872), (.771, .767), (.966, .743)]
     for number, (u, v) in enumerate(sites, 1):
         cx, cy = x + u * width, bottom + (1 - v) * height
         c.setFillColor(HexColor(BLUE))
@@ -96,7 +96,7 @@ def build(path):
     for end in (bar_x, bar_x + width / 12):
         c.line(end, bar_y, end, bar_y + 2)
     label(c, "about 10 ft", bar_x + 4, bar_y + 4, 6.5)
-    label(c, "1  Old yard       2  Overflow graves       3  Fish sledge       4  Bend       5  To Hrafnborg", 42, 347, 10)
+    label(c, "1  Old yard       2  Waiting carts       3  Fish sledge       4  Bend       5  To Hrafnborg", 42, 347, 10)
     y = 322
     for block in read_aloud:
         y = paragraph(c, block, 48, y, 516, 10.3, 13.6) - 5
