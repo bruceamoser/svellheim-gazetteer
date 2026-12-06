@@ -1,0 +1,5 @@
+# Book One editorial and map proof
+
+Review the sections in reading order from a newcomer’s point of view. At the first appearance of a place, office, or rite, locate it or show someone practicing it. Read dialogue aloud for unequal voices and ask what a listener could actually do with the information. Replace vague warnings with an observation the characters can follow up. Trace at least two decisions through every major encounter, including refusal, delay, or retreat. Check who has first-hand knowledge and when a character can know a fact. On the return journey look for changes the party caused.
+
+Walk each location on its actual map. For combat, inspect projection, connected ways in and out, shelter, relative positions, the party’s sight lines, and any repeated texture at print size. Distinguish navigational illustrations from overhead encounter plans. Keep referee secrets out of player maps. Proof the rendered book for missing scenes, small labels, clipped art, running heads, page turns, and useful facing pages. Record corrections and limitations below.
