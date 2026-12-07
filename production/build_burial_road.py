@@ -54,12 +54,17 @@ def page(c, title, folio):
     label(c, str(folio), 567, 24)
 
 
-def column(c, headings, sections, x):
-    y = 701
+def column(c, headings, sections, x, y=701):
     for heading in headings:
         y = paragraph(c, heading, x, y, 257, 15, 20, "BodyBold", BLUE) - 5
         for block in sections[heading].strip().split("\n\n"):
-            y = paragraph(c, block, x, y, 261, size=9.9, leading=12.6) - 5
+            spoken = block.startswith("> ")
+            start = y
+            y = paragraph(c, block.removeprefix("> "), x, y, 261, size=9.9, leading=12.6,
+                          color=BLUE if spoken else INK) - 5
+            if spoken:
+                c.setStrokeColor(HexColor(RUST))
+                c.line(x-4,start,x-4,y+5)
         y -= 3
     if y < 41:
         raise ValueError(f"Text exceeds page at {headings[-1]} ({y:.1f})")
@@ -95,23 +100,13 @@ def build(path):
     for end in (bar_x, bar_x + width / 12):
         c.line(end, bar_y, end, bar_y + 2)
     label(c, "about 10 ft", bar_x + 4, bar_y + 4, 6.5)
-    label(c, "1  Old yard       2  Waiting carts       3  Fish sledge       4  Bend       5  To Hrafnborg", 42, 347, 10)
-    y = 322
-    for block in beats:
-        spoken = block.startswith("> ")
-        start = y
-        y = paragraph(c, block.removeprefix("> "), 48, y, 516, 10.3, 13.6,
-                      color=BLUE if spoken else INK) - 6
-        if spoken:
-            c.setStrokeColor(HexColor(RUST))
-            c.setLineWidth(2)
-            c.line(37, start, 37, y + 6)
-    if y < 45:
-        raise ValueError(f"Opening overlaps folio at {y:.1f}")
+    column(c, ["The ground"], sections, 36, 353)
+    column(c, ["The creatures"], sections, 315, 353)
     c.showPage()
     page(c, "Running the encounter", 2)
-    column(c, ["The ground", "The creatures"], sections, 36)
-    column(c, ["When the Warden draws", "What reaches the king"], sections, 315)
+    sections["Beside the fish sledge"] = "\n\n".join(beats)
+    column(c, ["Beside the fish sledge", "What reaches the king"], sections, 36)
+    column(c, ["When the Warden draws"], sections, 315)
     c.showPage()
     c.save()
 

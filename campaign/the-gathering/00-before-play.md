@@ -8,7 +8,7 @@ Read that much to the players. Ask where their characters slept the night before
 
 ### What the referee knows
 
-Under Svellheim the Grave-Wolf, Grafvitnir, strains at the roots of Yggdrasil, the World Tree that carries life between the earth and the sacred fires. The great springs have failed one by one. The people working for the wolf have hunted down the Keepers who might have understood why. Even the attack on the burial road can pass for another bad day in a country where families sometimes see their dead again. Give the players the pleasure of noticing what the witnesses have missed.
+Under Svellheim the Grave-Wolf, Grafvitnir, strains at the roots of Yggdrasil, the World Tree that carries life between the earth and the sacred fires. The great springs have failed one by one. The people working for the wolf have hunted down the Keepers who might have understood why. On the burial road the dead would gladly kill the travelers. Their commander has a larger crowd in sight at the city gate. Let the players hear it recall a corpse from a living victim. Harald has met the walking dead before. The prospect of someone giving them orders will cost him sleep.
 
 Harald can give the travelers an introduction and a purse. He needs them to do something he has failed to do with the resources of a king. Find Kaelen, tell her what happened to her colleagues, and bring home a means of understanding the fire. She is the last known Ember Keeper. Only she can decide whether to take up that office again.
 
@@ -30,4 +30,4 @@ Play the burial road, a first acquaintance in Hrafnborg, and the king’s audien
 
 No calendar date requires the king to be attacked or the party to rescue someone it has already brought to safety. Write down three things at the end of each evening. Who heard the company’s business? Who can now sleep somewhere safe? Who is still waiting for an answer? Use those names to open the next evening of play.
 
-The walkers on the burial road are draugr. A traveler who calls one Barrowbound may be corrected by someone who knew a Barrowbound grandmother. The Barrowbound come back from death with an oath of their own and a memory of the people they love. The strangers on this road cannot say why they are walking west.
+The walkers on the burial road are draugr. A traveler who calls one Barrowbound may be corrected by someone who knew a Barrowbound grandmother. The Barrowbound come back from death with an oath of their own and a memory of the people they love. A draugr may wear a familiar face and remember a pet name. It uses both to bring the living within reach.

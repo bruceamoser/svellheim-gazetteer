@@ -287,7 +287,7 @@ def route(c):
     drawp(c,"On the return, the sled road leads down from the burn to Greypass, the Hollow Waystation, Greyfen, and the capital. These four regional views have independent scales. The old woodland colors show the land beneath the snow.",M,137,WIDTH,11,16,"BookItalic",BLUE)
 
 ART={
-"At the table":"spots/ember-pot","The king’s call":"spots/grain-carter",
+"At the table":"spots/ember-pot",
 "The Keepers’ empty court":"spots/store-key","An afternoon in Hrafnborg":"spots/ferrymans-oar",
 "Bryn at the Hollow Waystation":"gathering/bryn-ketilsdottir","A watchman’s supper at Greypass":"gathering/eirik-greyhand",
 "A town under the steps":"gathering/lew-tosferd","What the king’s hound heard":"gathering/gragnir-the-druid",
@@ -344,7 +344,15 @@ def divide(items):
 def prose(c,p):
     top=670
     for size in (11.6,11.3,11.0,10.7,10.4,10.1,9.8):
-        left,right=divide(blocks(p.body,size))
+        if p.title == "The king’s call":
+            # Keep Ragna’s complete appeal in the left column. The right column opens
+            # with the referee returning the decision to the travelers.
+            before, cue, after = p.body.partition("Stop here.")
+            if not cue:
+                raise ValueError("Missing first player decision on the opening spread")
+            left, right = blocks(before,size), blocks(cue+after,size)
+        else:
+            left,right=divide(blocks(p.body,size))
         depth=max(height(left),height(right))
         if top-depth>=52:break
     else:raise ValueError("Copy overruns: "+p.title)
