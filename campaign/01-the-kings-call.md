@@ -12,11 +12,11 @@ Ask each player why this traveler took the road. A miner might want an answer fo
 
 > The first you know of the trouble is the smell of pickle brine. A fish sledge has tipped on its side beside the cemetery, and herring are sliding across the ice. The driver has both knees in the mess and one arm around her mare’s neck. “Please, somebody lift this shaft. If she tries to stand with her leg caught, she’ll break it.”
 
-Stop here. Ask where each traveler goes. Someone who lifts the wooden pole that harnesses the mare to the sledge gives Ragna, the driver, room to free the strap. While they work, show them what frightened the horse.
+Stop here. Ask where each traveler goes. Lift the wooden shaft and Ragna, the driver, can ease the strap off the mare’s leg. If anyone threatens or obstructs the dead, every one that sees or hears turns to fight immediately (First resistance, page 7). Otherwise, follow each traveler in turn.
 
 **Beside the mare.** Unless someone has already challenged him, a barefoot man bends over Ragna’s shoulder. Someone tied his jaw shut for burial, but he works his teeth sideways until the linen cuts through his cheek. His eyes follow the pulse in her throat. From the cemetery comes a voice as clear as any living man’s. “To the gate.” The dead man’s fingers close on a fistful of Ragna’s hair before he lets her go. She stays on her knees until he has passed. Anyone looking along the road can see a wagoner setting his little girl down in the man’s path.
 
-**Among the carts.** The ground has frozen too hard for digging. Families bring their dead here wrapped in wool to wait for a thaw. One woman rolls off a cart, leaving a blue stocking at the wheel. She waits for a traveler to turn their back before reaching for their neck. At the same order from the yard she snatches her hand away. The stocking has a raised darn across the toe. At the burial house her sister knows it by touch (Jora, page 10).
+**Among the carts.** Until the ground thaws enough for digging, the dead lie on family carts under layers of wool. One woman rolls off a cart, leaving a blue stocking at the wheel. If a traveler turns away, she reaches for their neck. Unless someone resists, the order from the yard brings her hand to her side. The stocking has a raised darn across the toe. At the burial house her sister knows it by touch (Jora, page 10).
 
 #### The ground
 
@@ -42,15 +42,15 @@ Stop here. Ask where each traveler goes. Someone who lifts the wooden pole that 
 
 **First resistance.** The instant anyone bars the way, brandishes a weapon against the dead, seizes one or strikes, every draugr that sees or hears turns to fight. The Warden draws and calls the others in earshot back. A warning to a friend or quietly carrying someone clear leaves the file marching. A challenge across the road brings it down on the speaker, even before anyone lands a blow.
 
-**Once they turn.** If challenged at the sledge, the dead seize whoever stood against them. Ragna pulls the mare clear if she can. At the bend the nearest dead man bites at Bersi’s hands on the pole. Another crouches beside the wagon and calls “Come to me, love,” in the voice Liv just heard her father use. At its call the three from the breach come around the wagon to catch anyone crawling out the far side. A traveler can get Liv onto the driver’s seat, lead the attackers away, or fight beside Bersi. If nobody intervenes, Bersi holds them long enough for Liv to climb aboard. He dies beside the wheel. She lies still beneath the wool until someone calls her by name.
+**Once they turn.** If challenged at the sledge, the dead seize whoever stood against them. Ragna pulls the mare clear if she can. Play the bend only if the dead reach it. There the first to reach Bersi bites at his hands on the pole. Another crouches beside the wagon and calls “Come to me, love,” in the voice Liv just heard her father use. At its call the three from the breach come around the wagon to catch anyone crawling out the far side. A traveler can get Liv onto the driver’s seat, lead the attackers away, or fight beside Bersi. If nobody intervenes, Bersi holds them long enough for Liv to climb aboard. He dies beside the wheel. She lies still beneath the wool until someone calls her by name.
 
 **Getting clear.** Putting down a weapon gives a draugr an easier kill. Break its sight behind stone or outdistance it on horseback and it searches where it last saw you. When it loses its quarry, the Warden calls the file toward the gate. If it falls, the surviving draugr still hunt anyone they can see, then drift cityward. A cart across the ruts buys a runner a head start. The dead can go around on the open verge. The city doors are the first place a handful of people can bar the whole road.
 
 #### What reaches the king
 
-**With warning.** The watch bars the Main Gate against the file and uses a narrow side door for the living. If someone held the dead at the bend, guards go out through that door to find them. Until a guard or runner returns, neither group knows who got away. The cart doors stay barred until a scout returns with word that the road is clear.
+**With warning.** The watch bars the Main Gate. The dead tear at the timber, grabbing for fingers at the hatch. A guard calls them along the wall so the side door can open for latecomers and rescuers. The main doors stay barred until a scout gives the all clear.
 
-**Without warning.** The first dead slip inside among the wagons. A guard thrusts a spear across their path. They turn on him and follow as he gives ground into the burial house yard (30). He escapes through its workers’ door while his mates shut the cart gate behind them. One porter needs his torn arm bound. If no dead come and nobody brings a warning, the gate stays open.
+**Without warning.** The first dead slip inside among the wagons. A guard thrusts a spear across their path. They turn on him and follow as he gives ground into the burial house yard (30). He escapes through its workers’ door while his mates shut the cart gate behind them. One porter needs his torn arm bound. With neither walkers nor warning, the gate stays open.
 
 ### What Harald has kept from the towns
 
@@ -64,7 +64,7 @@ The company may bring firsthand news of a cold spring or a family who have been 
 
 Harald hears the travelers in a small room with a hearth of its own. There are chairs enough if someone shifts the hound dozing in front of the bench. The king catches the dog by the collar and draws him aside himself. If the travelers spoke at the gate, Harald starts where their own account left off. “My captain sent me what you told his clerk. What turned them from the road? And if you heard somebody give an order, what were the words?” If they reported nothing, he asks instead, “What news did you bring me from home?” Let the travelers introduce the burial road themselves.
 
-Hear the travelers out. If someone stood in the road and felt the dead man lean against them, Harald will want to know whether he ever tried to take hold of them. If a traveler mentions a town whose spring has gone cold, the king draws up a chair beside them to ask after its Keeper. Ask when the traveler last saw the Keeper and whether anyone at home is still looking for them. Harald has sent scouts a long way for just such news.
+Hear the travelers out. If a witness saw the dead turn on Bersi, Harald asks whether the wagoner ever got to strike with his pole. If nobody saw a fight, he accepts that answer. If a traveler mentions a town whose spring has gone cold, the king draws up a chair beside them to ask after its Keeper. Ask when the traveler last saw the Keeper and whether anyone at home is still looking for them. Harald has sent scouts a long way for just such news.
 
 “When the first fires went out, I sent to the other cities for their Keepers. I thought perhaps one of them had seen a spring fail before and could tell us what to do for ours. One of my envoys ate supper with a Keeper’s husband. He was still setting a place for her at supper in case that was the evening she found her way home. In another town my scout was shown the stretch of river where the ice had given way under a Keeper. His family had buried him by then. His eldest wrote to thank me for remembering her father.”
 

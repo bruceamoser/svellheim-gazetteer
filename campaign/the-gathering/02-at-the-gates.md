@@ -10,7 +10,7 @@ Tova is the clerk who keeps the gate record. Her sister’s boys collect empty f
 
 If someone says the dead attacked, Tova asks what happened just before the first one turned. If someone says they passed in peace, she asks how close the nearest came. A witness who thinks the dead wanted the fire gets a further question. “Could you see what they were looking at? From where I stand the shrine and the crowd are both uphill.” She sets guesses apart from what a witness saw. Someone unwilling to give a name can speak with the captain behind the watchroom door. Tova leaves the name off the public record.
 
-Ragna can describe the teeth at her neck. If Bersi lives, he speaks for Liv only until she tugs his sleeve to correct him. If he died, a traveler who fetched Liv can sit with her until kin arrive. Tova gets the road news elsewhere. If nobody witnessed the attack, she leaves that line empty. She sends a guard with her nephews if they have to go out in the morning.
+If the barefoot man reached Ragna, she describes his teeth at her neck. If someone intercepted him, she names that traveler instead. If Bersi and Liv arrive together, he tries to speak for her until she tugs his sleeve to correct him. If Bersi died, a traveler who fetched Liv can sit with her until kin arrive. Tova gets the road news elsewhere. If nobody witnessed the attack, she leaves that line empty. She sends a guard with her nephews if they have to go out in the morning.
 
 ### A seat at Harald’s supper
 
