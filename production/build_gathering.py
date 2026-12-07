@@ -22,6 +22,7 @@ from build_book import AUTHOR, BLUE, INK, RUST, ROOT, H, W, jpeg, gold_interlace
 from build_hrafnborg import CITY, PRECINCT
 from burial_road_key import map_entries
 from regional_art import atlas_overview
+from atlas_places import PLACES
 
 BASE = ROOT / "campaign/the-gathering"
 OUT = ROOT / "output/pdf/Svellheim-The-Gathering.pdf"
@@ -216,8 +217,15 @@ def contents(c,pages):
         label(c,ch.zfill(2) if ch.isdigit() else "•",M,y,12)
         drawp(c,name,M+33,y+12,WIDTH-90,13,17,"BookBold",BLUE)
         c.setFillColor(NAVY);c.setFont("Label",13);c.drawRightString(W-M,y,str(num))
-        c.linkRect("",f"pg{num}",(M,y-7,W-M,y+16),thickness=0)
+        right = M+220 if ch=="Introduction" else W-M
+        c.linkRect("",f"pg{num}",(M,y-7,right,y+16),thickness=0)
+        if ch=="Introduction":
+            c.linkRect("",f"pg{num}",(W-M-20,y-7,W-M,y+16),thickness=0)
         y-=29
+    calendar_page = next(n for n, page in enumerate(pages,1) if page.kind=="calendar")
+    label(c,"PLAYER READING   /   3–7",M+242,666,8.5,BLUE)
+    label(c,f"CALENDAR   /   {calendar_page}",M+371,666,9,BLUE)
+    c.linkRect("",f"pg{calendar_page}",(M+368,660,M+469,678),thickness=0)
     y-=13
     label(c,"MAPS AT THE TABLE",M,y)
     maps=[(i,p.title) for i,p in enumerate(pages,1) if p.kind in ("city","precinct","plate","route","world")]
@@ -285,17 +293,35 @@ def keyed_map(c,p):
         if yy < 40: raise ValueError((p.title,yy))
 
 def world_map(c,p):
-    plate = atlas_overview(WIDTH, [
-        ("Hrafnborg",115,453), ("Ormsund",526,512),
-        ("Stairwatch",418,379), ("Myrkwood",197,298),
-        ("Ormá",312,411),
-    ])
-    top=677
-    plate.drawOn(c,M,top-plate.height)
-    y=top-plate.height-20
-    for block in p.body.split("\n\n"):
+    prose, table = p.body.split("| 1 to 6",1)
+    plate = atlas_overview(WIDTH,[("Ormá",312,411)])
+    # Make space for the harbor and inland town symbols on this smaller-scale key.
+    shifts = {"Splintered Fjords":(135,445), "Iron Bogs":(131,230),
+              "Inland waters":(470,489)}
+    plate.labels = [(name,*shifts.get(name,(x,y))) for name,x,y in plate.labels]
+    top = 677
+    base = top-plate.height
+    plate.drawOn(c,M,base)
+    sites = {}
+    for line in table.splitlines()[2:]:
+        for cell in line.strip("| ").split("|"):
+            n, name = cell.strip().split(". ",1)
+            sites[int(n)] = name
+    for n, name in sorted(sites.items()):
+        xx,yy,_ = PLACES[name]
+        x,y = plate.project(xx,yy)
+        pin(c,M+x,base+y,str(n),7)
+    y=base-13
+    for block in prose.strip().split("\n\n"):
         if not block.startswith("!"):
-            y=drawp(c,block,M,y,WIDTH,11.4,16)-10
+            y=drawp(c,block,M,y,WIDTH,11.2,15)-8
+    for i,(n,name) in enumerate(sorted(sites.items())):
+        col,row=divmod(i,6)
+        x=M+col*WIDTH/3
+        label(c,str(n),x,y-row*16-10,10)
+        drawp(c,name,x+20,y-row*16,WIDTH/3-23,10.6,14)
+    if y-6*16<40:
+        raise ValueError("World map key exceeds page")
 
 
 def calendar(c,p):
@@ -304,8 +330,8 @@ def calendar(c,p):
     y=672
     for block in intro.strip().split("\n\n"):
         y=drawp(c,block,M,y,WIDTH,11.5,16)-10
-    widths=(92,COL-92,92,COL-92)
-    xs=(M,M+92,M+COL+GAP,M+COL+GAP+92)
+    widths=(105,COL-105,105,COL-105)
+    xs=(M,M+105,M+COL+GAP,M+COL+GAP+105)
     for i,line in enumerate(table.strip().splitlines()):
         cells=[cell.strip() for cell in line.strip().strip("|").split("|")]
         if cells[0]=="---":
@@ -417,6 +443,38 @@ def prose(c,p):
         w,h=im.width*s,im.height*s
         c.drawImage(ImageReader(im),(W-w)/2,49+(space-h)/2,w,h,mask="auto")
 
+def player_introduction(pages):
+    selected=[page for page in pages if page.chapter=="Introduction"]
+    destination=OUT.with_name("Svellheim-Players-Introduction.pdf")
+    with tempfile.TemporaryDirectory() as tmp:
+        draft=Path(tmp)/"player.pdf"
+        c=Canvas(str(draft),pagesize=(W,H),pageCompression=1)
+        c.setAuthor(AUTHOR)
+        c.setTitle("A Player’s Introduction to Svellheim")
+        c.setCreator("OmniscientForge LLC")
+        for i,p in enumerate(selected,1):
+            c.bookmarkPage(f"player{i}")
+            c.addOutlineEntry(p.title,f"player{i}",level=0)
+            label(c,"THE GATHERING   /   A PLAYER’S INTRODUCTION",M,750)
+            title(c,p.title,704)
+            interior_braid(c,W/2-47,29,94)
+            if p.kind=="world":
+                world_map(c,p)
+            elif p.kind=="calendar":
+                calendar(c,p)
+            else:
+                prose(c,p)
+            label(c,"OMNISCIENTFORGE LLC",M,26,8.5,BLUE)
+            if p.kind!="world":
+                dest=next(n for n,page in enumerate(selected,1) if page.kind=="world")
+                label(c,f"WORLD MAP   /   {dest}",W-155,26,8.5,BLUE)
+                c.linkRect("",f"player{dest}",(W-158,17,W-65,38),thickness=0)
+            label(c,str(i),W-M-6,26,10,BLUE)
+            c.showPage()
+        c.save()
+        shutil.copyfile(draft,destination)
+
+
 def build():
     OUT.parent.mkdir(parents=True,exist_ok=True)
     pages=assemble()
@@ -450,6 +508,7 @@ def build():
             assert len(pdf.pages)==len(pages) and "/Outlines" in pdf.Root
             assert len(pdf.pages[1].Annots)>=len(CHAPTERS)
         shutil.copyfile(finished,OUT)
+    player_introduction(pages)
 
 if __name__=="__main__":
     build()

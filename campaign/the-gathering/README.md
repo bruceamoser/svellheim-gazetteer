@@ -2,6 +2,8 @@
 
 [Read Book One of Restore the Flame](../../output/pdf/Svellheim-The-Gathering.pdf). This is the referee’s edition. The scene footers lead to the map for that encounter. The map keys describe events the characters can discover.
 
+Before play, give the players the [World Gazetteer](../../output/pdf/Svellheim-World-Gazetteer.pdf) and the [five-page introduction to the campaign setting](../../output/pdf/Svellheim-Players-Introduction.pdf). The introduction includes its own map, calendar and bookmarks.
+
 ## Manuscript in playing order
 
 1. [Svellheim, the map, regions, calendar and customs](introduction.md), followed by [Harald’s private inquiries and referee preparation](00-before-play.md)

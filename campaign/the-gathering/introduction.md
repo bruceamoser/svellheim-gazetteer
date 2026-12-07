@@ -2,9 +2,9 @@
 
 ## Svellheim in the long winter
 
-A pilot bringing a fishing boat home to Hrafnborg used to look above the harbor for a light that burned in all weathers. Fire comes up through a cleft in the rock there. On a foggy night its glow told her when to take in sail. Lately, boats have come within shouting distance of the quay before their crews could see it. The families coming down to meet them have heard the same news from every other great city in Svellheim. Their fires have already gone out.
+A pilot bringing a fishing boat home to Hrafnborg, the king’s port in the southwestern fjords, used to look above the harbor for a light that burned in all weathers. Fire comes up through a cleft in the rock there. On a foggy night its glow told her when to take in sail. Lately, boats have come within shouting distance of the quay before their crews could see it. The families coming down to meet them have heard the same news from every other great city in Svellheim. Their fires have already gone out.
 
-Svellheim is a land of fjords, mountain passes and river valleys in Midgard, the mortal world. Until three years ago the valleys grew enough barley to send shiploads south. The change came on the longest night of the year. The moon vanished. For three days no one could kindle a fire. The sun returned, but the following summer the ground never thawed. People call the long winter **Fimbulwinter**. They can tell you which field they sowed the spring before it came. Ask what brought it on and you will hear a dozen answers.
+Svellheim is a land of fjords, mountain passes and river valleys in Midgard, the mortal world. The valleys once grew enough barley to send shiploads south. Then, on the winter solstice, the moon turned red and disappeared. People remember that night as the **Long Night**. Even the fires that had always risen from the living rock went cold. For three days no one could kindle a fire. Fire returned on the fourth day, ending what people call the **First Silence**. The moon shines again, and spring still brings longer evenings. The ground has never thawed. Svellheim has now lost three planting seasons to **Fimbulwinter**, the long winter. Farmers can tell you which field they sowed the spring before it came. Ask what brought it on and you will hear a dozen answers.
 
 ### Where people find warmth
 
@@ -14,17 +14,26 @@ On the roads between towns, travelers sleep under the roofs of old shrines. Each
 
 ### The king sends for help
 
-Hrafnborg is the seat of Harald, the High King. Farmers whose fields have failed have brought their children to his harbor, where the herring still run. Now frost is gathering beside the spring that has kept generations of those families warm and helped hold the walking dead outside the walls. Harald has called on the settlements that owe him aid to send someone to the capital. The characters are the people who answer.
+Hrafnborg is the seat of Harald, the High King. Farmers whose fields have failed have brought their children to his harbor, where the herring still run. Now frost is gathering beside the spring that has kept generations of those families warm and helped hold the walking dead outside the walls. Harald has called on the settlements that owe him aid to send someone to the capital. Those who answer will meet on the burial road, just beyond his gates.
 
-**Before the first session,** ask the players to read the *Svellheim World Gazetteer*. Its atlas, peoples and accounts of worship describe the country their characters grew up in. The map and the next three pages are also theirs to read. The king’s private inquiries begin on page 8.
+**Before the first session,** players should read the *Svellheim World Gazetteer*. Start with the peoples on page 13, find a home region in the atlas on page 24, and turn to the gods on page 54 for the customs of a household there. If copies are being shared, the player’s introduction supplies the map, calendar and customs everyone will need on the road.
 
 ## A map of Svellheim
 
 ![Map of Svellheim](../../maps/svellheim-painted-atlas.png)
 
-Hrafnborg stands in a sheltered inlet on the southwestern shore. Inland, the traveler’s landmark is Midgard’s Shield, the chain of mountains that cuts across the country. Stairwatch stands at the foot of the pass. The road from the capital reaches the town before it begins the steep climb.
+The inland road leads from Hrafnborg (1) in the southwestern fjords to Stairwatch (12) at the foot of the mountain pass. North is up. The painted fields and woods show the ground beneath the snow.
 
-The map shows the ten regions described opposite. North is up. The painted forests and fields show the ground beneath the winter snow. The inland waters are a network of rivers and lakes extending from the mountains to the southern ports.
+The names printed across the map are the regions described opposite and the Ormá, the river that carried grain to the sea. The numbered places appear in the city accounts of the *World Gazetteer*.
+
+| 1 to 6 | 7 to 12 | 13 to 18 |
+| --- | --- | --- |
+| 1. Hrafnborg | 7. Thornwall | 13. Rindgate |
+| 2. Saltvik | 8. Ormsund | 14. Cairn Ness |
+| 3. Ketilsfjord | 9. Strandvik | 15. Reedbank |
+| 4. Grátholm | 10. Myrkwood | 16. Beinvaka |
+| 5. Brimstead | 11. Kolhavn | 17. Askveld |
+| 6. Eldøy | 12. Stairwatch | 18. Frozen City |
 
 ## The regions of Svellheim
 
@@ -58,7 +67,7 @@ The map shows the ten regions described opposite. North is up. The painted fores
 
 The campaign begins in the first week of **Sólmánuður**, the third month, when families once traveled to the summer assembly to hear disputes. It is the third year without a thaw. The sun still sets late enough for a party on the road to travel after supper. The ditches and fields remain frozen.
 
-Svellheim counts **twelve months of thirty days**, beginning at the old spring sowing. The first six months make up *Sumar*, the summer half of the year. The last six make up *Vetr*, the winter half. A date written **A.S.** counts years After Settlement, the founding of the early towns.
+Svellheim counts **twelve months of thirty days**, beginning at the old spring sowing. The customs below follow the old farming year. The first six months make up *Sumar*, the summer half of the year. The last six make up *Vetr*, the winter half. A date written **A.S.** counts years After Settlement, the founding of the early towns.
 
 | Summer | Custom | Winter | Custom |
 | --- | --- | --- | --- |
@@ -77,7 +86,7 @@ The old names still settle practical questions. A family that owes a boat in the
 
 ## At hearth and shrine
 
-On the road a traveler can ask to share a fire with someone whose kin have good reason to hate theirs. **Guest-right** is the host’s promise of protection. A visitor admitted under *frith*, the peace of the house, leaves a quarrel outside and hands over a weapon if asked. A householder may ask for payment or a morning’s work in return for a bed. At a roadside shrine anyone who keeps the peace may sleep beside the Ember.
+On the road a traveler can ask to share a fire with someone whose kin have good reason to hate theirs. **Guest-right** binds both host and guest to keep the peace until the guest leaves or either offers violence. A host who wants a guest gone can ask them to leave in front of witnesses and give them time to go safely. A visitor admitted under *frith*, the peace of the house, leaves a quarrel outside and hands over a weapon if asked. A householder may ask for payment or a morning’s work in return for a bed. At a roadside shrine anyone who keeps the peace may sleep beside the Ember.
 
 Children in some valleys hear that Hallinskidi, the god who watches the crossing between worlds, once led a company of lost children home. Each time he stopped to count them, a fire sprang up. Their grandparents tell the story to explain the shrines. Other valleys have other accounts. A Tender will give travelers from all of them a place for the night.
 
@@ -85,8 +94,8 @@ Children in some valleys hear that Hallinskidi, the god who watches the crossing
 
 In Hrafnborg iron bands hold together the posts of Thunar’s temple. Thunar is a god of storms and protection. When roofs come down, families carry bedding into his hall. Bringing water for someone sleeping on that floor is an offering a person can make with empty pockets. On the southern coast, Frigg, the goddess who watches over households, has a lighthouse where women weave the names of sailors lost at sea. A family that has no body to bury can still go there and give a name.
 
-Hel, queen of the dead, receives people at the end of their lives. Some return bound by an oath they have made to her. These **Barrowbound** remember those they loved and live under the same law as their neighbors. A **draugr** is another matter. These corpses rise to kill the living. One may remember a loved one’s voice well enough to call a child within reach. In this country, people who say they buried someone can mean very different things when they say they saw that person again.
+At a burial, families commend the dead to Hel, the queen who receives many of them in her halls. Some return bound by an oath they have made to her. These **Barrowbound** remember those they loved and live under the same law as their neighbors. A **draugr** is another matter. These corpses rise to kill the living. One may remember a loved one’s voice well enough to call a child within reach. In this country, people who say they buried someone can mean very different things when they say they saw that person again.
 
 ### A promise that binds a king
 
-The **Thing** is a public assembly. A person with a grievance can bring witnesses, have the law recited and ask the neighbors who sit there for judgment. Years ago Harald pledged part of his own harbor revenues to reopen the mountain passes to every kingdom. The rulers who elected him High King could hold him to that promise in public. When he calls on the towns today, he is invoking their reciprocal duty of aid. This is why a miner, a pilot or a farmer’s daughter might be traveling on the king’s business without ever having met him.
+The **Thing** is a public assembly. The Law-Speaker recites the law there. A person with a grievance can bring witnesses and ask the neighbors who sit in the assembly for judgment. Years ago Harald pledged part of his own harbor revenues to reopen the mountain passes to every kingdom. At their yearly assembly the rulers who elected him High King could make him account for every ship and every share of harbor revenue he asked them to contribute. When he calls on the towns today, he is invoking their reciprocal duty of aid. This is why a miner, a pilot or a farmer’s daughter might be traveling on the king’s business without ever having met him.

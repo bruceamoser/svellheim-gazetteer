@@ -5,11 +5,48 @@ import unicodedata
 from xml.etree import ElementTree
 
 import pikepdf
-from build_gathering import CHAPTERS, OUT, assemble, related_map
+from build_gathering import CHAPTERS, OUT, ROOT, assemble, related_map
 
 
 def words(text):
     return re.findall(r"[^\W_]+", unicodedata.normalize("NFKC", text).lower())
+
+
+def verify_introduction(scenes, book):
+    entries = [(i,scene) for i,scene in enumerate(scenes,1) if scene.chapter=="Introduction"]
+    handout = OUT.with_name("Svellheim-Players-Introduction.pdf")
+    assert len(entries)==5
+    with pikepdf.open(handout) as player:
+        assert len(player.pages)==len(entries)
+        assert [item.title for item in player.open_outline().root]==[p.title for _,p in entries]
+        for i,(n,scene) in enumerate(entries,1):
+            def page_body(path, number, footer):
+                printed = subprocess.check_output(["pdftotext","-raw","-f",str(number),"-l",str(number),
+                                                   path,"-"],text=True)
+                body=printed.split(scene.title,1)[1]
+                if footer=="CONTENTS":
+                    return re.sub(r"CONTENTS\s*/\s*2\s*(?:MAP\s*/\s*\d+\s*)?\d+","",body,count=1)
+                return body.rsplit(footer,1)[0]
+            main = page_body(OUT,n,"CONTENTS")
+            public = page_body(handout,i,"OMNISCIENTFORGE LLC")
+            assert words(main)==words(public), f"Player copy differs on {scene.title}"
+            if scene.kind=="world":
+                cities=(ROOT/"gazetteer/02-hrafnborg.md").read_text()
+                for city in re.findall(r"^## (.+)$",cities,re.M):
+                    assert city.removeprefix("The ") in main, f"Missing map entry: {city}"
+            if scene.kind=="calendar":
+                for row in scene.body.splitlines():
+                    if row.startswith("|") and "---" not in row:
+                        for cell in row.strip("|").split("|"):
+                            assert " ".join(words(cell)) in " ".join(words(main)), cell
+
+    pages = {p.obj.objgen: i for i,p in enumerate(book.pages,1)}
+    calendar_page = next(i for i,p in entries if p.kind=="calendar")
+    links = [(pages[a.Dest[0].objgen], list(map(float,a.Rect))) for a in book.pages[1].Annots]
+    rect = next(r for dest,r in links if dest==calendar_page)
+    for dest,r in links:
+        if dest!=calendar_page:
+            assert min(r[2],rect[2])<=max(r[0],rect[0]) or min(r[3],rect[3])<=max(r[1],rect[1]), "Overlapping calendar shortcut"
 
 
 def verify():
@@ -17,6 +54,7 @@ def verify():
     links = 0
     with pikepdf.open(OUT) as pdf:
         assert len(pdf.pages) == len(scenes), "Page count differs from the manuscript"
+        verify_introduction(scenes,pdf)
         numbers = {p.obj.objgen: i for i, p in enumerate(pdf.pages, 1)}
         assert len(pdf.open_outline().root) == len(CHAPTERS) + 1
         for number, (scene, page) in enumerate(zip(scenes, pdf.pages), 1):

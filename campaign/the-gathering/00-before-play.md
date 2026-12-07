@@ -16,11 +16,11 @@ At the end of this book, an army of dead lays siege to Hrafnborg. If the travele
 
 ## At the table
 
-Read this much to the players before asking who answered the king.
+When everyone has chosen a home on the map, read this to the players.
 
-> It is the month your parents used to take you to the summer assembly. There is light enough after supper to walk for hours, and the ground is too hard to dig a grave. On the road to Hrafnborg you are overtaking families who left their farms with whatever they could carry. A woman who has never seen the sea asks if it is true the herring boats still come in. Her brother has offered her a place on one. She has brought her own netting needle.
+> In other years families would be on this road with their children, going to the summer assembly. There is light enough after supper to walk for hours, and the ground is too hard to dig a grave. On the road to Hrafnborg you are overtaking families who left their farms with whatever they could carry. A woman who has never seen the sea asks if it is true the herring boats still come in. Her brother has offered her a place on one. She has brought her own netting needle.
 
-Ask where each character slept last night, who saw them off, and what they promised to bring home. Someone searching for a missing sister may have been given the name of a cook in the capital who feeds new arrivals. Someone raised beside a cold spring may want an answer for the neighbors who sent them. Give each traveler time to decide how much of that business to share with the others.
+Ask who saw each traveler off and what they promised to bring home. If a player has already explained why they volunteered, carry that answer into the opening scene. Someone searching for a missing sister may have been given the name of a cook in the capital who feeds new arrivals. Someone raised beside a cold spring may want an answer for the neighbors who sent them. Give each traveler time to decide how much of that business to share with the others.
 
 ### Starting on the burial road
 
@@ -38,7 +38,7 @@ The party sets out in the first week of Sólmánuður. Allow a week from the cap
 
 From Stairwatch the timber road takes nine days through the burned forest. A higher crossing takes seven and leads onto the Bone-Fields, the part of the eastern plateau where enormous ribs rise out of the snow. Both routes lead to the surviving grove called the Green Heart. Kaelen lives there among families who depend on her. Give her time to ask what happened in Hrafnborg and the travelers time to answer before she decides whom to leave or what help she can send.
 
-The journey home takes about twelve days by Greyfen, a settlement where refugees are gathering to leave ahead of the dead. In an ordinary year hay would be down in the fields by the travelers’ return. Here they will find families with two litters for fifteen people who cannot keep up. Time spent helping them brings the army closer and can bring more neighbors home alive.
+The journey home takes about twelve days by Greyfen, an old cattle yard on the western road where refugees are gathering to leave ahead of the dead. In an ordinary year hay would be down in the fields by the travelers’ return. Here they will find families with two litters for fifteen people who cannot keep up. Time spent helping them brings the army closer and can bring more neighbors home alive.
 
 ### Who can bring the news
 

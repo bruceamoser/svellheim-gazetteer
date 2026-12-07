@@ -1,6 +1,6 @@
 # The burial road and the gates of Hrafnborg
 
-The opening runs from the first appeal for help on the burial road through the invitation to Harald’s household door. See pages 5 through 9 of [The Gathering](../../../../../output/pdf/Svellheim-The-Gathering.pdf) and the [two-page referee aid](../../../../../output/pdf/Svellheim-Burial-Road.pdf). Page 13 follows up on what the travelers actually reported. The siege recalls the Warden’s order if someone heard it.
+The opening runs from the first appeal for help on the burial road through the invitation to Harald’s household door. With the new introduction, see pages 11 through 15 of [The Gathering](../../../../../output/pdf/Svellheim-The-Gathering.pdf) and the [two-page referee aid](../../../../../output/pdf/Svellheim-Burial-Road.pdf). Page 19 follows up on what the travelers actually reported. The siege recalls the Warden’s order if someone heard it.
 
 ## Review record
 

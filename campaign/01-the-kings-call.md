@@ -4,7 +4,7 @@
 
 High King Harald has asked for help. Across Svellheim the great city fires that rise naturally from the earth have gone out, one after another. Only Hrafnborg still has its fire. No one who brings news from the capital can say how long it will last. Each settlement that owes the king aid must send someone when he calls. The old name for that journey is *Konungs-ferð*.
 
-Ask each player why this traveler took the road. A miner might want an answer for the families whose dead have begun to rise from the peat. A sister might have spoken up before her younger brother could volunteer. There will be time to introduce themselves. For now, place them within earshot of one another on the freight road outside Hrafnborg.
+For a traveler whose reason is still unknown, ask why they took the road. A miner might want an answer for the families whose dead have begun to rise from the peat. A sister might have spoken up before her younger brother could volunteer. There will be time to introduce themselves. For now, place them within earshot of one another on the freight road outside Hrafnborg.
 
 ### The road past the burial ground
 
@@ -20,13 +20,13 @@ Stop here. Ask where each traveler goes. Lift the wooden shaft and Ragna, the dr
 
 #### The ground
 
-**1. The old yard.** Eight dead leave the old plots. The barefoot man takes the paved walk. Place the crowned Warden and the last three at the broken corner. A traveler behind intact stone has cover from the road.
+**1. The old yard.** Eight draugr and the Warden leave the old plots. The barefoot man takes the paved walk. Place the Warden and its last three at the breach. Intact walls give cover from the road.
 
 **2. The waiting carts.** Three dead rise from the carts along the flagstones. A person on the aisle can reach the family plots or come out on the verge without passing the sledge.
 
 **3. The fish sledge.** Place Ragna and the kneeling mare beside the spilled barrel. Help frees the mare in time for Ragna to ride ahead if asked. Alone, she cuts the harness and leads the mare away.
 
-**4. The bend.** Put the wagoner, Bersi, and his daughter, Liv, on the verge side of the last wagon. The shrouded bodies he brought hide Liv from the ruts. She can hear a call from the bankside path.
+**4. The bend.** Place Bersi and his daughter Liv on the verge side of the last wagon. Its load hides Liv from the ruts. She can hear a call from the path at the breach.
 
 **5. The road to Hrafnborg.** The open verge continues beyond the right edge. Half an hour on foot brings a traveler to the Main Gate. A runner leaving with the first walkers can beat them there.
 
