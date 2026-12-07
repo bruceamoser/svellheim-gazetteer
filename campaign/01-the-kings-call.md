@@ -48,7 +48,7 @@ Stop here. Ask where each traveler goes. Lift the wooden shaft and Ragna, the dr
 
 #### What reaches the king
 
-**With warning.** The watch bars the Main Gate. The dead tear at the timber, grabbing for fingers at the hatch. A guard calls them along the wall so the side door can open for latecomers and rescuers. The main doors stay barred until a scout gives the all clear.
+**With warning.** The watch bars the Main Gate until a scout gives the all clear. Any dead who reach it claw at the hatch for the guard’s fingers. If they crowd the side door, a guard calls them along the wall to let survivors and rescuers through.
 
 **Without warning.** The first dead slip inside among the wagons. A guard thrusts a spear across their path. They turn on him and follow as he gives ground into the burial house yard (30). He escapes through its workers’ door while his mates shut the cart gate behind them. One porter needs his torn arm bound. With neither walkers nor warning, the gate stays open.
 
