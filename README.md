@@ -18,6 +18,8 @@ Svellheim once prospered. Ships sailed south, assemblies drew delegates from acr
 
 ## Campaign World
 
+[Adventure editorial standards and independent book reviews](editorial/adventure-review/README.md)
+
 [Read The Gathering, Book One of Restore the Flame (PDF)](output/pdf/Svellheim-The-Gathering.pdf) · [Open the manuscript and player maps](campaign/the-gathering/README.md)
 
 Book One follows the king’s witnesses from the burial road to the last Ember Keeper and home to the first siege of Hrafnborg. Rebuild this volume with `python3 production/build_gathering.py`.

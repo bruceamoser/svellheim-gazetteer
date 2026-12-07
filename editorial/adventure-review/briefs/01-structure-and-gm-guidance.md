@@ -1,0 +1,10 @@
+# 01 · Adventure structure and GM guidance
+
+**Assignment.** You are preparing this book to run tomorrow. Read the opening, every chapter entrance and exit, then work through a populated site and the finale in detail. Apply the [common score anchors](../scoring.md). Read the [source study](../source-study.md), especially *Burnt Offerings* PDF pp. 9–10, 20–22 and *Sins of the Saviors* pp. 24–26.
+
+1. **S1 · A usable synopsis.** Award 3 when the GM can explain the hidden cause, what the enemy is doing now, the party’s first actionable problem, and what resolves this installment. Check which facts the GM needs before play, which the characters can learn, and when. A travel itinerary alone earns no credit for explaining the antagonist.
+2. **S2 · Chapter handoffs.** Award 3 when every chapter identifies the immediate objective, reason to act, point of entry, and the information or changed circumstance that sends the party onward. Open a middle chapter cold. Can you explain who is here, why now, and where to resume if the preceding scene ended differently?
+3. **S3 · Encounter anatomy.** Award 3 when a GM can stage an encounter from arrival through aftermath. Identify positions, what is visible, who wants what, the trigger for a change, what the opposition does if challenged or left alone, and when the confrontation ends. Look for a scene where a conversation can become a fight and a fight that can end with talk or retreat. Keep the most consequential response easy to locate.
+4. **S4 · Information at the point of use.** Award 3 when headings, short summaries, site keys, optional leads, and references put answers beside the decisions they govern. General features belong before the site keys. An alternate entrance belongs where the GM chooses an approach. Check one named item, person, or clue several pages after its introduction.
+
+**Deliver.** Diagram one chapter entrance, decision, and exit in words. Identify one paragraph that carries two incompatible jobs and where its parts belong, if present. Report S1–S4 with evidence, a total, a passage to preserve, and a concrete retest.
