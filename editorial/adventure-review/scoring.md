@@ -13,7 +13,9 @@ Each brief names four criteria and defines the behavior that earns **3** on each
 | 1 · Substantial edit | A recurring pattern or a consequential scene requires the reader to invent an explanation, connection, ruling, or map feature. Locate the first break and another occurrence or consequence. |
 | 0 · Blocks use | The core task for this criterion cannot be completed from the book, or the answer contradicts another required instruction. Show a concrete failed attempt. |
 
-Each brief totals **0–12**. Score the supplied evidence, not an imagined revision. Use “unverified” for a test you could not perform, identify what would settle it, and withhold the total. Keep the four scores visible. A 0 or 1 on any criterion requires attention even when other scores are strong. A total of 12 is ready under the stated tests, 8–11 usually calls for targeted work, and 0–7 usually calls for a structural pass. Do not convert the results into a percentage or average visual polish against broken continuity.
+Apply the standard to **each brief**. A score of **0–8/12 falls below the minimum** and calls for revision and a fresh review. **9/12 meets the minimum. 10–12/12 meets the target.** Report each brief separately. When independent readers disagree, retain both ratings and identify what each reader tested.
+
+Keep the four criterion scores visible alongside the total. A 0 or 1 still warrants a specific repair and retest even when the brief reaches its target. Rate the published evidence. For an unverified test, record what would settle it and withhold the total.
 
 ## Report for the editor
 

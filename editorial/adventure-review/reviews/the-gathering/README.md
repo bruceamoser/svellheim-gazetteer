@@ -8,6 +8,8 @@ Book One gives people reasons to be in Hrafnborg and gives a party a genuine cho
 
 ## Scores and independent reports
 
+**Book One needs substantial revision.** With 9/12 as the minimum per brief and 10/12 or higher as the target, five of seven areas fall below minimum. Structure and GM guidance meets the minimum at 9. Pacing reaches the target at 10, though running simultaneous threats during the siege scored 1/3 and needs its own retest. Both independent voice scores fall below minimum.
+
 Each score is the sum of four 0–3 judgments. The reports preserve the criterion scores, failed attempts, working alternatives, page references, and retests. Each reviewer worked independently of the others. A second reader also rated the voice brief to test whether the prose diagnosis depended on one person’s taste.
 
 | Brief | Score | Finding that most affects revision |
