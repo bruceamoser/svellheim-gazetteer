@@ -12,6 +12,8 @@ Start with the [six-volume source study](source-study.md). It identifies specifi
 | [06 · Layout and table navigation](briefs/06-layout-and-table-navigation.md) | Can the GM find a needed answer while the players are waiting, on paper or on screen? |
 | [07 · Artwork and cartography](briefs/07-artwork-and-cartography.md) | Does the picture tell the reader something they need, in the right place and at the right scale? |
 
+The [worked editorial example](bench-example.md) follows one interview from the traveler’s, GM’s, and investigator’s perspectives. It shows why “the player can picture it” and “the GM can run it” require different tests.
+
 ## Commissioning a review
 
 Give each independent reviewer the following assignment with a book, revision, brief, and unique output path filled in:

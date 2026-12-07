@@ -2,6 +2,21 @@
 
 These references use **PDF viewer page numbers, counting the cover as page 1**. The printed folios differ between issues. Each location below refers to the original PZO9001 through PZO9006 adventure, including its maps and running text. The Anniversary Edition reorganizes material and has its own pagination. The six original adventures form the comparison set. This is a study of selected passages, transitions, encounter keys, and rendered pages across all six, not a transcription.
 
+The Runelords material for this study is in the following folder under the RPG library:
+
+`Books/01-DnD-and-d20/Pathfinder/Adventure Paths/PF01-06 Rise of the Runelords/`
+
+Search within it by the product code above each entry. For example, PDF p. 12 of PZO9002 shows printed p. 10, while PDF p. 14 of PZO9001 shows printed p. 14. The 36 issue pages inspected visually are recorded here so a layout or art reviewer can reproduce the comparison:
+
+| Volume | Rendered PDF pages |
+| --- | --- |
+| 1 | 9, 10, 14, 20, 22, 32 |
+| 2 | 10, 12, 14, 23, 44, 50 |
+| 3 | 10, 13, 26, 27, 39, 48 |
+| 4 | 12, 13, 15, 20, 32, 43 |
+| 5 | 9, 19, 24, 25, 26, 57 |
+| 6 | 9, 13, 22, 26, 33, 48 |
+
 ## 1. Burnt Offerings · PZO9001
 
 On PDF pp. 9–10 the author gives the GM the old injury behind the present attack, then a synopsis that follows what the players will actually encounter. The opening explains why the town is celebrating. Four speakers reveal the town through their different interests. A tanner appears in the mayor’s joke and is immediately identified by his trade and work habits. A newcomer can understand why the crowd laughs. That little introduction does more than a list of townspeople.
