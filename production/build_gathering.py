@@ -20,6 +20,7 @@ from reportlab.platypus import Paragraph
 
 from build_book import AUTHOR, BLUE, INK, RUST, ROOT, H, W, jpeg, gold_interlace, interior_braid
 from build_hrafnborg import CITY, PRECINCT
+from burial_road_key import map_entries
 
 BASE = ROOT / "campaign/the-gathering"
 OUT = ROOT / "output/pdf/Svellheim-The-Gathering.pdf"
@@ -86,12 +87,6 @@ def city_entries():
 
 # Normalized positions measured on the final paintings, origin at top left.
 PLATES={
-"burial":("maps/encounters/burial-road-players.png","The road beyond the bend reaches Hrafnborg in about half an hour on foot.",[
-(.679,.698,"Old yard","The Warden comes through the broken corner with the dead from the older graves."),
-(.383,.584,"Waiting carts","Three people get up beneath the wool covers. The others are still."),
-(.104,.872,"Fish sledge","Ragna’s mare has fallen at the edge of the ditch."),
-(.771,.767,"The bend","The wagon hides a small child from travelers in the ruts."),
-(.966,.743,"City road","A runner can reach the watch before the walkers do.")]),
 "town":("maps/stairwatch/freight-court.png","View uphill from the western approach. Sleds unload before the porters’ track climbs beside the giant steps.",[
 (.44,.83,"Freight sheds","Teamsters leave their loads and hire porters to take them up the pass."),
 (.27,.46,"The Hearthstone","Travelers who cannot pay for a bed can lay their blankets in the common hall."),
@@ -183,6 +178,12 @@ def furniture(c,p,i,pages):
         dest=f"MAP   /   {ref}"
         label(c,dest,W-147,26,8.5,BLUE)
         c.linkRect("",f"pg{ref}",(W-150,17,W-77,38),thickness=0)
+    if p.key == "burial" or p.kind == "city":
+        links = (("OPENING", i-1), ("WARDEN", i+1)) if p.key == "burial" else (("GATE", i+1),)
+        for idx, (word, number) in enumerate(reversed(links)):
+            x = W-132-idx*83
+            label(c,f"{word}   /   {number}",x,26,8.5,BLUE)
+            c.linkRect("",f"pg{number}",(x-3,17,x+65,38),thickness=0)
     c.setFillColor(NAVY);c.setFont("Label",10);c.drawRightString(W-M,26,str(i))
     c.linkRect("", "pg2", (M,18,M+140,37),relative=0,thickness=0)
 
@@ -245,11 +246,23 @@ def keyed_map(c,p):
         cap=("View inland from the fjord. The burial road enters at the upper left. Leave by the East Gate for Stairwatch."
              if p.kind=="city" else "The city’s single flame spring runs through the cleft above and the lower chamber beneath it.")
     else:
-        path,cap,data=PLATES[p.key]
+        if p.key == "burial":
+            path = "maps/encounters/burial-road-players.png"
+            cap = "Place figures as each traveler chooses a position. Hrafnborg is off the right edge."
+            data = map_entries((ROOT / "campaign/01-the-kings-call.md").read_text())
+        else:
+            path,cap,data=PLATES[p.key]
         entries=[(px,py,str(i),t,d) for i,(px,py,t,d) in enumerate(data,1)]
     x,y,w,h=pic(c,path,M,318,WIDTH,360)
     for u,v,n,_,_ in entries:
         pin(c,x+u*w,y+(1-v)*h,n,7.8 if city else 8.6)
+    if p.key == "burial":
+        bx, by = x+w-w/12-9, y+7
+        c.setFillColor(white)
+        c.roundRect(bx-4,by-3,w/12+8,17,3,stroke=0,fill=1)
+        c.setStrokeColor(NAVY)
+        c.line(bx,by,bx+w/12,by)
+        label(c,"about 10 ft",bx+3,by+4,7,BLUE)
     bottom=drawp(c,cap,M,y-8,WIDTH,10,14,"BookItalic",BLUE)
     rows=(len(entries)+1)//2
     for col in range(2):

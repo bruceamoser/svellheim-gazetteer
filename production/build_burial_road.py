@@ -1,5 +1,6 @@
 """Typeset the opening encounter from the campaign manuscript."""
 import re
+from burial_road_key import LANDMARKS
 import shutil
 import subprocess
 import tempfile
@@ -69,15 +70,13 @@ def build(path):
     excerpt = excerpt.split("\n### What Harald", 1)[0]
     intro, *parts = re.split(r"^#### (.+)$", excerpt, flags=re.M)
     sections = dict(zip(parts[::2], parts[1::2]))
-    read_aloud = [line[2:] for line in intro.splitlines() if line.startswith("> ")]
-    setup = intro.strip().split("\n\n")[-1]
+    beats = [block.strip() for block in intro.strip().split("\n\n") if not block.lstrip().startswith("[")]
     c = Canvas(str(path), pagesize=letter)
     page(c, "The road past the burial ground", 1)
     # Markers are separate, typeset elements. The player art stays clean.
     x, bottom, width, height = 58.5, 365, 495, 330
     c.drawImage(str(MAP), x, bottom, width, height)
-    sites = [(.679, .698), (.383, .584), (.104, .872), (.771, .767), (.966, .743)]
-    for number, (u, v) in enumerate(sites, 1):
+    for number, (u, v) in enumerate(LANDMARKS, 1):
         cx, cy = x + u * width, bottom + (1 - v) * height
         c.setFillColor(HexColor(BLUE))
         c.setStrokeColor(HexColor("#ffffff"))
@@ -98,12 +97,15 @@ def build(path):
     label(c, "about 10 ft", bar_x + 4, bar_y + 4, 6.5)
     label(c, "1  Old yard       2  Waiting carts       3  Fish sledge       4  Bend       5  To Hrafnborg", 42, 347, 10)
     y = 322
-    for block in read_aloud:
-        y = paragraph(c, block, 48, y, 516, 10.3, 13.6) - 5
-    c.setStrokeColor(HexColor(RUST))
-    c.setLineWidth(2)
-    c.line(37, 322, 37, y + 5)
-    y = paragraph(c, setup, 36, y - 8, 540)
+    for block in beats:
+        spoken = block.startswith("> ")
+        start = y
+        y = paragraph(c, block.removeprefix("> "), 48, y, 516, 10.3, 13.6,
+                      color=BLUE if spoken else INK) - 6
+        if spoken:
+            c.setStrokeColor(HexColor(RUST))
+            c.setLineWidth(2)
+            c.line(37, start, 37, y + 6)
     if y < 45:
         raise ValueError(f"Opening overlaps folio at {y:.1f}")
     c.showPage()

@@ -2,21 +2,23 @@
 
 ## Witnesses at the gate
 
-From the last rise in the burial road the travelers can see straight into somebody’s upstairs kitchen. A woman has taken the shutters off their hooks and set a pan of hot oatcakes on the sill to cool. Farther up the hill red cloth hangs over the rails where the market steps meet the public spring. The first thing a traveler hears from inside the walls is a mother calling a child in from the street. Then other mothers take up the call. Word travels from window to window considerably faster than a dead man can walk.
+From the burial road the travelers enter at the Main Gate (09). Through its open doors, or through the side door as each traveler is admitted, they can see fishwives carrying their baskets uphill to the Long-Market (07). Above the stalls a roof shelters the cleft where Hrafnborg’s last great fire burns (02). People have spread wet coats on the warm stone. A guard wants the road clear for the next wagon. The woman beside him wants a word with whoever has just come down it.
 
-Use the Main Gate (09). If someone rode ahead, the cart leaf is already barred and the watch admits the living by the narrow door. If the dead got inside, their linen has snagged on the latch of the burial yard (30) where the watch has penned them. Anyone who stayed behind can arrive later with Ragna, the fish driver. She will wait for someone injured on her account.
+### Tova takes the account
 
-### A name to put beside the report
+Tova is the clerk who keeps the gate record. Her sister’s boys collect empty fish casks on the burial road. “Can I send them out in the morning?” she asks, setting her wax tablet on the sill. “One of you tell me where you stood. I can see this end of the road for myself.”
 
-Tova, the gate clerk, writes on a wax tablet laid across her knee. She has heard three accounts of the same attack and drawn three quite different little maps in the wax. “Here’s where the carter says his girl was standing. Can one of you put your finger where the dead man was? I’ve a sister with small boys who take that road. I’d rather tell her what happened than leave her to hear it round the ovens.”
+Let each witness give as much as they please. If someone calls it an attack, Tova asks who struck first and whether the dead followed when the living stepped back. If told they were harmless, she asks whether anyone tried to stop them. She cuts each name beside what that person saw. Ragna can speak for her mare, Bersi for his daughter. Neither can tell her why the dead walked. With no eyewitness willing to speak, Tova leaves the cause blank and asks a guard to go with her nephews.
 
-Let the players draw it, show Tova the rope they cut, call the child over with her father’s leave, or tell her candidly that they ran. She wants an eyewitness. If nobody speaks, the father, Ragna, or the watchman who opened the yard can supply the account. Where witnesses disagree, Tova records both versions. The fact worth interrupting Harald’s council for is that the dead passed the living to get to his gate.
+### A seat at Harald’s supper
 
-Captain Styrbjorn commands the Chainwardens, the guards who keep the gates and the great iron chain across the harbor. He reads Tova’s tablet, asks who can speak to the dead walkers’ purpose, and sends his runner uphill. The invitation is for supper at the household door, with time first to see to injuries or find kin. A company that bypassed the checkpoint can present its summons and account to the steward in the royal court (H). He sends for Tova’s report. No one has to win a fight to speak to this king.
+Styrbjorn commands the Chainwardens, the guards who hold the gates and raise the harbor chain against hostile ships. He sends Tova’s account uphill under seal. If the dead passed within reach of the living and kept going, he underlines the witness’s name. Harald has soldiers enough to tell him where the dead went. He wants to hear who was standing in their way, away from the ears of his council.
+
+Anyone answering the king’s call is invited to supper at his household door (01), even if they missed the procession or kept silent. Tova gives directions by the market steps. An injured traveler can stop at the Menders’ House (27), and the cooks at the winter lodgings (28) know which families have found beds there. If the party splits, arrives late, or declines supper, the steward at the hall can arrange a later private hearing. He can send for Tova’s tablet. The travelers decide what they will add to it.
 
 ## An afternoon in Hrafnborg
 
-Give the players the city map. From the gate the road passes the burial house and the winter lodgings (28). Downhill, the smell of hot vinegar comes from the Bent Oar (20), where sailors have their boots off under a long bench and steam is rising from a pan of pickled herring. Above the Long-Market (07), the crowd on the warm shelf parts for an old man whose granddaughter is leading him by the wrist. She remembers where his favorite seat was before the steps became too much for him. A character looking for someone knows where to start asking.
+Give the players the city map. From the gate the road passes the burial house and the winter lodgings (28). Downhill, the smell of hot vinegar comes from the Bent Oar (20), where sailors have their boots off under a long bench and steam is rising from a pan of pickled herring. Above the Long-Market (07), the crowd on the warm shelf parts for an old man whose granddaughter is leading him by the wrist. She remembers where his favorite seat was before the steps became too much for him. The cooks at the winter lodgings keep a list of new arrivals for families who got separated on the road.
 
 ### The woman on the cart
 
