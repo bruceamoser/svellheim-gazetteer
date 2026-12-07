@@ -344,12 +344,13 @@ def divide(items):
 def prose(c,p):
     top=670
     for size in (11.6,11.3,11.0,10.7,10.4,10.1,9.8):
-        if p.title == "The king’s call":
-            # Keep Ragna’s complete appeal in the left column. The right column opens
-            # with the referee returning the decision to the travelers.
-            before, cue, after = p.body.partition("Stop here.")
+        # At the opening and the hearing, turn the column at a change of speaker
+        # or a new witness question. Keep the spoken passage on one side.
+        cues = {"The king’s call": "Stop here.", "Witnesses at the gate": "A witness who thinks"}
+        if p.title in cues:
+            before, cue, after = p.body.partition(cues[p.title])
             if not cue:
-                raise ValueError("Missing first player decision on the opening spread")
+                raise ValueError(f"Missing column cue on {p.title}")
             left, right = blocks(before,size), blocks(cue+after,size)
         else:
             left,right=divide(blocks(p.body,size))
