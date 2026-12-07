@@ -2,6 +2,8 @@
 
 **Edition under review:** the 45-page referee’s book at `97e5411`. Page numbers below count the cover as 1. The [review briefs](../../README.md) and [reference study](../../source-study.md) were prepared before the assessments. Reviewers worked in separate contexts against the same edition. This was a set of reading and referee exercises, without live players.
 
+For the new front matter, see the [first visit to Svellheim](introduction.md), including the map, calendar and player handout exercises.
+
 For the revised burial road and gate, see the [opening review and retest](opening/README.md). Its scores apply to that encounter and hearing. The figures below document the original full-book assessment.
 
 ## Editorial finding
