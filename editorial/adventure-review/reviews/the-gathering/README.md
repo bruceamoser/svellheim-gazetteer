@@ -2,6 +2,8 @@
 
 **Edition under review:** the 45-page referee’s book at `97e5411`. Page numbers below count the cover as 1. The [review briefs](../../README.md) and [reference study](../../source-study.md) were prepared before the assessments. Reviewers worked in separate contexts against the same edition. This was a set of reading and referee exercises, without live players.
 
+For the revised burial road and gate, see the [opening review and retest](opening/README.md). Its scores apply to that encounter and hearing. The figures below document the original full-book assessment.
+
 ## Editorial finding
 
 Book One gives people reasons to be in Hrafnborg and gives a party a genuine choice of roads. Its least convincing passages occur when the text steps in to direct the group’s feelings or memories, or when a useful fact reaches the page before it reaches the characters. These faults matter most at the first intervention, at Kaelen’s negotiation, and in the return to the city. Polishing individual sentences without changing where the players get to speak would leave much of the problem intact.
