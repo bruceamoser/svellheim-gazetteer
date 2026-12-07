@@ -105,14 +105,14 @@ class MapPlate(Flowable):
         return x-width/2,x+width/2,y-size*.65-(12 if note else 0),y+size*.65
 
 
-def atlas_overview():
+def atlas_overview(width=414, additional_labels=()):
     labels = [
         ("White Waste",531,59), ("Midgard’s Shield",291,154), ("Throat of the World",565,215),
         ("Iron Bogs",141,254), ("Ashen Woods",337,324), ("Frozen Steppe",690,334),
         ("Inland waters",487,448), ("Splintered Fjords",128,504),
         ("Singing Islands",130,609), ("Weeping Coast",553,588),
     ]
-    return MapPlate("Atlas of Svellheim",(0,0,920,661),414,labels)
+    return MapPlate("Atlas of Svellheim",(0,0,920,661),width,labels+list(additional_labels))
 
 
 def region_plate(name):

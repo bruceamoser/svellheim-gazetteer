@@ -74,9 +74,9 @@ def build(path):
     excerpt = BOOK.read_text().split("### The road past the burial ground\n", 1)[1]
     excerpt = excerpt.split("\n### What Harald", 1)[0]
     # This two-page aid has its own folios and no city directory.
-    excerpt = excerpt.replace("First resistance, page 7", "First resistance, at right")
-    excerpt = excerpt.replace("Jora, page 10", "Jora, The Gathering, p. 10")
-    excerpt = excerpt.replace("burial house yard (30)", "burial house yard (The Gathering, map p. 8, site 30)")
+    excerpt = excerpt.replace("First resistance, page 13", "First resistance, at right")
+    excerpt = excerpt.replace("Jora, page 16", "Jora, The Gathering, p. 16")
+    excerpt = excerpt.replace("burial house yard (30)", "burial house yard (The Gathering, map p. 14, site 30)")
     intro, *parts = re.split(r"^#### (.+)$", excerpt, flags=re.M)
     sections = dict(zip(parts[::2], parts[1::2]))
     beats = [block.strip() for block in intro.strip().split("\n\n") if not block.lstrip().startswith("[")]

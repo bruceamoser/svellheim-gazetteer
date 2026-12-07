@@ -4,7 +4,7 @@
 
 ## Manuscript in playing order
 
-1. [Before play and the journey calendar](00-before-play.md)
+1. [Svellheim, the map, regions, calendar and customs](introduction.md), followed by [Harald’s private inquiries and referee preparation](00-before-play.md)
 2. [The king’s call and the burial road](../01-the-kings-call.md#the-road-past-the-burial-ground)
 3. [Witnesses at the gate, the harbor, and the Keeper houses](02-at-the-gates.md)
 4. [Harald’s private audience](../01-the-kings-call.md#in-the-kings-confidence) and [the optional inquiry before departure](02-at-the-gates.md#before-the-company-leaves)

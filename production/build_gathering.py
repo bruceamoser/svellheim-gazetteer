@@ -21,6 +21,7 @@ from reportlab.platypus import Paragraph
 from build_book import AUTHOR, BLUE, INK, RUST, ROOT, H, W, jpeg, gold_interlace, interior_braid
 from build_hrafnborg import CITY, PRECINCT
 from burial_road_key import map_entries
+from regional_art import atlas_overview
 
 BASE = ROOT / "campaign/the-gathering"
 OUT = ROOT / "output/pdf/Svellheim-The-Gathering.pdf"
@@ -117,7 +118,13 @@ def assemble():
     pages=[Page("Front matter","The Gathering",kind="cover"),Page("Front matter","Contents and credits",kind="contents")]
     def manuscript(prefix,ch):
         return parse(ch,next(BASE.glob(prefix+"*.md")).read_text())
-    pages+=manuscript("00","Before play")
+    introduction = manuscript("introduction", "Introduction")
+    for page in introduction:
+        if page.title == "A map of Svellheim":
+            page.kind = "world"
+        if page.title == "Keeping the calendar":
+            page.kind = "calendar"
+    pages += introduction + manuscript("00","Before play")
     src=(ROOT/"campaign/01-the-kings-call.md").read_text()
     call, burial=src.split("### The road past the burial ground",1)
     burial, king=burial.split("### What Harald has kept from the towns",1)
@@ -152,12 +159,12 @@ def assemble():
         pages.append(Page("Street directory",heading,"\n\n".join("**"+n+". "+s+".** "+t for n,s,t in entries)))
     return pages
 
-CHAPTERS={"Before play":"Running the adventure","1":"The king’s call","2":"Inside the Chain",
+CHAPTERS={"Introduction":"An introduction to Svellheim","Before play":"Running the adventure","1":"The king’s call","2":"Inside the Chain",
 "3":"From salt water to stone","4":"The finder at Stairwatch","5":"Two ways to the Green Heart",
 "6":"The last Keeper","7":"The long road home","8":"The first siege of Hrafnborg","Street directory":"Hrafnborg street directory"}
 
 def related_map(p, pages):
-    by_chapter = {"1":"The winter burial ground", "2":"Hrafnborg", "3":"The roads inland",
+    by_chapter = {"Introduction":"A map of Svellheim","Before play":"A map of Svellheim","1":"The winter burial ground", "2":"Hrafnborg", "3":"The roads inland",
                   "4":"Stairwatch", "5":"The roads inland", "6":"The creek below the grove",
                   "7":"The roads inland","8":"Hrafnborg","Street directory":"Hrafnborg"}
     overrides = {"Three lamps underground":"The silver workings", "The ford below the living birches":"The creek below the grove",
@@ -213,13 +220,13 @@ def contents(c,pages):
         y-=29
     y-=13
     label(c,"MAPS AT THE TABLE",M,y)
-    maps=[(i,p.title) for i,p in enumerate(pages,1) if p.kind in ("city","precinct","plate","route")]
+    maps=[(i,p.title) for i,p in enumerate(pages,1) if p.kind in ("city","precinct","plate","route","world")]
     for j,(i,t) in enumerate(maps):
         x=M+(j%2)*(COL+GAP);top=y-15-20*(j//2)
         drawp(c,t,x,top,COL-25,10.6,14)
         c.setFont("Label",10);c.setFillColor(NAVY);c.drawRightString(x+COL,top-11,str(i))
         c.linkRect("",f"pg{i}",(x,top-17,x+COL,top+1),thickness=0)
-    y-=128
+    y-=20*((len(maps)+1)//2)+28
     label(c,"PUBLICATION AND CREDITS",M,y)
     drawp(c,"World and original cartography by Bruce A. Moser",M,y-14,COL,10.5,15)
     drawp(c,"Cover artist · TBD",M,y-56,COL,10,14)
@@ -276,6 +283,48 @@ def keyed_map(c,p):
                 yy=drawp(c,t,xx+18,yy,COL-18,11.1,14.1,"BookBold",BLUE)
                 yy=drawp(c,desc,xx+18,yy-2,COL-18,9.8,13.4)-8
         if yy < 40: raise ValueError((p.title,yy))
+
+def world_map(c,p):
+    plate = atlas_overview(WIDTH, [
+        ("Hrafnborg",115,453), ("Ormsund",526,512),
+        ("Stairwatch",418,379), ("Myrkwood",197,298),
+        ("Ormá",312,411),
+    ])
+    top=677
+    plate.drawOn(c,M,top-plate.height)
+    y=top-plate.height-20
+    for block in p.body.split("\n\n"):
+        if not block.startswith("!"):
+            y=drawp(c,block,M,y,WIDTH,11.4,16)-10
+
+
+def calendar(c,p):
+    intro, grid = p.body.split("| Summer",1)
+    table, week = ("| Summer"+grid).split("### An ordinary week",1)
+    y=672
+    for block in intro.strip().split("\n\n"):
+        y=drawp(c,block,M,y,WIDTH,11.5,16)-10
+    widths=(92,COL-92,92,COL-92)
+    xs=(M,M+92,M+COL+GAP,M+COL+GAP+92)
+    for i,line in enumerate(table.strip().splitlines()):
+        cells=[cell.strip() for cell in line.strip().strip("|").split("|")]
+        if cells[0]=="---":
+            continue
+        heights=[]
+        for x,w,cell in zip(xs,widths,cells):
+            bottom=drawp(c,cell,x,y,w-6,10.7,14.2,
+                         "BookBold" if i==0 or cell[0].isdigit() else "Book")
+            heights.append(y-bottom)
+        y-=max(heights)+5
+        c.setStrokeColor(HexColor(PALE))
+        c.line(M,y,W-M,y)
+        y-=6
+    y=drawp(c,"An ordinary week",M,y-9,WIDTH,13,17,"BookBold",BLUE)-6
+    for block in week.strip().split("\n\n"):
+        y=drawp(c,block,M,y,WIDTH,11.4,16)-9
+    if y<40:
+        raise ValueError("Calendar exceeds page")
+
 
 def route(c):
     regions=[("the-splintered-fjords","The king’s port","Leave Hrafnborg by the East Gate and turn inland at Herdweg after Frostfen Marshes."),("midgards-shield","The western approach","Greypass and Kross-stead lie on the climb to Stairwatch. The town stands below the giant steps."),("the-ashen-woods","The lower road","Take the long timber road to Askveld. Follow the creek through the burn to the surviving grove."),("the-frozen-steppe","The upper road","Cross Titan’s Stair onto the Bone-Fields. The timber notch turns back toward the grove through the mountains.")]
@@ -389,6 +438,8 @@ def build():
                 furniture(c,p,i,pages)
                 if p.kind=="contents":contents(c,pages)
                 elif p.kind in ("plate","city","precinct"):keyed_map(c,p)
+                elif p.kind=="world":world_map(c,p)
+                elif p.kind=="calendar":calendar(c,p)
                 elif p.kind=="route":route(c)
                 else:prose(c,p)
             c.showPage()

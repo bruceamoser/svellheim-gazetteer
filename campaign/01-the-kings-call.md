@@ -12,11 +12,11 @@ Ask each player why this traveler took the road. A miner might want an answer fo
 
 > The first you know of the trouble is the smell of pickle brine. A fish sledge has tipped on its side beside the cemetery, and herring are sliding across the ice. The driver has both knees in the mess and one arm around her mare’s neck. “Please, somebody lift this shaft. If she tries to stand with her leg caught, she’ll break it.”
 
-Stop here. Ask where each traveler goes. Lift the wooden shaft and Ragna, the driver, can ease the strap off the mare’s leg. If anyone threatens or obstructs the dead, every one that sees or hears turns to fight immediately (First resistance, page 7). Otherwise, follow each traveler in turn.
+Stop here. Ask where each traveler goes. Lift the wooden shaft and Ragna, the driver, can ease the strap off the mare’s leg. If anyone threatens or obstructs the dead, every one that sees or hears turns to fight immediately (First resistance, page 13). Otherwise, follow each traveler in turn.
 
 **Beside the mare.** Unless someone has already challenged him, a barefoot man bends over Ragna’s shoulder. Someone tied his jaw shut for burial, but he works his teeth sideways until the linen cuts through his cheek. His eyes follow the pulse in her throat. From the cemetery comes a voice as clear as any living man’s. “To the gate.” The dead man’s fingers close on a fistful of Ragna’s hair before he lets her go. She stays on her knees until he has passed. Anyone looking along the road can see a wagoner setting his little girl down in the man’s path.
 
-**Among the carts.** Until the ground thaws enough for digging, the dead lie on family carts under layers of wool. One woman rolls off a cart, leaving a blue stocking at the wheel. If a traveler turns away, she reaches for their neck. Unless someone resists, the order from the yard brings her hand to her side. The stocking has a raised darn across the toe. At the burial house her sister knows it by touch (Jora, page 10).
+**Among the carts.** Until the ground thaws enough for digging, the dead lie on family carts under layers of wool. One woman rolls off a cart, leaving a blue stocking at the wheel. If a traveler turns away, she reaches for their neck. Unless someone resists, the order from the yard brings her hand to her side. The stocking has a raised darn across the toe. At the burial house her sister knows it by touch (Jora, page 16).
 
 #### The ground
 

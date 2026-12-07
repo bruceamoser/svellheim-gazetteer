@@ -136,7 +136,7 @@ The bathhouse charges by the bench and heats its water in covered vats. Woodcutt
 
 ### 32. Carvers’ lane
 
-Sign painters and rune carvers work in houses along the rise. A trader can order a new shop sign here, and a family can have a name cut into a burial board. Some carvers dedicate the first cut of an inscription to Grimnir.
+Sign painters and rune carvers work in houses along the rise. A trader can order a new shop sign here, and a family can have a name cut into a burial board. Some dedicate the first cut to Grimnir, the god who gave an eye for wisdom and learned to read the runes.
 
 ## The grove and shrine
 
